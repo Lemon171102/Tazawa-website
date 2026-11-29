@@ -1,0 +1,15 @@
+# Source reference files (Profile PDF is ~250MB, exceeds GitHub's 100MB limit)
+Asset/
+*.pdf
+*.ai
+
+# Competitor reference HTML
+*Đối thủ*.html
+
+# OS & editor clutter
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+node_modules/
