@@ -384,8 +384,9 @@
   if (yearEl) yearEl.textContent = String(new Date().getFullYear());
 
   /* ------------------------------------------------------------------------
-     8. Fullscreen Video Hero Controls (Play/Pause, Mute/Unmute, Reduced Motion)
+     8. Fullscreen Video Hero Controls (Reveal After First Play + Reduced Motion)
      ------------------------------------------------------------------------ */
+  const heroSection = document.getElementById('top');
   const heroVideo = document.getElementById('hero-bg-video');
   const heroPlayBtn = document.getElementById('hero-video-play');
   const heroPlayLabel = document.getElementById('hero-play-label');
@@ -394,6 +395,13 @@
 
   if (heroVideo) {
     let heroUserPaused = prefersReducedMotion;
+    let heroContentRevealed = false;
+
+    function revealHeroContent() {
+      if (heroContentRevealed) return;
+      heroContentRevealed = true;
+      heroSection?.classList.add('is-content-visible');
+    }
 
     function syncHeroPlayUI() {
       const paused = heroVideo.paused;
@@ -411,11 +419,31 @@
       if (heroMuteLabel) heroMuteLabel.textContent = unmuted ? 'Tắt tiếng' : 'Bật tiếng';
     }
 
+    // Reveal text overlay after the video finishes playing once, then loop seamlessly
+    heroVideo.addEventListener('ended', () => {
+      revealHeroContent();
+      heroVideo.loop = true;
+      heroVideo.currentTime = 0;
+      if (!heroUserPaused && !prefersReducedMotion) {
+        const p = heroVideo.play();
+        if (p && typeof p.catch === 'function') p.catch(() => syncHeroPlayUI());
+      }
+    });
+
+    // Safe fallback if video fails to load
+    heroVideo.addEventListener('error', revealHeroContent);
+
     if (prefersReducedMotion) {
       heroVideo.pause();
+      revealHeroContent();
     } else {
       const p = heroVideo.play();
-      if (p && typeof p.catch === 'function') p.catch(() => syncHeroPlayUI());
+      if (p && typeof p.catch === 'function') {
+        p.catch(() => {
+          revealHeroContent();
+          syncHeroPlayUI();
+        });
+      }
     }
     syncHeroPlayUI();
     syncHeroMuteUI();

@@ -616,6 +616,12 @@ p {
   background:
     linear-gradient(180deg, rgba(14, 17, 56, 0.45) 0%, rgba(14, 17, 56, 0.25) 38%, rgba(14, 17, 56, 0.82) 100%),
     linear-gradient(108deg, rgba(14, 17, 56, 0.88) 0%, rgba(26, 29, 94, 0.68) 46%, rgba(46, 49, 146, 0.34) 100%);
+  opacity: 0.22;
+  transition: opacity 800ms var(--ease-out);
+}
+
+.video-hero.is-content-visible .video-hero__scrim {
+  opacity: 1;
 }
 
 .video-hero__glow {
@@ -624,7 +630,13 @@ p {
   background:
     radial-gradient(circle at 82% 24%, rgba(0, 137, 207, 0.26) 0%, transparent 48%),
     radial-gradient(circle at 14% 82%, rgba(237, 28, 36, 0.14) 0%, transparent 42%);
+  opacity: 0;
+  transition: opacity 800ms var(--ease-out);
   pointer-events: none;
+}
+
+.video-hero.is-content-visible .video-hero__glow {
+  opacity: 1;
 }
 
 .video-hero__inner {
@@ -637,7 +649,17 @@ p {
 }
 
 .video-hero__content {
-  max-width: 720px;
+  max-width: 880px;
+  opacity: 0;
+  transform: translateY(22px);
+  pointer-events: none;
+  transition: opacity 720ms var(--ease-out), transform 720ms var(--ease-out);
+}
+
+.video-hero.is-content-visible .video-hero__content {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
 }
 
 .video-hero__pill {
@@ -668,17 +690,27 @@ p {
 }
 
 .video-hero__title {
-  font-size: clamp(2.2rem, 4.6vw, 3.85rem);
+  font-size: clamp(1.7rem, 3.85vw, 3.45rem);
   font-weight: 800;
-  line-height: 1.1;
-  letter-spacing: -0.03em;
+  line-height: 1.15;
+  letter-spacing: -0.028em;
   color: #FFFFFF;
   margin-bottom: var(--space-5);
   text-shadow: 0 6px 28px rgba(14, 17, 56, 0.45);
+  text-wrap: normal;
 }
 
-.video-hero__title span {
+.video-hero__title .vh-line {
+  display: block;
+}
+
+.video-hero__title .vh-accent {
   color: var(--brand-aqua-light);
+  white-space: nowrap;
+}
+
+.video-hero__title .vh-line--sub {
+  margin-top: 4px;
 }
 
 .video-hero__desc {
@@ -3625,7 +3657,7 @@ textarea.form-control {
     margin-bottom: 14px;
   }
   .video-hero__title {
-    font-size: clamp(1.75rem, 6.8vw, 2.25rem);
+    font-size: clamp(1.5rem, 6.2vw, 2.05rem);
     margin-bottom: 12px;
   }
   .video-hero__desc {
@@ -3740,5 +3772,14 @@ textarea.form-control {
   .reveal {
     opacity: 1;
     transform: none;
+  }
+  .video-hero__content {
+    opacity: 1;
+    transform: none;
+    pointer-events: auto;
+  }
+  .video-hero__scrim,
+  .video-hero__glow {
+    opacity: 1;
   }
 }
