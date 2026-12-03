@@ -25,12 +25,12 @@
 
       <nav class="nav-desktop" aria-label="Điều hướng chính">
         <a href="#cau-chuyen" class="nav-link">Câu chuyện</a>
-        <a href="#su-menh" class="nav-link">Giá trị</a>
         <a href="#san-pham" class="nav-link">Sản phẩm</a>
-        <a href="#so-sanh" class="nav-link">So sánh</a>
+        <a href="#ion-kiem" class="nav-link">Ion Kiềm</a>
         <a href="#vong-quay-xanh" class="nav-link">Vòng quay xanh</a>
-        <a href="#cong-nghe" class="nav-link">Công nghệ & ISO</a>
+        <a href="#cong-nghe" class="nav-link">Công nghệ &amp; ISO</a>
         <a href="#doi-tac" class="nav-link">Đối tác</a>
+        <a href="#truyen-thong" class="nav-link">Truyền thông</a>
       </nav>
 
       <div class="header-actions">
@@ -66,14 +66,16 @@
         </button>
       </div>
       <nav class="mobile-nav-list" aria-label="Điều hướng di động">
+        <a href="#tong-quan" data-close-drawer>Tổng quan Tazawa</a>
         <a href="#cau-chuyen" data-close-drawer>Câu chuyện thương hiệu</a>
         <a href="#su-menh" data-close-drawer>Tầm nhìn &amp; Sứ mệnh</a>
-        <a href="#tai-sao" data-close-drawer>Tại sao chọn Tazawa</a>
         <a href="#san-pham" data-close-drawer>Danh mục sản phẩm</a>
+        <a href="#ion-kiem" data-close-drawer>4 Đặc tính &amp; 10 Lợi ích Ion Kiềm</a>
         <a href="#so-sanh" data-close-drawer>So sánh Thủy tinh &amp; Ion Kiềm</a>
         <a href="#vong-quay-xanh" data-close-drawer>Chu trình Vòng Quay Xanh</a>
         <a href="#cong-nghe" data-close-drawer>Công nghệ &amp; Chứng nhận ISO</a>
         <a href="#doi-tac" data-close-drawer>Đối tác &amp; Tài trợ</a>
+        <a href="#truyen-thong" data-close-drawer>Video &amp; Fanpage Tazawa</a>
         <a href="#lien-he" data-close-drawer>Liên hệ hợp tác</a>
       </nav>
       <div style="margin-top:auto; display:flex; flex-direction:column; gap:10px;">
@@ -85,9 +87,119 @@
 
   <main id="main-content">
     <!-- ====================================================================
-         SECTION 1: HERO (Competitor-inspired Luxury Hospitality & Eco-Water Hero)
+         SECTION 0: FULLSCREEN CINEMATIC VIDEO HERO
          ==================================================================== -->
-    <section class="hero" id="top">
+    <section class="video-hero" id="top" aria-label="Video giới thiệu thương hiệu TAZAWA Water">
+      <div class="video-hero__media" aria-hidden="true">
+        <video
+          class="video-hero__video"
+          id="hero-bg-video"
+          autoplay
+          muted
+          loop
+          playsinline
+          preload="metadata"
+          poster="assets/images/hero-glass-bottle.jpg"
+        >
+          <source src="assets/videos/tazawa-hero.mp4" type="video/mp4">
+        </video>
+        <div class="video-hero__scrim"></div>
+        <div class="video-hero__glow"></div>
+      </div>
+
+      <div class="container video-hero__inner">
+        <div class="video-hero__content">
+          <div class="video-hero__pill">
+            <span class="video-hero__pill-dot" aria-hidden="true"></span>
+            <span>TAZAWA WATER • CÔNG NGHỆ NHẬT BẢN <span class="jp-tag">日本技術</span></span>
+          </div>
+
+          <h1 class="video-hero__title">
+            Vị Tinh Khiết <span>Từ Đảo Ngọc</span> — Chuẩn Mực Nước Uống Bền Vững
+          </h1>
+
+          <p class="video-hero__desc">
+            Chai thủy tinh cao cấp vận hành theo <strong>Vòng Quay Xanh khép kín</strong> cùng dòng <strong>Nước Ion Kiềm điện phân Nhật Bản (pH 8.0–9.5)</strong> — nâng tầm đẳng cấp Hospitality 5 sao và bảo vệ sức khỏe trọn vẹn mỗi ngày.
+          </p>
+
+          <div class="video-hero__actions">
+            <a href="#tong-quan" class="btn btn--red">
+              Khám phá Tazawa
+              <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="128" y1="40" x2="128" y2="216"/>
+                <polyline points="56 144 128 216 200 144"/>
+              </svg>
+            </a>
+            <a href="#truyen-thong" class="btn btn--ghost-inverse">
+              <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="128" cy="128" r="96"/>
+                <polygon points="108 88 172 128 108 168 108 88" fill="currentColor" stroke="none"/>
+              </svg>
+              Xem phim giới thiệu
+            </a>
+          </div>
+
+          <div class="video-hero__badges" aria-label="Tiêu chuẩn nổi bật">
+            <span class="vh-badge">
+              <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M128 24l80 32v64c0 56-34 94-80 112-46-18-80-56-80-112V56l80-32z"/><polyline points="88 128 116 156 168 104"/></svg>
+              ISO 22000:2018
+            </span>
+            <span class="vh-badge">
+              <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M128 28c-32 44-72 84-72 124a72 72 0 0 0 144 0c0-40-40-80-72-124z"/></svg>
+              Ion Kiềm pH 8.0–9.5
+            </span>
+            <span class="vh-badge">
+              <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="176 24 208 56 176 88"/><path d="M48 112V96a40 40 0 0 1 40-40h120"/><polyline points="80 232 48 200 80 168"/><path d="M208 144v16a40 40 0 0 1-40 40H48"/></svg>
+              0% Vi Nhựa • Vòng Quay Xanh
+            </span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Video Controls & Scroll Cue -->
+      <div class="video-hero__bar">
+        <div class="container video-hero__bar-inner">
+          <a href="#tong-quan" class="video-hero__scroll" aria-label="Cuộn xuống để khám phá nội dung chính">
+            <span class="video-hero__scroll-mouse" aria-hidden="true">
+              <span class="video-hero__scroll-wheel"></span>
+            </span>
+            <span>Cuộn xuống khám phá</span>
+          </a>
+
+          <div class="video-hero__controls" role="group" aria-label="Điều khiển video nền">
+            <button type="button" class="video-ctrl-btn" id="hero-video-play" aria-label="Tạm dừng video nền" aria-pressed="false">
+              <svg class="icon-pause" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="round" aria-hidden="true">
+                <rect x="64" y="48" width="44" height="160" rx="10" fill="currentColor" stroke="none"/>
+                <rect x="148" y="48" width="44" height="160" rx="10" fill="currentColor" stroke="none"/>
+              </svg>
+              <svg class="icon-play" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polygon points="76 48 204 128 76 208 76 48" fill="currentColor" stroke="none"/>
+              </svg>
+              <span class="video-ctrl-btn__label" id="hero-play-label">Tạm dừng</span>
+            </button>
+
+            <button type="button" class="video-ctrl-btn" id="hero-video-mute" aria-label="Bật âm thanh video nền" aria-pressed="true">
+              <svg class="icon-muted" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M80 168H32a8 8 0 0 1-8-8V96a8 8 0 0 1 8-8h48l72-56v192l-72-56z"/>
+                <line x1="240" y1="104" x2="192" y2="152"/>
+                <line x1="240" y1="152" x2="192" y2="104"/>
+              </svg>
+              <svg class="icon-unmuted" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M80 168H32a8 8 0 0 1-8-8V96a8 8 0 0 1 8-8h48l72-56v192l-72-56z"/>
+                <path d="M190.6 93.4a48 48 0 0 1 0 69.2"/>
+                <path d="M218.9 65.1a88 88 0 0 1 0 125.8"/>
+              </svg>
+              <span class="video-ctrl-btn__label" id="hero-mute-label">Bật tiếng</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 1: HERO OVERVIEW (Hospitality & Eco-Water Solution)
+         ==================================================================== -->
+    <section class="hero" id="tong-quan">
       <div class="container">
         <div class="hero-grid">
           <div class="hero-content">
@@ -96,9 +208,9 @@
               <span>Công nghệ Nhật Bản <span class="jp-tag">日本技術</span> • Đảo Ngọc Phú Quốc</span>
             </div>
 
-            <h1 class="hero-title">
+            <h2 class="hero-title">
               Giải pháp nước uống <span>tinh khiết &amp; bền vững</span> đẳng cấp từ Đảo Ngọc
-            </h1>
+            </h2>
 
             <p class="hero-subtitle">
               Nước tinh khiết đóng <strong>chai thủy tinh cao cấp</strong> với <strong>Chu trình Vòng Quay Xanh khép kín</strong> và <strong>Nước Ion Kiềm chuẩn Nhật Bản (pH 8.0–9.5)</strong> — mang đến cho ngành lưu trú, resort 5 sao, nhà hàng F&amp;B và mọi gia đình Việt giải pháp sức khỏe trọn vẹn, thân thiện môi trường và dễ dàng cá nhân hóa thương hiệu.
@@ -567,6 +679,409 @@
                 <div class="cap-fill cap-fill--aqua" data-width="38%"></div>
               </div>
             </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 5B: 4 ĐẶC TÍNH & 10 LỢI ÍCH CỦA NƯỚC ION KIỀM TAZAWA
+         (100% Custom Vector SVG & Brand Guidelines Layout)
+         ==================================================================== -->
+    <section class="section section--ion" id="ion-kiem">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <span class="eyebrow eyebrow--red">
+            <span class="eyebrow__dot" aria-hidden="true"></span>
+            Khoa học điện phân Nhật Bản <span class="jp-tag">アルカリイオン水</span>
+          </span>
+          <h2 class="section-title">
+            4 Đặc Tính &amp; <span class="accent">10 Lợi Ích</span> Của Nước I-on Kiềm TAZAWA
+          </h2>
+          <p class="section-desc">
+            Được tạo nên từ công nghệ điện phân chuẩn Nhật Bản, nước I-on Kiềm Tazawa mang 4 đặc tính quý giá vượt trội nước uống thông thường — đồng hành chăm sóc sức khỏe chủ động từ tế bào cho cả gia đình Việt.
+          </p>
+        </div>
+
+        <!-- KHỐI A: 4 ĐẶC TÍNH CỦA NƯỚC I-ON KIỀM TAZAWA -->
+        <div class="ion-block reveal">
+          <div class="ion-block__head">
+            <span class="ion-block__tag">Khối A • Nền tảng khoa học</span>
+            <h3>4 Đặc Tính Vượt Trội Của Nước I-on Kiềm TAZAWA</h3>
+          </div>
+
+          <div class="ion-props-diagram">
+            <!-- Left Column: Đặc tính 01 & 02 -->
+            <div class="ion-props-col">
+              <!-- Prop 01: Chống oxy hóa -->
+              <article class="ion-prop-card ion-prop-card--red">
+                <div class="ion-prop-card__top">
+                  <span class="ion-prop-card__icon" aria-hidden="true">
+                    <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="18" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M128 28l76 30v58c0 54-32 92-76 112-44-20-76-58-76-112V58l76-30z"/>
+                      <path d="M128 84l11 26 28 3-21 19 6 28-24-14-24 14 6-28-21-19 28-3 11-26z"/>
+                    </svg>
+                  </span>
+                  <div class="ion-prop-card__badges">
+                    <span class="ion-prop-card__num">01</span>
+                    <span class="ion-metric-pill ion-metric-pill--red">ORP -200 đến -800</span>
+                  </div>
+                </div>
+                <h4>Chống oxy hóa mạnh mẽ</h4>
+                <p>
+                  Độ chống oxy hóa (<strong>ORP</strong>) đạt <strong>-200 đến -800 mV</strong> nhờ hàm lượng Hydrogen hoạt tính (H<sub>2</sub>) dồi dào, giúp trung hòa gốc tự do và bảo vệ tế bào hiệu quả.
+                </p>
+                <!-- Vector ORP Scale Bar -->
+                <div class="ion-viz" aria-label="Thang đo chỉ số chống oxy hóa ORP từ âm 800 đến âm 200 mV">
+                  <svg class="ion-viz-svg" viewBox="0 0 280 42" fill="none" role="img" aria-label="Biểu đồ thang đo ORP âm">
+                    <defs>
+                      <linearGradient id="orpGrad" x1="0" y1="0" x2="280" y2="0" gradientUnits="userSpaceOnUse">
+                        <stop offset="0%" stop-color="#2E3192"/>
+                        <stop offset="55%" stop-color="#0089CF"/>
+                        <stop offset="100%" stop-color="#ED1C24"/>
+                      </linearGradient>
+                    </defs>
+                    <rect x="4" y="10" width="272" height="10" rx="5" fill="#E9F3FB"/>
+                    <rect x="4" y="10" width="210" height="10" rx="5" fill="url(#orpGrad)"/>
+                    <circle cx="42" cy="15" r="7" fill="#FFFFFF" stroke="#2E3192" stroke-width="3"/>
+                    <circle cx="190" cy="15" r="7" fill="#FFFFFF" stroke="#ED1C24" stroke-width="3"/>
+                    <text x="4" y="36" fill="#2E3192" font-family="Plus Jakarta Sans, sans-serif" font-size="10.5" font-weight="700">-800 mV</text>
+                    <text x="115" y="36" fill="#0089CF" font-family="Plus Jakarta Sans, sans-serif" font-size="10.5" font-weight="700">Chống oxy hóa</text>
+                    <text x="228" y="36" fill="#ED1C24" font-family="Plus Jakarta Sans, sans-serif" font-size="10.5" font-weight="700">-200 mV</text>
+                  </svg>
+                </div>
+              </article>
+
+              <!-- Prop 02: Cụm phân tử nước nhỏ -->
+              <article class="ion-prop-card ion-prop-card--aqua">
+                <div class="ion-prop-card__top">
+                  <span class="ion-prop-card__icon" aria-hidden="true">
+                    <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="18" stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="128" cy="128" r="24"/>
+                      <circle cx="64" cy="76" r="18"/>
+                      <circle cx="192" cy="76" r="18"/>
+                      <circle cx="64" cy="184" r="18"/>
+                      <circle cx="192" cy="184" r="18"/>
+                      <line x1="109" y1="113" x2="78" y2="88"/>
+                      <line x1="147" y1="113" x2="178" y2="88"/>
+                      <line x1="109" y1="143" x2="78" y2="172"/>
+                      <line x1="147" y1="143" x2="178" y2="172"/>
+                    </svg>
+                  </span>
+                  <div class="ion-prop-card__badges">
+                    <span class="ion-prop-card__num">02</span>
+                    <span class="ion-metric-pill ion-metric-pill--aqua">Nhỏ bằng 1/5</span>
+                  </div>
+                </div>
+                <h4>Cụm phân tử nước siêu nhỏ</h4>
+                <p>
+                  Kích thước cụm phân tử chỉ <strong>bằng 1/5</strong> so với cụm phân tử nước thông thường (~0,5 nm), giúp thẩm thấu siêu nhanh qua màng tế bào và cấp nước tức thì.
+                </p>
+                <!-- Vector Cluster Size Comparison -->
+                <div class="ion-viz" aria-label="Minh họa cụm phân tử nước ion kiềm nhỏ bằng 1/5 nước thường">
+                  <svg class="ion-viz-svg" viewBox="0 0 280 46" fill="none" role="img" aria-label="So sánh kích thước cụm phân tử nước">
+                    <!-- Micro cluster (5 molecules) -->
+                    <circle cx="28" cy="18" r="5" fill="#0089CF"/>
+                    <circle cx="38" cy="12" r="4.5" fill="#2E3192"/>
+                    <circle cx="44" cy="22" r="5" fill="#0089CF"/>
+                    <circle cx="33" cy="27" r="4.5" fill="#38BDF8"/>
+                    <circle cx="22" cy="26" r="4" fill="#2E3192"/>
+                    <text x="58" y="21" fill="#2E3192" font-family="Plus Jakarta Sans, sans-serif" font-size="11" font-weight="800">1/5</text>
+                    <text x="58" y="34" fill="#475569" font-family="Be Vietnam Pro, sans-serif" font-size="9.5">Ion Kiềm (5–6 pt)</text>
+                    <line x1="150" y1="8" x2="150" y2="38" stroke="#CBD5E1" stroke-width="1.5" stroke-dasharray="3 3"/>
+                    <!-- Normal cluster (dense) -->
+                    <g fill="#94A3B8" opacity="0.85">
+                      <circle cx="176" cy="14" r="4.2"/><circle cx="185" cy="11" r="4.2"/><circle cx="194" cy="14" r="4.2"/>
+                      <circle cx="172" cy="23" r="4.2"/><circle cx="181" cy="20" r="4.2"/><circle cx="190" cy="22" r="4.2"/><circle cx="199" cy="22" r="4.2"/>
+                      <circle cx="176" cy="31" r="4.2"/><circle cx="185" cy="29" r="4.2"/><circle cx="194" cy="31" r="4.2"/>
+                    </g>
+                    <text x="210" y="21" fill="#64748B" font-family="Plus Jakarta Sans, sans-serif" font-size="10.5" font-weight="700">Nước thường</text>
+                    <text x="210" y="34" fill="#94A3B8" font-family="Be Vietnam Pro, sans-serif" font-size="9.5">(15–20 pt)</text>
+                  </svg>
+                </div>
+              </article>
+            </div>
+
+            <!-- Center Vector Hub Diagram -->
+            <div class="ion-hub" aria-hidden="true">
+              <div class="ion-hub__ring ion-hub__ring--outer"></div>
+              <div class="ion-hub__ring ion-hub__ring--inner"></div>
+              <div class="ion-hub__core">
+                <svg class="ion-hub__svg" viewBox="0 0 180 180" fill="none">
+                  <defs>
+                    <linearGradient id="dropGrad" x1="90" y1="20" x2="90" y2="162" gradientUnits="userSpaceOnUse">
+                      <stop offset="0%" stop-color="#38BDF8"/>
+                      <stop offset="52%" stop-color="#0089CF"/>
+                      <stop offset="100%" stop-color="#2E3192"/>
+                    </linearGradient>
+                  </defs>
+                  <circle cx="90" cy="90" r="84" stroke="rgba(46,49,146,0.14)" stroke-width="1.5" stroke-dasharray="5 5"/>
+                  <path d="M90 24C68 54 44 82 44 110a46 46 0 0 0 92 0c0-28-24-56-46-86z" fill="url(#dropGrad)"/>
+                  <path d="M66 108a24 24 0 0 0 22 24" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity="0.72"/>
+                  <circle cx="128" cy="52" r="16" fill="#ED1C24"/>
+                  <text x="128" y="56" text-anchor="middle" fill="#FFFFFF" font-family="Plus Jakarta Sans, sans-serif" font-size="11.5" font-weight="800">9+</text>
+                  <circle cx="48" cy="54" r="14" fill="#FFFFFF" stroke="#2E3192" stroke-width="2.5"/>
+                  <text x="48" y="58" text-anchor="middle" fill="#2E3192" font-family="Plus Jakarta Sans, sans-serif" font-size="10.5" font-weight="800">H₂</text>
+                </svg>
+                <div class="ion-hub__caption">
+                  <strong>TAZAWA</strong>
+                  <span>Nước I-on Kiềm</span>
+                  <em>pH 8.0 – 9.5</em>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Column: Đặc tính 03 & 04 -->
+            <div class="ion-props-col">
+              <!-- Prop 03: Giàu tính kiềm tự nhiên -->
+              <article class="ion-prop-card ion-prop-card--indigo">
+                <div class="ion-prop-card__top">
+                  <span class="ion-prop-card__icon" aria-hidden="true">
+                    <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="18" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M216 40C120 40 48 92 48 188c0 12 2 20 4 28 8 2 16 4 28 4 96 0 148-72 136-180z"/>
+                      <path d="M48 208L164 92"/>
+                      <path d="M108 148v-40"/>
+                      <path d="M108 148h40"/>
+                    </svg>
+                  </span>
+                  <div class="ion-prop-card__badges">
+                    <span class="ion-prop-card__num">03</span>
+                    <span class="ion-metric-pill ion-metric-pill--indigo">pH 8.0 – 9.5</span>
+                  </div>
+                </div>
+                <h4>Giàu tính kiềm tự nhiên</h4>
+                <p>
+                  Giàu tính kiềm tự nhiên như rau củ quả xanh với độ <strong>pH 8.0–9.5</strong> hoàn toàn từ điện phân — không hóa chất — giúp trung hòa axit dư thừa mỗi ngày.
+                </p>
+                <!-- Vector pH Scale Bar -->
+                <div class="ion-viz" aria-label="Thang đo độ kiềm tự nhiên pH 8.0 đến 9.5">
+                  <svg class="ion-viz-svg" viewBox="0 0 280 42" fill="none" role="img" aria-label="Thang pH từ trung tính 7.0 đến kiềm tự nhiên 9.5">
+                    <rect x="4" y="10" width="52" height="10" rx="4" fill="#FDE68A"/>
+                    <rect x="60" y="10" width="52" height="10" rx="4" fill="#86EFAC"/>
+                    <rect x="116" y="10" width="76" height="10" rx="4" fill="#0089CF"/>
+                    <rect x="196" y="10" width="80" height="10" rx="4" fill="#2E3192"/>
+                    <rect x="150" y="6" width="96" height="18" rx="9" fill="none" stroke="#ED1C24" stroke-width="2.2"/>
+                    <text x="12" y="36" fill="#64748B" font-family="Plus Jakarta Sans, sans-serif" font-size="10" font-weight="600">pH 6</text>
+                    <text x="72" y="36" fill="#64748B" font-family="Plus Jakarta Sans, sans-serif" font-size="10" font-weight="600">pH 7</text>
+                    <text x="156" y="36" fill="#2E3192" font-family="Plus Jakarta Sans, sans-serif" font-size="10.5" font-weight="800">pH 8.0 – 9.5 ★</text>
+                  </svg>
+                </div>
+              </article>
+
+              <!-- Prop 04: Giàu vi khoáng -->
+              <article class="ion-prop-card ion-prop-card--indigo-aqua">
+                <div class="ion-prop-card__top">
+                  <span class="ion-prop-card__icon" aria-hidden="true">
+                    <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="18" stroke-linecap="round" stroke-linejoin="round">
+                      <polygon points="128 24 216 74 216 182 128 232 40 182 40 74 128 24"/>
+                      <polyline points="40 74 128 128 216 74"/>
+                      <line x1="128" y1="128" x2="128" y2="232"/>
+                    </svg>
+                  </span>
+                  <div class="ion-prop-card__badges">
+                    <span class="ion-prop-card__num">04</span>
+                    <span class="ion-metric-pill ion-metric-pill--aqua">Khoáng ion tự nhiên</span>
+                  </div>
+                </div>
+                <h4>Giàu vi khoáng tự nhiên</h4>
+                <p>
+                  Bảo toàn hàm lượng vi khoáng tự nhiên thiết yếu dạng ion như <strong>Ca, Na, K, P</strong> và <strong>Mg<sup>2+</sup></strong>, giúp cơ thể dễ dàng hấp thu và nuôi dưỡng năng lượng bền bỉ.
+                </p>
+                <div class="ion-mineral-pills" aria-label="Danh sách vi khoáng tự nhiên">
+                  <span class="ion-mineral-badge">Ca<sup>2+</sup></span>
+                  <span class="ion-mineral-badge">Na<sup>+</sup></span>
+                  <span class="ion-mineral-badge">K<sup>+</sup></span>
+                  <span class="ion-mineral-badge">P</span>
+                  <span class="ion-mineral-badge ion-mineral-badge--accent">Mg<sup>2+</sup></span>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+
+        <!-- KHỐI B: 10 LỢI ÍCH CỦA NƯỚC I-ON KIỀM TAZAWA -->
+        <div class="ion-block ion-block--benefits reveal">
+          <div class="ion-benefits-header">
+            <div>
+              <span class="ion-block__tag ion-block__tag--red">Khối B • Chăm sóc sức khỏe toàn diện</span>
+              <h3>10 Lợi Ích Vàng Của Nước I-on Kiềm TAZAWA</h3>
+            </div>
+
+            <div class="benefit-filters" role="tablist" aria-label="Lọc nhóm lợi ích nước Ion Kiềm">
+              <button type="button" class="benefit-filter-btn is-active" role="tab" aria-selected="true" data-benefit-filter="all">
+                Tất cả (10)
+              </button>
+              <button type="button" class="benefit-filter-btn" role="tab" aria-selected="false" data-benefit-filter="detox">
+                Cấp nước &amp; Thanh lọc
+              </button>
+              <button type="button" class="benefit-filter-btn" role="tab" aria-selected="false" data-benefit-filter="balance">
+                Cân bằng &amp; Nội tạng
+              </button>
+              <button type="button" class="benefit-filter-btn" role="tab" aria-selected="false" data-benefit-filter="vitality">
+                Xương khớp &amp; Vận động
+              </button>
+            </div>
+          </div>
+
+          <div class="benefits-grid" id="benefits-grid">
+            <!-- 01: Cấp nước cho cơ thể -->
+            <article class="benefit-card" data-category="detox">
+              <div class="benefit-card__head">
+                <span class="benefit-card__icon" aria-hidden="true">
+                  <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="18" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M128 28c-30 42-68 80-68 120a68 68 0 0 0 136 0c0-40-38-78-68-120z"/>
+                    <path d="M96 154a32 32 0 0 0 32 30"/>
+                  </svg>
+                </span>
+                <span class="benefit-card__num">01</span>
+              </div>
+              <h4>Cấp nước cho cơ thể</h4>
+              <p>Cụm phân tử siêu nhỏ 1/5 thẩm thấu nhanh vào tế bào, bù nước hiệu quả hơn mỗi ngày.</p>
+            </article>
+
+            <!-- 02: Đào thải độc tố -->
+            <article class="benefit-card" data-category="detox">
+              <div class="benefit-card__head">
+                <span class="benefit-card__icon" aria-hidden="true">
+                  <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="18" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="184 36 216 68 184 100"/>
+                    <path d="M40 124a88 88 0 0 1 154-58l22 2"/>
+                    <polyline points="72 220 40 188 72 156"/>
+                    <path d="M216 132a88 88 0 0 1-154 58l-22-2"/>
+                  </svg>
+                </span>
+                <span class="benefit-card__num">02</span>
+              </div>
+              <h4>Đào thải độc tố</h4>
+              <p>Thúc đẩy tuần hoàn và thanh lọc tạp chất, hỗ trợ quá trình giải độc tự nhiên của cơ thể.</p>
+            </article>
+
+            <!-- 03: Chống lão hóa tự nhiên -->
+            <article class="benefit-card" data-category="detox">
+              <div class="benefit-card__head">
+                <span class="benefit-card__icon benefit-card__icon--red" aria-hidden="true">
+                  <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="18" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M128 32l20 56 56 20-56 20-20 56-20-56-56-20 56-20 20-56z"/>
+                    <path d="M196 164l8 22 22 8-22 8-8 22-8-22-22-8 22-8 8-22z"/>
+                  </svg>
+                </span>
+                <span class="benefit-card__num">03</span>
+              </div>
+              <h4>Chống lão hóa tự nhiên</h4>
+              <p>Giàu Hydrogen hoạt tính chống oxy hóa mạnh (ORP âm), bảo vệ tế bào và duy trì làn da tươi trẻ.</p>
+            </article>
+
+            <!-- 04: Giảm cân lành mạnh -->
+            <article class="benefit-card" data-category="vitality">
+              <div class="benefit-card__head">
+                <span class="benefit-card__icon" aria-hidden="true">
+                  <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="18" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="36" y="44" width="184" height="168" rx="28"/>
+                    <path d="M84 104a48 48 0 0 1 88 0"/>
+                    <line x1="128" y1="112" x2="152" y2="84"/>
+                    <line x1="88" y1="168" x2="168" y2="168"/>
+                  </svg>
+                </span>
+                <span class="benefit-card__num">04</span>
+              </div>
+              <h4>Giảm cân lành mạnh</h4>
+              <p>Hỗ trợ chuyển hóa năng lượng tối ưu, hạn chế tích tụ axit và duy trì vóc dáng cân đối.</p>
+            </article>
+
+            <!-- 05: Trung hòa axit dư – Cân bằng pH cơ thể -->
+            <article class="benefit-card" data-category="balance">
+              <div class="benefit-card__head">
+                <span class="benefit-card__icon benefit-card__icon--aqua" aria-hidden="true">
+                  <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="18" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="128" y1="40" x2="128" y2="212"/>
+                    <line x1="88" y1="212" x2="168" y2="212"/>
+                    <line x1="48" y1="76" x2="208" y2="76"/>
+                    <path d="M48 76l-24 60a28 28 0 0 0 48 0L48 76z"/>
+                    <path d="M208 76l-24 60a28 28 0 0 0 48 0l-24-60z"/>
+                  </svg>
+                </span>
+                <span class="benefit-card__num">05</span>
+              </div>
+              <h4>Trung hòa axit dư – Cân bằng pH cơ thể</h4>
+              <p>Tính kiềm tự nhiên pH 8.0–9.5 giúp đưa cơ thể trở về trạng thái cân bằng kiềm nhẹ lý tưởng.</p>
+            </article>
+
+            <!-- 06: Hỗ trợ tim mạch và huyết áp -->
+            <article class="benefit-card" data-category="balance">
+              <div class="benefit-card__head">
+                <span class="benefit-card__icon benefit-card__icon--red" aria-hidden="true">
+                  <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="18" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M128 216S36 164 36 98a50 50 0 0 1 92-28 50 50 0 0 1 92 28c0 66-92 118-92 118z"/>
+                    <polyline points="72 124 104 124 118 96 138 148 152 124 184 124"/>
+                  </svg>
+                </span>
+                <span class="benefit-card__num">06</span>
+              </div>
+              <h4>Hỗ trợ tim mạch và huyết áp</h4>
+              <p>Bổ sung vi khoáng K<sup>+</sup>, Mg<sup>2+</sup> dạng ion giúp hỗ trợ lưu thông máu và ổn định huyết áp.</p>
+            </article>
+
+            <!-- 07: Phòng ngừa loãng xương -->
+            <article class="benefit-card" data-category="vitality">
+              <div class="benefit-card__head">
+                <span class="benefit-card__icon" aria-hidden="true">
+                  <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="18" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M128 28l76 30v58c0 54-32 92-76 112-44-20-76-58-76-112V58l76-30z"/>
+                    <line x1="128" y1="88" x2="128" y2="160"/>
+                    <line x1="92" y1="124" x2="164" y2="124"/>
+                  </svg>
+                </span>
+                <span class="benefit-card__num">07</span>
+              </div>
+              <h4>Phòng ngừa loãng xương</h4>
+              <p>Cung cấp Canxi (Ca<sup>2+</sup>) và khoáng chất tự nhiên dễ hấp thu, góp phần bảo vệ mật độ xương.</p>
+            </article>
+
+            <!-- 08: Giúp gan khỏe hơn -->
+            <article class="benefit-card" data-category="balance">
+              <div class="benefit-card__head">
+                <span class="benefit-card__icon benefit-card__icon--aqua" aria-hidden="true">
+                  <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="18" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M128 220c-44-20-76-56-76-108V60l76-28 76 28v52c0 52-32 88-76 108z"/>
+                    <path d="M164 92c-36 0-64 20-64 56 0 4 1 8 2 12 4 1 8 2 12 2 36 0 56-28 50-70z"/>
+                    <line x1="100" y1="160" x2="144" y2="116"/>
+                  </svg>
+                </span>
+                <span class="benefit-card__num">08</span>
+              </div>
+              <h4>Giúp gan khỏe hơn</h4>
+              <p>Giảm áp lực chuyển hóa axit và chất oxy hóa, đồng hành bảo vệ chức năng gan mỗi ngày.</p>
+            </article>
+
+            <!-- 09: Tăng cường vận động -->
+            <article class="benefit-card" data-category="vitality">
+              <div class="benefit-card__head">
+                <span class="benefit-card__icon benefit-card__icon--red" aria-hidden="true">
+                  <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="18" stroke-linecap="round" stroke-linejoin="round">
+                    <polygon points="148 24 56 140 124 140 108 232 200 116 132 116 148 24"/>
+                  </svg>
+                </span>
+                <span class="benefit-card__num">09</span>
+              </div>
+              <h4>Tăng cường vận động</h4>
+              <p>Bù nước &amp; điện giải tức thì, hỗ trợ trung hòa axit lactic giúp phục hồi thể lực nhanh chóng.</p>
+            </article>
+
+            <!-- 10: Hỗ trợ và làm sạch hệ tiêu hóa -->
+            <article class="benefit-card" data-category="balance">
+              <div class="benefit-card__head">
+                <span class="benefit-card__icon benefit-card__icon--aqua" aria-hidden="true">
+                  <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="18" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M52 84c20-16 44-16 64 0s44 16 64 0 24-12 24-12"/>
+                    <path d="M52 132c20-16 44-16 64 0s44 16 64 0 24-12 24-12"/>
+                    <path d="M52 180c20-16 44-16 64 0s44 16 64 0 24-12 24-12"/>
+                  </svg>
+                </span>
+                <span class="benefit-card__num">10</span>
+              </div>
+              <h4>Hỗ trợ và làm sạch hệ tiêu hóa</h4>
+              <p>Làm dịu môi trường axit dạ dày, thanh lọc đường ruột và hỗ trợ hấp thu dưỡng chất tốt hơn.</p>
+            </article>
           </div>
         </div>
       </div>
@@ -1143,6 +1658,254 @@
     </section>
 
     <!-- ====================================================================
+         SECTION 9B: MEDIA & COMMUNITY (YouTube Window Player + Live Facebook)
+         ==================================================================== -->
+    <section class="section section--ice" id="truyen-thong">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <span class="eyebrow">
+            <span class="eyebrow__dot" aria-hidden="true"></span>
+            Kênh Truyền Thông &amp; Cộng Đồng Chính Thức
+          </span>
+          <h2 class="section-title">
+            Khám phá <span class="accent">TAZAWA Việt Nam</span> qua Video &amp; Fanpage
+          </h2>
+          <p class="section-desc">
+            Theo dõi câu chuyện sản xuất chuẩn Nhật Bản tại Đảo Ngọc qua phim giới thiệu chính thức và cập nhật tin tức, sự kiện xanh mới nhất trực tiếp trên Facebook Fanpage Tazawa Việt Nam.
+          </p>
+        </div>
+
+        <div class="media-community-grid">
+          <!-- YouTube 16:9 Window Player -->
+          <article class="yt-window reveal" aria-labelledby="yt-player-title">
+            <div class="yt-window__chrome">
+              <div class="yt-window__dots" aria-hidden="true">
+                <span class="yt-dot yt-dot--red"></span>
+                <span class="yt-dot yt-dot--aqua"></span>
+                <span class="yt-dot yt-dot--indigo"></span>
+              </div>
+              <div class="yt-window__title-wrap">
+                <svg class="yt-window__brand-icon" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true">
+                  <path d="M234.49 77.67a28 28 0 0 0-19.7-19.83C197.39 53.17 128 53.17 128 53.17s-69.39 0-86.79 4.67a28 28 0 0 0-19.7 19.83C16.84 95.21 16.84 128 16.84 128s0 32.79 4.67 50.33a28 28 0 0 0 19.7 19.83c17.4 4.67 86.79 4.67 86.79 4.67s69.39 0 86.79-4.67a28 28 0 0 0 19.7-19.83c4.67-17.54 4.67-50.33 4.67-50.33s0-32.79-4.67-50.33zM105.78 160V96l56.44 32-56.44 32z"/>
+                </svg>
+                <h3 class="yt-window__title" id="yt-player-title">Giới thiệu về Tazawa Việt Nam</h3>
+              </div>
+              <span class="yt-window__badge">Official HD</span>
+            </div>
+
+            <div class="yt-window__frame">
+              <iframe
+                src="https://www.youtube.com/embed/SZGxeDjT7HY?start=1&amp;rel=0"
+                title="Giới thiệu về Tazawa Việt Nam"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen
+              ></iframe>
+            </div>
+
+            <div class="yt-window__footer">
+              <div>
+                <div class="yt-window__caption-title">Giới thiệu về Tazawa Việt Nam</div>
+                <p class="yt-window__caption-sub">
+                  Hành trình chắt lọc vị tinh khiết từ Đảo Ngọc, công nghệ điện giải Nhật Bản và dây chuyền chai thủy tinh Vòng Quay Xanh.
+                </p>
+              </div>
+              <a
+                href="https://www.youtube.com/watch?v=SZGxeDjT7HY&amp;t=1s"
+                class="btn btn--outline btn--sm"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Mở trên YouTube
+                <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M184 144v56a16 16 0 0 1-16 16H56a16 16 0 0 1-16-16V88a16 16 0 0 1 16-16h56"/>
+                  <polyline points="152 40 216 40 216 104"/>
+                  <line x1="120" y1="136" x2="216" y2="40"/>
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Live Facebook Fanpage Embed Card -->
+          <aside class="fb-card reveal" aria-labelledby="fb-card-title">
+            <div class="fb-card__head">
+              <div class="fb-card__brand">
+                <span class="fb-card__icon" aria-hidden="true">
+                  <svg viewBox="0 0 256 256" fill="currentColor">
+                    <path d="M128 24a104 104 0 1 0 16 206.76V156h-24a8 8 0 0 1 0-16h24v-24a36 36 0 0 1 36-36h16a8 8 0 0 1 0 16h-16a20 20 0 0 0-20 20v24h28a8 8 0 0 1 0 16h-28v71.82A104.06 104.06 0 0 0 128 24z"/>
+                  </svg>
+                </span>
+                <div>
+                  <h3 class="fb-card__title" id="fb-card-title">TAZAWA Việt Nam</h3>
+                  <div class="fb-card__sub">
+                    <span class="fb-live-dot" aria-hidden="true"></span>
+                    Fanpage Facebook Chính Thức
+                  </div>
+                </div>
+              </div>
+              <span class="fb-card__tag">Live Feed</span>
+            </div>
+
+            <div class="fb-card__embed-wrap">
+              <!-- Branded Fallback Backdrop (visible if browser blocks 3rd-party iframe) -->
+              <div class="fb-fallback" aria-hidden="true">
+                <img src="assets/images/logo-tazawa.svg" alt="" width="128" height="36">
+                <p>Theo dõi các hoạt động cộng đồng, ưu đãi giao nước và sự kiện xanh mới nhất của Tazawa Việt Nam trên Facebook.</p>
+              </div>
+
+              <iframe
+                class="fb-card__iframe"
+                src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2F100117532511812&amp;tabs=timeline&amp;width=380&amp;height=410&amp;small_header=false&amp;adapt_container_width=true&amp;hide_cover=false&amp;show_facepile=true"
+                width="380"
+                height="410"
+                style="border:none; overflow:hidden;"
+                scrolling="no"
+                frameborder="0"
+                loading="lazy"
+                allowfullscreen="true"
+                allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
+                title="Live Facebook Fanpage Tazawa Việt Nam"
+              ></iframe>
+            </div>
+
+            <div class="fb-card__footer">
+              <a
+                href="https://www.facebook.com/100117532511812?ref=embed_page"
+                class="btn btn--primary fb-card__cta"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true">
+                  <path d="M128 24a104 104 0 1 0 16 206.76V156h-24a8 8 0 0 1 0-16h24v-24a36 36 0 0 1 36-36h16a8 8 0 0 1 0 16h-16a20 20 0 0 0-20 20v24h28a8 8 0 0 1 0 16h-28v71.82A104.06 104.06 0 0 0 128 24z"/>
+                </svg>
+                Truy cập Fanpage Facebook
+                <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="40" y1="128" x2="216" y2="128"/>
+                  <polyline points="144 56 216 128 144 200"/>
+                </svg>
+              </a>
+              <p class="fb-card__note">
+                Nếu trình duyệt chặn khung nhúng bên thứ 3, vui lòng nhấn nút trên để xem trực tiếp trên Facebook.
+              </p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 9C: CINEMATIC VIDEO OUTRO SHOWCASE (Before Contact & Footer)
+         ==================================================================== -->
+    <section class="section section--indigo outro-section" id="video-outro" aria-labelledby="outro-title">
+      <div class="container">
+        <div class="outro-grid">
+          <div class="outro-copy reveal">
+            <span class="eyebrow eyebrow--inverse">
+              <span class="eyebrow__dot" aria-hidden="true"></span>
+              Tazawa Commercial Film • Đảo Ngọc Phú Quốc
+            </span>
+            <h2 class="section-title" id="outro-title">
+              Trải nghiệm <span class="accent-aqua">Vị Tinh Khiết</span> — Đồng hành kiến tạo tương lai xanh
+            </h2>
+            <p class="section-desc">
+              Mỗi chai nước thủy tinh Tazawa trao tay là một cam kết về sức khỏe, thẩm mỹ 5 sao và hành động thiết thực giảm thiểu rác thải nhựa cho Đảo Ngọc Phú Quốc và Việt Nam.
+            </p>
+
+            <div class="outro-highlights">
+              <div class="outro-stat">
+                <strong>0%</strong>
+                <span>Nhựa dùng một lần với Vòng Quay Xanh</span>
+              </div>
+              <div class="outro-stat">
+                <strong>100%</strong>
+                <span>Công nghệ lọc &amp; điện giải Nhật Bản</span>
+              </div>
+            </div>
+
+            <div class="outro-actions">
+              <a href="#lien-he" class="btn btn--red">
+                Hợp tác cùng Tazawa ngay
+                <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="40" y1="128" x2="216" y2="128"/>
+                  <polyline points="144 56 216 128 144 200"/>
+                </svg>
+              </a>
+              <a href="tel:19003316" class="btn btn--ghost-inverse">
+                Hotline: 1900 3316
+              </a>
+            </div>
+          </div>
+
+          <div class="outro-player reveal" id="outro-player">
+            <div class="outro-player__stage">
+              <video
+                class="outro-player__video"
+                id="outro-video"
+                muted
+                loop
+                playsinline
+                preload="metadata"
+                poster="assets/images/hero-glass-bottle.jpg"
+              >
+                <source src="assets/videos/tazawa-outro.mp4" type="video/mp4">
+              </video>
+
+              <!-- Center Play/Pause Overlay Trigger -->
+              <button
+                type="button"
+                class="outro-center-btn"
+                id="outro-center-toggle"
+                aria-label="Phát hoặc tạm dừng video Outro Tazawa"
+                aria-pressed="false"
+              >
+                <svg class="icon-play" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true">
+                  <polygon points="84 52 204 128 84 204 84 52"/>
+                </svg>
+                <svg class="icon-pause" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true">
+                  <rect x="68" y="52" width="42" height="152" rx="10"/>
+                  <rect x="146" y="52" width="42" height="152" rx="10"/>
+                </svg>
+              </button>
+
+              <!-- Sleek Bottom Controls -->
+              <div class="outro-controls" role="group" aria-label="Điều khiển video Outro">
+                <button type="button" class="outro-ctrl-btn" id="outro-play-btn" aria-label="Tạm dừng video Outro" aria-pressed="false">
+                  <svg class="icon-pause" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true">
+                    <rect x="68" y="52" width="42" height="152" rx="10"/>
+                    <rect x="146" y="52" width="42" height="152" rx="10"/>
+                  </svg>
+                  <svg class="icon-play" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true">
+                    <polygon points="84 52 204 128 84 204 84 52"/>
+                  </svg>
+                  <span id="outro-play-label">Phát</span>
+                </button>
+
+                <div class="outro-progress" aria-hidden="true">
+                  <div class="outro-progress__fill" id="outro-progress-fill"></div>
+                </div>
+
+                <button type="button" class="outro-ctrl-btn" id="outro-mute-btn" aria-label="Bật âm thanh video Outro" aria-pressed="true">
+                  <svg class="icon-muted" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M80 168H32a8 8 0 0 1-8-8V96a8 8 0 0 1 8-8h48l72-56v192l-72-56z"/>
+                    <line x1="240" y1="104" x2="192" y2="152"/>
+                    <line x1="240" y1="152" x2="192" y2="104"/>
+                  </svg>
+                  <svg class="icon-unmuted" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M80 168H32a8 8 0 0 1-8-8V96a8 8 0 0 1 8-8h48l72-56v192l-72-56z"/>
+                    <path d="M190.6 93.4a48 48 0 0 1 0 69.2"/>
+                    <path d="M218.9 65.1a88 88 0 0 1 0 125.8"/>
+                  </svg>
+                  <span id="outro-mute-label">Bật tiếng</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
          SECTION 10: B2B CONSULTATION & CONTACT
          ==================================================================== -->
     <section class="section section--ice-solid" id="lien-he">
@@ -1311,20 +2074,20 @@
           <ul class="footer-links">
             <li><a href="#san-pham">Chai Thủy Tinh Cao Cấp 500ml</a></li>
             <li><a href="#san-pham">Nước Ion Kiềm 350ml / 475ml / 700ml</a></li>
-            <li><a href="#san-pham">Bình Ion Kiềm 19L</a></li>
+            <li><a href="#ion-kiem">4 Đặc tính &amp; 10 Lợi ích Ion Kiềm</a></li>
             <li><a href="#vong-quay-xanh">Chu trình Vòng Quay Xanh</a></li>
             <li><a href="#so-sanh">So sánh Khoa học</a></li>
           </ul>
         </div>
 
         <div class="footer-col">
-          <h4>Liên hệ</h4>
+          <h4>Liên hệ &amp; Kênh chính thức</h4>
           <ul class="footer-links">
             <li><a href="tel:19003316">Hotline: <strong>1900 3316</strong></a></li>
             <li><a href="mailto:info@tazawavina.com">Email: info@tazawavina.com</a></li>
-            <li>Website: www.Tazawa.com</li>
+            <li><a href="https://www.facebook.com/100117532511812?ref=embed_page" target="_blank" rel="noopener noreferrer">Facebook Fanpage Tazawa</a></li>
+            <li><a href="https://www.youtube.com/watch?v=SZGxeDjT7HY&amp;t=1s" target="_blank" rel="noopener noreferrer">YouTube Giới thiệu Tazawa</a></li>
             <li>Ấp Suối Lớn, Đặc khu Phú Quốc, Tỉnh An Giang</li>
-            <li>MST: 1702236618</li>
           </ul>
         </div>
       </div>

@@ -382,4 +382,219 @@
   /* Current year in footer */
   const yearEl = document.getElementById('current-year');
   if (yearEl) yearEl.textContent = String(new Date().getFullYear());
+
+  /* ------------------------------------------------------------------------
+     8. Fullscreen Video Hero Controls (Play/Pause, Mute/Unmute, Reduced Motion)
+     ------------------------------------------------------------------------ */
+  const heroVideo = document.getElementById('hero-bg-video');
+  const heroPlayBtn = document.getElementById('hero-video-play');
+  const heroPlayLabel = document.getElementById('hero-play-label');
+  const heroMuteBtn = document.getElementById('hero-video-mute');
+  const heroMuteLabel = document.getElementById('hero-mute-label');
+
+  if (heroVideo) {
+    let heroUserPaused = prefersReducedMotion;
+
+    function syncHeroPlayUI() {
+      const paused = heroVideo.paused;
+      heroPlayBtn?.classList.toggle('is-paused', paused);
+      heroPlayBtn?.setAttribute('aria-pressed', String(paused));
+      heroPlayBtn?.setAttribute('aria-label', paused ? 'Phát video nền' : 'Tạm dừng video nền');
+      if (heroPlayLabel) heroPlayLabel.textContent = paused ? 'Phát video' : 'Tạm dừng';
+    }
+
+    function syncHeroMuteUI() {
+      const unmuted = !heroVideo.muted;
+      heroMuteBtn?.classList.toggle('is-unmuted', unmuted);
+      heroMuteBtn?.setAttribute('aria-pressed', String(heroVideo.muted));
+      heroMuteBtn?.setAttribute('aria-label', unmuted ? 'Tắt âm thanh video nền' : 'Bật âm thanh video nền');
+      if (heroMuteLabel) heroMuteLabel.textContent = unmuted ? 'Tắt tiếng' : 'Bật tiếng';
+    }
+
+    if (prefersReducedMotion) {
+      heroVideo.pause();
+    } else {
+      const p = heroVideo.play();
+      if (p && typeof p.catch === 'function') p.catch(() => syncHeroPlayUI());
+    }
+    syncHeroPlayUI();
+    syncHeroMuteUI();
+
+    heroVideo.addEventListener('play', syncHeroPlayUI);
+    heroVideo.addEventListener('pause', syncHeroPlayUI);
+
+    heroPlayBtn?.addEventListener('click', () => {
+      if (heroVideo.paused) {
+        heroUserPaused = false;
+        const p = heroVideo.play();
+        if (p && typeof p.catch === 'function') p.catch(() => {});
+      } else {
+        heroUserPaused = true;
+        heroVideo.pause();
+      }
+      syncHeroPlayUI();
+    });
+
+    heroMuteBtn?.addEventListener('click', () => {
+      heroVideo.muted = !heroVideo.muted;
+      if (!heroVideo.muted && heroVideo.paused) {
+        heroUserPaused = false;
+        const p = heroVideo.play();
+        if (p && typeof p.catch === 'function') p.catch(() => {});
+      }
+      syncHeroMuteUI();
+    });
+
+    if ('IntersectionObserver' in window) {
+      const heroVisObs = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (!entry.isIntersecting && !heroVideo.paused) {
+              heroVideo.pause();
+            } else if (entry.isIntersecting && !heroUserPaused && !prefersReducedMotion) {
+              const p = heroVideo.play();
+              if (p && typeof p.catch === 'function') p.catch(() => {});
+            }
+          });
+        },
+        { threshold: 0.1 }
+      );
+      heroVisObs.observe(heroVideo);
+    }
+  }
+
+  /* ------------------------------------------------------------------------
+     9. 10 Benefits Interactive Filter (Ion-Alkaline Section)
+     ------------------------------------------------------------------------ */
+  const benefitFilterBtns = Array.from(document.querySelectorAll('[data-benefit-filter]'));
+  const benefitCards = Array.from(document.querySelectorAll('#benefits-grid .benefit-card'));
+
+  function applyBenefitFilter(btn) {
+    const category = btn.dataset.benefitFilter || 'all';
+    benefitFilterBtns.forEach((b) => {
+      const active = b === btn;
+      b.classList.toggle('is-active', active);
+      b.setAttribute('aria-selected', String(active));
+    });
+    benefitCards.forEach((card) => {
+      const match = category === 'all' || card.dataset.category === category;
+      card.classList.toggle('is-hidden', !match);
+    });
+  }
+
+  benefitFilterBtns.forEach((btn) => {
+    btn.addEventListener('click', () => applyBenefitFilter(btn));
+    btn.addEventListener('keydown', (e) => {
+      const idx = benefitFilterBtns.indexOf(btn);
+      if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
+        e.preventDefault();
+        const nextIdx = (idx + (e.key === 'ArrowRight' ? 1 : -1) + benefitFilterBtns.length) % benefitFilterBtns.length;
+        applyBenefitFilter(benefitFilterBtns[nextIdx]);
+        benefitFilterBtns[nextIdx].focus();
+      }
+    });
+  });
+
+  /* ------------------------------------------------------------------------
+     10. Cinematic Video Outro (Viewport Autoplay + Interactive Controls)
+     ------------------------------------------------------------------------ */
+  const outroPlayer = document.getElementById('outro-player');
+  const outroVideo = document.getElementById('outro-video');
+  const outroCenterBtn = document.getElementById('outro-center-toggle');
+  const outroPlayBtn = document.getElementById('outro-play-btn');
+  const outroPlayLabel = document.getElementById('outro-play-label');
+  const outroMuteBtn = document.getElementById('outro-mute-btn');
+  const outroMuteLabel = document.getElementById('outro-mute-label');
+  const outroProgressFill = document.getElementById('outro-progress-fill');
+
+  if (outroVideo && outroPlayer) {
+    let outroUserPaused = prefersReducedMotion;
+
+    function syncOutroPlayUI() {
+      const playing = !outroVideo.paused && !outroVideo.ended;
+      outroPlayer.classList.toggle('is-playing', playing);
+      outroCenterBtn?.setAttribute('aria-pressed', String(playing));
+      outroPlayBtn?.setAttribute('aria-pressed', String(!playing));
+      outroPlayBtn?.setAttribute('aria-label', playing ? 'Tạm dừng video Outro' : 'Phát video Outro');
+      if (outroPlayLabel) outroPlayLabel.textContent = playing ? 'Tạm dừng' : 'Phát';
+    }
+
+    function syncOutroMuteUI() {
+      const unmuted = !outroVideo.muted;
+      outroMuteBtn?.classList.toggle('is-unmuted', unmuted);
+      outroMuteBtn?.setAttribute('aria-pressed', String(outroVideo.muted));
+      outroMuteBtn?.setAttribute('aria-label', unmuted ? 'Tắt âm thanh video Outro' : 'Bật âm thanh video Outro');
+      if (outroMuteLabel) outroMuteLabel.textContent = unmuted ? 'Tắt tiếng' : 'Bật tiếng';
+    }
+
+    function toggleOutroPlay() {
+      if (outroVideo.paused) {
+        outroUserPaused = false;
+        const p = outroVideo.play();
+        if (p && typeof p.catch === 'function') p.catch(() => syncOutroPlayUI());
+      } else {
+        outroUserPaused = true;
+        outroVideo.pause();
+      }
+      syncOutroPlayUI();
+    }
+
+    outroCenterBtn?.addEventListener('click', toggleOutroPlay);
+    outroPlayBtn?.addEventListener('click', toggleOutroPlay);
+
+    outroMuteBtn?.addEventListener('click', () => {
+      outroVideo.muted = !outroVideo.muted;
+      if (!outroVideo.muted && outroVideo.paused) {
+        outroUserPaused = false;
+        const p = outroVideo.play();
+        if (p && typeof p.catch === 'function') p.catch(() => {});
+      }
+      syncOutroMuteUI();
+    });
+
+    outroVideo.addEventListener('play', syncOutroPlayUI);
+    outroVideo.addEventListener('pause', syncOutroPlayUI);
+    outroVideo.addEventListener('timeupdate', () => {
+      if (outroProgressFill && outroVideo.duration > 0) {
+        const pct = Math.min(100, (outroVideo.currentTime / outroVideo.duration) * 100);
+        outroProgressFill.style.width = pct.toFixed(1) + '%';
+      }
+    });
+
+    syncOutroPlayUI();
+    syncOutroMuteUI();
+
+    if ('IntersectionObserver' in window && !prefersReducedMotion) {
+      const outroObserver = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting && !outroUserPaused) {
+              const p = outroVideo.play();
+              if (p && typeof p.catch === 'function') p.catch(() => syncOutroPlayUI());
+            } else if (!entry.isIntersecting && !outroVideo.paused) {
+              outroVideo.pause();
+            }
+          });
+        },
+        { threshold: 0.35 }
+      );
+      outroObserver.observe(outroPlayer);
+    }
+  }
+
+  /* ------------------------------------------------------------------------
+     11. Responsive Facebook Page Plugin Width Adaptation (Mobile 375px Safe)
+     ------------------------------------------------------------------------ */
+  const fbEmbedWrap = document.querySelector('.fb-card__embed-wrap');
+  const fbIframe = document.querySelector('.fb-card__iframe');
+  if (fbEmbedWrap && fbIframe) {
+    const availableWidth = Math.max(260, Math.min(380, Math.floor(fbEmbedWrap.clientWidth - 20)));
+    if (availableWidth < 380) {
+      fbIframe.setAttribute('width', String(availableWidth));
+      const currentSrc = fbIframe.getAttribute('src') || '';
+      if (currentSrc.includes('width=380')) {
+        fbIframe.setAttribute('src', currentSrc.replace('width=380', 'width=' + availableWidth));
+      }
+    }
+  }
 })();
