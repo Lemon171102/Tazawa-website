@@ -103,50 +103,97 @@
   });
 
   /* ------------------------------------------------------------------------
-     4. Interactive 7-Step Green Loop ("Chu trình Vòng Quay Xanh")
+     3B. Product Card Variant Switcher ("chai mẫu" renders)
+     ------------------------------------------------------------------------ */
+  const productCards = Array.from(document.querySelectorAll('[data-product-card]'));
+  productCards.forEach((card) => {
+    const imgEl = card.querySelector('[data-product-img]');
+    const variantBtns = Array.from(card.querySelectorAll('[data-product-variant]'));
+    if (!imgEl || !variantBtns.length) return;
+
+    variantBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const nextSrc = btn.dataset.src;
+        const nextAlt = btn.dataset.alt || imgEl.alt;
+        if (!nextSrc || btn.getAttribute('aria-pressed') === 'true') return;
+
+        variantBtns.forEach((b) => {
+          const active = b === btn;
+          b.classList.toggle('is-active', active);
+          b.setAttribute('aria-pressed', String(active));
+        });
+
+        if (prefersReducedMotion) {
+          imgEl.src = nextSrc;
+          imgEl.alt = nextAlt;
+          return;
+        }
+
+        imgEl.classList.add('is-swapping');
+        window.setTimeout(() => {
+          imgEl.src = nextSrc;
+          imgEl.alt = nextAlt;
+          imgEl.classList.remove('is-swapping');
+        }, 140);
+      });
+    });
+  });
+
+  /* ------------------------------------------------------------------------
+     4. Interactive 7-Step Circular Green Loop ("Chu trình Vòng Quay Xanh")
      ------------------------------------------------------------------------ */
   const loopStepsData = [
     {
       num: '01',
       title: 'Nước Tinh Khiết Đến Với Bạn',
-      text: 'Tại nhà máy hiện đại của Tazawa, nguồn nước tinh khiết thượng hạng được cẩn trọng đóng gói vào những chai thủy tinh được thiết kế tinh xảo. Đây là sự khởi đầu của một trải nghiệm đẳng cấp.'
+      text: 'Tại nhà máy hiện đại của Tazawa, nguồn nước tinh khiết thượng hạng được cẩn trọng đóng gói vào những chai thủy tinh được thiết kế tinh xảo. Đây là sự khởi đầu của một trải nghiệm đẳng cấp.',
+      highlight: 'Chiết rót tự động trong môi trường phòng sạch đạt chuẩn ISO 22000:2018.'
     },
     {
       num: '02',
       title: 'Sẵn Sàng Vận Chuyển',
-      text: 'Các chai Tazawa được vận chuyển và tập kết khoa học tại các điểm phân phối trên Đảo Ngọc, sẵn sàng cho hành trình mang vị ngon tinh khiết đến khách hàng.'
+      text: 'Các chai Tazawa được vận chuyển và tập kết khoa học tại các điểm phân phối trên Đảo Ngọc, sẵn sàng cho hành trình mang vị ngon tinh khiết đến khách hàng.',
+      highlight: 'Bảo quản mát, sắp xếp chuyên dụng hạn chế tối đa va chạm trong khâu vận chuyển.'
     },
     {
       num: '03',
       title: 'Tazawa Đến Tận Nơi',
-      text: 'Những chai nước chất lượng đạt chuẩn ISO 22000:2018 được đội ngũ Tazawa giao trực tiếp đến resort, khách sạn, nhà hàng và cơ sở của bạn một cách an toàn và tiện lợi.'
+      text: 'Những chai nước chất lượng đạt chuẩn ISO 22000:2018 được đội ngũ Tazawa giao trực tiếp đến resort, khách sạn, nhà hàng và cơ sở của bạn một cách an toàn và tiện lợi.',
+      highlight: 'Giao nhận đúng lịch định kỳ giúp bộ phận F&B và Housekeeping chủ động tồn kho.'
     },
     {
       num: '04',
       title: 'Khoảnh Khắc Thưởng Thức',
-      text: 'Khách lưu trú và thực khách được tận hưởng sự sảng khoái, vị tươi mát tinh khiết đặc trưng của Tazawa trong không gian sang trọng, hoàn toàn không nhựa dùng một lần.'
+      text: 'Khách lưu trú và thực khách được tận hưởng sự sảng khoái, vị tươi mát tinh khiết đặc trưng của Tazawa trong không gian sang trọng, hoàn toàn không nhựa dùng một lần.',
+      highlight: 'Nâng tầm thẩm mỹ bàn tiệc 5 sao và lan tỏa thông điệp du lịch xanh bền vững.'
     },
     {
       num: '05',
       title: 'Chai Về Nguồn',
-      text: 'Sau khi sử dụng, những chai thủy tinh Tazawa rỗng được đội ngũ của chúng tôi thu gom cẩn thận trong các thùng chuyên dụng từ các điểm bán hàng hoặc cơ sở của bạn.'
+      text: 'Sau khi sử dụng, những chai thủy tinh Tazawa rỗng được đội ngũ của chúng tôi thu gom cẩn thận trong các thùng chuyên dụng từ các điểm bán hàng hoặc cơ sở của bạn.',
+      highlight: 'Thu gom tận nơi miễn phí đồng bộ cùng lịch giao hàng — gọn nhẹ cho đối tác.'
     },
     {
       num: '06',
       title: 'Tái Ngộ Nhà Máy',
-      text: 'Tất cả chai thủy tinh đã thu gom được đưa trở về nhà máy đóng chai Tazawa tại Ấp Suối Lớn, Phú Quốc, chuẩn bị bước vào quy trình tái tạo cho một "cuộc sống" mới.'
+      text: 'Tất cả chai thủy tinh đã thu gom được đưa trở về nhà máy đóng chai Tazawa tại Ấp Suối Lớn, Phú Quốc, chuẩn bị bước vào quy trình tái tạo cho một "cuộc sống" mới.',
+      highlight: 'Phân loại và kiểm định độ nguyên vẹn của từng vỏ chai trước khi đưa vào dây chuyền.'
     },
     {
       num: '07',
       title: 'Sạch Tinh Tươm, An Toàn Tuyệt Đối',
-      text: 'Mỗi chai trải qua quy trình rửa, vệ sinh và tiệt trùng hiện đại chuẩn quốc tế, đảm bảo sạch sẽ hoàn hảo và an toàn tuyệt đối để tiếp tục khép kín chu trình xanh — giảm thiểu rác thải nhựa & CO2.'
+      text: 'Mỗi chai trải qua quy trình rửa, vệ sinh và tiệt trùng hiện đại chuẩn quốc tế, đảm bảo sạch sẽ hoàn hảo và an toàn tuyệt đối để tiếp tục khép kín chu trình xanh — giảm thiểu rác thải nhựa & CO2.',
+      highlight: 'Tiệt trùng đa tầng kết hợp kiểm tra quang học đảm bảo an toàn tuyệt đối cho vòng đời mới.'
     }
   ];
 
-  const loopButtons = Array.from(document.querySelectorAll('#loop-grid .loop-step'));
+  const loopButtons = Array.from(document.querySelectorAll('#loop-wheel .loop-node'));
+  const loopDots = Array.from(document.querySelectorAll('.loop-dots .loop-dot'));
   const loopLabel = document.getElementById('loop-step-label');
+  const loopNumEl = document.getElementById('loop-step-num');
   const loopTitle = document.getElementById('loop-step-title');
   const loopText = document.getElementById('loop-step-text');
+  const loopHighlight = document.getElementById('loop-step-highlight');
   const loopPrev = document.getElementById('loop-prev');
   const loopNext = document.getElementById('loop-next');
   let activeLoopIndex = 0;
@@ -159,12 +206,19 @@
       btn.classList.toggle('is-active', isActive);
       btn.setAttribute('aria-pressed', String(isActive));
     });
+    loopDots.forEach((dot, i) => {
+      const isActive = i === activeLoopIndex;
+      dot.classList.toggle('is-active', isActive);
+      dot.setAttribute('aria-pressed', String(isActive));
+    });
     if (loopLabel) loopLabel.textContent = `Bước ${item.num} / 07 — Chu trình Vòng Quay Xanh`;
+    if (loopNumEl) loopNumEl.textContent = item.num;
     if (loopTitle) loopTitle.textContent = item.title;
     if (loopText) loopText.textContent = item.text;
+    if (loopHighlight) loopHighlight.textContent = item.highlight;
   }
 
-  loopButtons.forEach((btn) => {
+  [...loopButtons, ...loopDots].forEach((btn) => {
     btn.addEventListener('click', () => {
       const idx = Number(btn.dataset.step);
       if (!Number.isNaN(idx)) renderLoopStep(idx);
@@ -556,6 +610,197 @@
         benefitFilterBtns[nextIdx].focus();
       }
     });
+  });
+
+  /* ------------------------------------------------------------------------
+     9B. Reusable Horizontal Section Carousels (30s Auto-Advance + Swipe)
+     ------------------------------------------------------------------------ */
+  const sectionCarousels = Array.from(document.querySelectorAll('[data-section-carousel]'));
+
+  sectionCarousels.forEach((root) => {
+    const viewport = root.querySelector('[data-carousel-viewport]');
+    const track = root.querySelector('[data-carousel-track]');
+    const slides = Array.from(root.querySelectorAll('[data-carousel-slide]'));
+    const tabs = Array.from(root.querySelectorAll('[data-carousel-goto]'));
+    const prevBtn = root.querySelector('[data-carousel-prev]');
+    const nextBtn = root.querySelector('[data-carousel-next]');
+    const toggleBtn = root.querySelector('[data-carousel-toggle]');
+    const counterEl = root.querySelector('[data-carousel-counter]');
+    const progressEl = root.querySelector('[data-carousel-progress]');
+    const autoplayMs = Number(root.dataset.autoplayMs) || 30000;
+
+    if (!viewport || !track || slides.length < 2) return;
+
+    let currentIndex = 0;
+    let userPaused = prefersReducedMotion;
+    let isHoveredOrFocused = false;
+    let isInView = true;
+    let timerId = null;
+
+    function syncHeight() {
+      const activeSlide = slides[currentIndex];
+      if (!activeSlide) return;
+      viewport.style.height = activeSlide.offsetHeight + 'px';
+    }
+
+    function resetProgressBar(animate) {
+      if (!progressEl) return;
+      progressEl.style.transition = 'none';
+      progressEl.style.width = '0%';
+      if (animate) {
+        // Force reflow to restart CSS width transition smoothly
+        void progressEl.offsetWidth;
+        progressEl.style.transition = `width ${autoplayMs}ms linear`;
+        progressEl.style.width = '100%';
+      }
+    }
+
+    function stopTimer() {
+      if (timerId !== null) {
+        window.clearTimeout(timerId);
+        timerId = null;
+      }
+      resetProgressBar(false);
+    }
+
+    function scheduleNext() {
+      stopTimer();
+      if (userPaused || isHoveredOrFocused || !isInView || prefersReducedMotion) return;
+      resetProgressBar(true);
+      timerId = window.setTimeout(() => {
+        goToSlide(currentIndex + 1);
+      }, autoplayMs);
+    }
+
+    function syncToggleUI() {
+      if (!toggleBtn) return;
+      toggleBtn.classList.toggle('is-paused', userPaused);
+      toggleBtn.setAttribute('aria-pressed', String(userPaused));
+      toggleBtn.setAttribute(
+        'aria-label',
+        userPaused ? 'Bật tự động chuyển sau 30 giây' : 'Tạm dừng tự động chuyển sau 30 giây'
+      );
+    }
+
+    function goToSlide(index) {
+      currentIndex = (index + slides.length) % slides.length;
+      track.style.transform = `translateX(-${currentIndex * 100}%)`;
+
+      slides.forEach((slide, i) => {
+        const active = i === currentIndex;
+        slide.classList.toggle('is-active', active);
+        slide.setAttribute('aria-hidden', String(!active));
+      });
+
+      tabs.forEach((tab, i) => {
+        const active = i === currentIndex;
+        tab.classList.toggle('is-active', active);
+        tab.setAttribute('aria-selected', String(active));
+      });
+
+      if (counterEl) {
+        counterEl.textContent = `${currentIndex + 1} / ${slides.length}`;
+      }
+
+      syncHeight();
+      scheduleNext();
+    }
+
+    prevBtn?.addEventListener('click', () => goToSlide(currentIndex - 1));
+    nextBtn?.addEventListener('click', () => goToSlide(currentIndex + 1));
+
+    tabs.forEach((tab) => {
+      tab.addEventListener('click', () => {
+        const idx = Number(tab.dataset.carouselGoto);
+        if (!Number.isNaN(idx)) goToSlide(idx);
+      });
+    });
+
+    toggleBtn?.addEventListener('click', () => {
+      userPaused = !userPaused;
+      syncToggleUI();
+      if (userPaused) {
+        stopTimer();
+      } else {
+        scheduleNext();
+      }
+    });
+
+    // Pause autoplay while user hovers or focuses inside the carousel
+    root.addEventListener('mouseenter', () => {
+      isHoveredOrFocused = true;
+      stopTimer();
+    });
+    root.addEventListener('mouseleave', () => {
+      isHoveredOrFocused = false;
+      scheduleNext();
+    });
+    root.addEventListener('focusin', () => {
+      isHoveredOrFocused = true;
+      stopTimer();
+    });
+    root.addEventListener('focusout', (e) => {
+      if (!root.contains(e.relatedTarget)) {
+        isHoveredOrFocused = false;
+        scheduleNext();
+      }
+    });
+
+    // Touch horizontal swipe support
+    let touchStartX = 0;
+    let touchStartY = 0;
+    viewport.addEventListener(
+      'touchstart',
+      (e) => {
+        if (!e.touches.length) return;
+        touchStartX = e.touches[0].clientX;
+        touchStartY = e.touches[0].clientY;
+      },
+      { passive: true }
+    );
+    viewport.addEventListener(
+      'touchend',
+      (e) => {
+        if (!e.changedTouches.length) return;
+        const dx = e.changedTouches[0].clientX - touchStartX;
+        const dy = e.changedTouches[0].clientY - touchStartY;
+        if (Math.abs(dx) > 48 && Math.abs(dx) > Math.abs(dy) * 1.25) {
+          goToSlide(dx < 0 ? currentIndex + 1 : currentIndex - 1);
+        }
+      },
+      { passive: true }
+    );
+
+    // Keep viewport height synced when window resizes or benefits filter changes
+    if ('ResizeObserver' in window) {
+      const ro = new ResizeObserver(() => syncHeight());
+      slides.forEach((s) => ro.observe(s));
+    } else {
+      window.addEventListener('resize', syncHeight, { passive: true });
+    }
+
+    // Only run 30s countdown while section is visible in viewport
+    if ('IntersectionObserver' in window) {
+      const visObs = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            isInView = entry.isIntersecting;
+            if (isInView) {
+              syncHeight();
+              scheduleNext();
+            } else {
+              stopTimer();
+            }
+          });
+        },
+        { threshold: 0.15 }
+      );
+      visObs.observe(root);
+    }
+
+    syncToggleUI();
+    goToSlide(0);
+    window.addEventListener('load', syncHeight, { once: true });
   });
 
   /* ------------------------------------------------------------------------

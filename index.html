@@ -24,8 +24,8 @@
       </a>
 
       <nav class="nav-desktop" aria-label="Điều hướng chính">
-        <a href="#cau-chuyen" class="nav-link">Câu chuyện</a>
         <a href="#san-pham" class="nav-link">Sản phẩm</a>
+        <a href="#cau-chuyen" class="nav-link">Câu chuyện</a>
         <a href="#ion-kiem" class="nav-link">Ion Kiềm</a>
         <a href="#vong-quay-xanh" class="nav-link">Vòng quay xanh</a>
         <a href="#cong-nghe" class="nav-link">Công nghệ &amp; ISO</a>
@@ -66,12 +66,10 @@
         </button>
       </div>
       <nav class="mobile-nav-list" aria-label="Điều hướng di động">
-        <a href="#tong-quan" data-close-drawer>Tổng quan Tazawa</a>
+        <a href="#san-pham" data-close-drawer>Danh mục sản phẩm</a>
         <a href="#cau-chuyen" data-close-drawer>Câu chuyện thương hiệu</a>
         <a href="#su-menh" data-close-drawer>Tầm nhìn &amp; Sứ mệnh</a>
-        <a href="#san-pham" data-close-drawer>Danh mục sản phẩm</a>
         <a href="#ion-kiem" data-close-drawer>4 Đặc tính &amp; 10 Lợi ích Ion Kiềm</a>
-        <a href="#so-sanh" data-close-drawer>So sánh Thủy tinh &amp; Ion Kiềm</a>
         <a href="#vong-quay-xanh" data-close-drawer>Chu trình Vòng Quay Xanh</a>
         <a href="#cong-nghe" data-close-drawer>Công nghệ &amp; Chứng nhận ISO</a>
         <a href="#doi-tac" data-close-drawer>Đối tác &amp; Tài trợ</a>
@@ -148,8 +146,8 @@
             </p>
 
             <div class="video-hero__actions">
-              <a href="#tong-quan" class="btn btn--red">
-                Khám phá Tazawa
+              <a href="#san-pham" class="btn btn--red">
+                Khám phá sản phẩm
                 <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <line x1="128" y1="40" x2="128" y2="216"/>
                   <polyline points="56 144 128 216 200 144"/>
@@ -180,11 +178,11 @@
                 </span>
               </div>
 
-              <a href="#tong-quan" class="video-hero__scroll" aria-label="Cuộn xuống để khám phá nội dung chính">
+              <a href="#san-pham" class="video-hero__scroll" aria-label="Cuộn xuống để khám phá sản phẩm Tazawa">
                 <span class="video-hero__scroll-mouse" aria-hidden="true">
                   <span class="video-hero__scroll-wheel"></span>
                 </span>
-                <span>Cuộn xuống khám phá</span>
+                <span>Cuộn xuống xem sản phẩm</span>
               </a>
             </div>
           </div>
@@ -193,79 +191,286 @@
     </section>
 
     <!-- ====================================================================
-         SECTION 1: HERO OVERVIEW (Hospitality & Eco-Water Solution)
+         SECTION 1: PRODUCT SHOWCASE — 3 DÒNG SẢN PHẨM CHỦ LỰC TAZAWA
          ==================================================================== -->
-    <section class="hero" id="tong-quan">
+    <section class="section section--products" id="san-pham">
       <div class="container">
-        <div class="hero-grid">
-          <div class="hero-content">
-            <div class="hero-pill">
-              <span class="hero-pill__badge">KING OF WATER'S</span>
-              <span>Công nghệ Nhật Bản <span class="jp-tag">日本技術</span> • Đảo Ngọc Phú Quốc</span>
+        <div class="section-header section-header--center reveal">
+          <span class="eyebrow eyebrow--red">
+            <span class="eyebrow__dot" aria-hidden="true"></span>
+            Danh mục sản phẩm chủ lực • Công nghệ Nhật Bản <span class="jp-tag">日本技術</span>
+          </span>
+          <h2 class="section-title">
+            3 Dòng Sản Phẩm Tinh Hoa <span class="accent">TAZAWA</span>
+          </h2>
+          <p class="section-desc">
+            Từ chai thủy tinh cao cấp cho không gian nghỉ dưỡng 5 sao, bình 19L tiện lợi cho gia đình &amp; văn phòng đến dòng chai PET Ion Kiềm năng động — đáp ứng trọn vẹn mọi nhu cầu sống khỏe chuẩn ISO 22000:2018.
+          </p>
+        </div>
+
+        <div class="product-cards-grid">
+          <!-- PRODUCT 1: CHAI THỦY TINH -->
+          <article class="product-card product-card--glass reveal" data-product-card>
+            <div class="product-card__stage">
+              <div class="product-card__stage-top">
+                <span class="product-card__badge product-card__badge--indigo">Hospitality &amp; Fine Dining</span>
+                <span class="product-card__vol">500ml</span>
+              </div>
+              <div class="product-card__visual">
+                <img
+                  src="assets/images/chai%20m%E1%BA%ABu/chai.png"
+                  alt="Chai nước tinh khiết thủy tinh cao cấp Tazawa 500ml mẫu tiêu chuẩn"
+                  class="product-card__img"
+                  data-product-img
+                  width="540"
+                  height="720"
+                >
+              </div>
+              <div class="product-card__variants" role="group" aria-label="Chọn mẫu chai thủy tinh Tazawa">
+                <button
+                  type="button"
+                  class="variant-pill is-active"
+                  aria-pressed="true"
+                  data-product-variant
+                  data-src="assets/images/chai%20m%E1%BA%ABu/chai.png"
+                  data-alt="Chai nước tinh khiết thủy tinh cao cấp Tazawa 500ml mẫu tiêu chuẩn"
+                >
+                  Mẫu Tiêu Chuẩn
+                </button>
+                <button
+                  type="button"
+                  class="variant-pill"
+                  aria-pressed="false"
+                  data-product-variant
+                  data-src="assets/images/chai%20m%E1%BA%ABu/chai%20thuyr%20tinh.png"
+                  data-alt="Chai nước tinh khiết thủy tinh cao cấp Tazawa 500ml phiên bản Resort 5 sao"
+                >
+                  Mẫu Resort 5★
+                </button>
+              </div>
             </div>
 
-            <h2 class="hero-title">
-              Giải pháp nước uống <span>tinh khiết &amp; bền vững</span> đẳng cấp từ Đảo Ngọc
-            </h2>
+            <div class="product-card__body">
+              <div class="product-card__kicker">01 • Chai Thủy Tinh</div>
+              <h3 class="product-card__title">Chai Thủy Tinh Cao Cấp</h3>
+              <p class="product-card__desc">
+                Đẳng cấp trên bàn tiệc &amp; phòng nghỉ 5 sao. Vận hành theo <strong>Vòng Quay Xanh khép kín</strong> — 0% vi nhựa.
+              </p>
 
-            <p class="hero-subtitle">
-              Nước tinh khiết đóng <strong>chai thủy tinh cao cấp</strong> với <strong>Chu trình Vòng Quay Xanh khép kín</strong> và <strong>Nước Ion Kiềm chuẩn Nhật Bản (pH 8.0–9.5)</strong> — mang đến cho ngành lưu trú, resort 5 sao, nhà hàng F&amp;B và mọi gia đình Việt giải pháp sức khỏe trọn vẹn, thân thiện môi trường và dễ dàng cá nhân hóa thương hiệu.
-            </p>
+              <dl class="product-card__specs">
+                <div class="product-card__spec">
+                  <dt>Dung tích</dt>
+                  <dd>500ml Thủy tinh</dd>
+                </div>
+                <div class="product-card__spec">
+                  <dt>Công suất</dt>
+                  <dd>12.000 chai/ngày</dd>
+                </div>
+                <div class="product-card__spec">
+                  <dt>Tùy biến B2B</dt>
+                  <dd>In logo thương hiệu</dd>
+                </div>
+              </dl>
 
-            <div class="hero-actions">
-              <a href="#san-pham" class="btn btn--primary">
-                Khám phá sản phẩm
-                <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <line x1="40" y1="128" x2="216" y2="128"/>
-                  <polyline points="144 56 216 128 144 200"/>
-                </svg>
-              </a>
-              <a href="#lien-he" class="btn btn--outline">
-                Đăng ký đối tác Resort &amp; B2B
-              </a>
+              <div class="product-card__actions">
+                <a href="#lien-he" class="btn btn--primary btn--sm">Nhận mẫu thử B2B</a>
+                <a href="#vong-quay-xanh" class="btn btn--outline btn--sm">Vòng quay xanh</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- PRODUCT 2: BÌNH 19L -->
+          <article class="product-card product-card--jug reveal" data-product-card>
+            <div class="product-card__stage">
+              <div class="product-card__stage-top">
+                <span class="product-card__badge product-card__badge--red">Gia Đình &amp; Tập Thể</span>
+                <span class="product-card__vol">19 Lít</span>
+              </div>
+              <div class="product-card__visual">
+                <img
+                  src="assets/images/chai%20m%E1%BA%ABu/b%C3%ACnh%2019l.png"
+                  alt="Bình nước Ion Kiềm Tazawa 19L công nghệ Nhật Bản có vòi"
+                  class="product-card__img product-card__img--jug"
+                  data-product-img
+                  width="540"
+                  height="720"
+                >
+              </div>
+              <div class="product-card__variants" role="group" aria-label="Chọn dòng bình 19L Tazawa">
+                <button
+                  type="button"
+                  class="variant-pill is-active"
+                  aria-pressed="true"
+                  data-product-variant
+                  data-src="assets/images/chai%20m%E1%BA%ABu/b%C3%ACnh%2019l.png"
+                  data-alt="Bình nước Ion Kiềm Tazawa 19L công nghệ Nhật Bản có vòi"
+                >
+                  Ion Kiềm 19L (pH 9+)
+                </button>
+                <button
+                  type="button"
+                  class="variant-pill"
+                  aria-pressed="false"
+                  data-product-variant
+                  data-src="assets/images/chai%20m%E1%BA%ABu/b%C3%ACnh%2019l%20tinh%20khieest%20.png"
+                  data-alt="Bình nước uống tinh khiết Tazawa 19L chuẩn ISO 22000:2018"
+                >
+                  Tinh Khiết 19L
+                </button>
+              </div>
             </div>
 
-            <div class="hero-metrics">
-              <div>
-                <div class="hero-metric__val"><span class="counter" data-target="33200">33.200</span><span>+</span></div>
-                <div class="hero-metric__label">Chai &amp; bình công suất/ngày</div>
+            <div class="product-card__body">
+              <div class="product-card__kicker">02 • Bình 19L</div>
+              <h3 class="product-card__title">Bình 19L Cho Cả Tập Thể</h3>
+              <p class="product-card__desc">
+                Nguồn nước lành hằng ngày cho gia đình, văn phòng &amp; tập thể — <strong>giàu hydrogen, vi khoáng &amp; kiềm tự nhiên</strong>.
+              </p>
+
+              <dl class="product-card__specs">
+                <div class="product-card__spec">
+                  <dt>Quy cách</dt>
+                  <dd>19L • Cây nóng lạnh</dd>
+                </div>
+                <div class="product-card__spec">
+                  <dt>Công suất</dt>
+                  <dd>1.200 bình/ngày</dd>
+                </div>
+                <div class="product-card__spec">
+                  <dt>Dịch vụ</dt>
+                  <dd>Giao định kỳ tận nơi</dd>
+                </div>
+              </dl>
+
+              <div class="product-card__actions">
+                <a href="#lien-he" class="btn btn--primary btn--sm">Đặt giao bình 19L</a>
+                <a href="#ion-kiem" class="btn btn--outline btn--sm">Lợi ích Ion Kiềm</a>
               </div>
-              <div>
-                <div class="hero-metric__val">26<span>/26</span></div>
-                <div class="hero-metric__label">Chỉ tiêu đạt chuẩn Tentamus</div>
+            </div>
+          </article>
+
+          <!-- PRODUCT 3: CHAI PET -->
+          <article class="product-card product-card--pet reveal" data-product-card>
+            <div class="product-card__stage">
+              <div class="product-card__stage-top">
+                <span class="product-card__badge product-card__badge--aqua">Tiện Lợi Mọi Lúc</span>
+                <span class="product-card__vol">350ml • 500ml</span>
               </div>
-              <div>
-                <div class="hero-metric__val">pH <span>9+</span></div>
-                <div class="hero-metric__label">Ion kiềm tự nhiên chuẩn Nhật</div>
+              <div class="product-card__visual">
+                <img
+                  src="assets/images/chai%20m%E1%BA%ABu/chai%205000.png"
+                  alt="Chai PET nước Ion Kiềm Tazawa 500ml pH 9.0 công nghệ Nhật Bản"
+                  class="product-card__img"
+                  data-product-img
+                  width="540"
+                  height="720"
+                >
               </div>
+              <div class="product-card__variants product-card__variants--two-rows" role="group" aria-label="Chọn mẫu chai PET Tazawa">
+                <div class="variant-row">
+                  <button
+                    type="button"
+                    class="variant-pill is-active"
+                    aria-pressed="true"
+                    data-product-variant
+                    data-src="assets/images/chai%20m%E1%BA%ABu/chai%205000.png"
+                    data-alt="Chai PET nước Ion Kiềm Tazawa 500ml pH 9.0 công nghệ Nhật Bản"
+                  >
+                    Ion Kiềm 500ml
+                  </button>
+                  <button
+                    type="button"
+                    class="variant-pill"
+                    aria-pressed="false"
+                    data-product-variant
+                    data-src="assets/images/chai%20m%E1%BA%ABu/chai%20500%20m%E1%BB%9Bi.png"
+                    data-alt="Chai PET nước uống Ion Kiềm Tazawa 500ml mẫu nhãn mới"
+                  >
+                    Ion 500ml Mới
+                  </button>
+                </div>
+                <div class="variant-row">
+                  <button
+                    type="button"
+                    class="variant-pill"
+                    aria-pressed="false"
+                    data-product-variant
+                    data-src="assets/images/chai%20m%E1%BA%ABu/chai%20350ml.png"
+                    data-alt="Chai PET nước Ion Kiềm Tazawa 350ml nhỏ gọn tiện lợi"
+                  >
+                    Ion Kiềm 350ml
+                  </button>
+                  <button
+                    type="button"
+                    class="variant-pill"
+                    aria-pressed="false"
+                    data-product-variant
+                    data-src="assets/images/chai%20m%E1%BA%ABu/chai%20tinh%20khieest%20350.png"
+                    data-alt="Chai PET nước uống đóng chai tinh khiết Tazawa 350ml"
+                  >
+                    Tinh Khiết 350ml
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="product-card__body">
+              <div class="product-card__kicker">03 • Chai PET</div>
+              <h3 class="product-card__title">Chai PET Tiện Lợi Hơn</h3>
+              <p class="product-card__desc">
+                Gọn nhẹ cho buổi tập, du lịch, văn phòng &amp; sự kiện — <strong>giàu hydrogen &amp; vi khoáng</strong> bù nước mọi lúc.
+              </p>
+
+              <dl class="product-card__specs">
+                <div class="product-card__spec">
+                  <dt>Dung tích</dt>
+                  <dd>500ml &amp; 350ml</dd>
+                </div>
+                <div class="product-card__spec">
+                  <dt>Công suất</dt>
+                  <dd>20.000 chai/ngày</dd>
+                </div>
+                <div class="product-card__spec">
+                  <dt>Ứng dụng</dt>
+                  <dd>Gym, Du lịch, Sự kiện</dd>
+                </div>
+              </dl>
+
+              <div class="product-card__actions">
+                <a href="#lien-he" class="btn btn--primary btn--sm">Đặt mua &amp; đại lý</a>
+                <a href="#ion-kiem" class="btn btn--outline btn--sm">Đặc tính Ion Kiềm</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Product Consultation & Quote Hotline / Zalo Bar -->
+        <div class="product-consult-bar reveal">
+          <div class="product-consult-bar__lead">
+            <span class="product-consult-bar__icon" aria-hidden="true">
+              <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="20" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M222.37 158.46l-47.11-21.11-.13-.06a16 16 0 0 0-15.17 1.4l-.34.23-24.22 16.43c-15.15-7.43-27.71-19.99-35.14-35.14l16.43-24.22.23-.34a16 16 0 0 0 1.4-15.17l-.06-.13L97.54 33.63a16 16 0 0 0-16.62-9.52A56.26 56.26 0 0 0 32 80c0 79.4 64.6 144 144 144a56.26 56.26 0 0 0 55.89-48.92 16 16 0 0 0-9.52-16.62z"/>
+              </svg>
+            </span>
+            <div>
+              <strong>Nhận tư vấn và báo giá nhanh theo số lượng</strong>
+              <span>Hỗ trợ cung cấp định kỳ cho gia đình, văn phòng, sự kiện &amp; đối tác B2B tại Phú Quốc</span>
             </div>
           </div>
 
-          <div class="hero-visual">
-            <div class="hero-frame">
-              <img src="assets/images/hero-glass-bottle.jpg" alt="Chai nước tinh khiết thủy tinh cao cấp Tazawa 500ml trên bãi biển Đảo Ngọc Phú Quốc" width="1302" height="950">
-            </div>
-
-            <div class="hero-float hero-float--top">
-              <div class="hero-float__icon hero-float__icon--red">9+</div>
-              <div>
-                <div class="hero-float__title">Ion Kiềm &amp; Thủy Tinh</div>
-                <div class="hero-float__sub">Không chất bảo quản • 0% vi nhựa</div>
-              </div>
-            </div>
-
-            <div class="hero-float hero-float--bottom">
-              <div class="hero-float__icon hero-float__icon--indigo">
-                <svg width="22" height="22" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M128 24l80 32v64c0 56-34 94-80 112-46-18-80-56-80-112V56l80-32z"/>
-                  <polyline points="88 128 116 156 168 104"/>
-                </svg>
-              </div>
-              <div>
-                <div class="hero-float__title">ISO 22000:2018</div>
-                <div class="hero-float__sub">Chứng nhận AQS Global / IAF</div>
-              </div>
-            </div>
+          <div class="product-consult-bar__contacts">
+            <a href="tel:19003316" class="consult-chip consult-chip--hotline">
+              <span class="consult-chip__label">Hotline</span>
+              <strong>1900 3316</strong>
+            </a>
+            <a href="https://zalo.me/0979013494" target="_blank" rel="noopener noreferrer" class="consult-chip">
+              <span class="consult-chip__label">Zalo</span>
+              <strong>0979 013 494</strong>
+            </a>
+            <a href="https://zalo.me/0904908926" target="_blank" rel="noopener noreferrer" class="consult-chip">
+              <span class="consult-chip__label">Zalo</span>
+              <strong>0904 908 926</strong>
+            </a>
           </div>
         </div>
 
@@ -470,217 +675,6 @@
     </section>
 
     <!-- ====================================================================
-         SECTION 4: WHY CHOOSE TAZAWA? (Numbered 01–04 Mirroring Competitor)
-         ==================================================================== -->
-    <section class="section section--ice" id="tai-sao">
-      <div class="container">
-        <div class="section-header section-header--center reveal">
-          <span class="eyebrow">Lợi thế khác biệt</span>
-          <h2 class="section-title">Tại sao chọn <span class="accent">TAZAWA</span> cho doanh nghiệp &amp; gia đình?</h2>
-          <p class="section-desc">
-            Kết hợp nguồn nước Đảo Ngọc địa phương, dây chuyền chuẩn Nhật Bản và mô hình kinh tế tuần hoàn dành riêng cho hệ sinh thái du lịch — nghỉ dưỡng và đời sống hiện đại.
-          </p>
-        </div>
-
-        <div class="why-grid">
-          <article class="why-card reveal">
-            <div class="why-card__num">01</div>
-            <h3>Nguồn gốc độc bản từ Đảo Ngọc</h3>
-            <p>
-              Khai thác từ mạch nước ngầm sâu tại Phú Quốc với tầng địa chất tự nhiên độc đáo, kết hợp công nghệ xử lý R.O – Ozone – UV khép kín tạo nên hương vị tinh khiết đặc trưng.
-            </p>
-          </article>
-
-          <article class="why-card reveal">
-            <div class="why-card__num">02</div>
-            <h3>Thay thế nhựa dùng một lần hiệu quả</h3>
-            <p>
-              Giải pháp chai thủy tinh tái sử dụng khép kín giúp khách sạn, resort và nhà hàng cắt giảm rác thải nhựa, tối ưu chi phí vận hành dài hạn và đáp ứng tiêu chuẩn du lịch xanh.
-            </p>
-          </article>
-
-          <article class="why-card reveal">
-            <div class="why-card__num">03</div>
-            <h3>Nâng tầm đẳng cấp &amp; câu chuyện xanh</h3>
-            <p>
-              Thiết kế chai thủy tinh tinh tế, sang trọng phù hợp không gian 5 sao — dễ dàng kể câu chuyện phát triển bền vững và tùy chỉnh cá nhân hóa thương hiệu cho cơ sở của bạn.
-            </p>
-          </article>
-
-          <article class="why-card reveal">
-            <div class="why-card__num">04</div>
-            <h3>Năng lực sản xuất ổn định &amp; tận tâm</h3>
-            <p>
-              Nhà máy hiện đại ngay tại Phú Quốc với công suất hơn 33.200 sản phẩm/ngày, đảm bảo giao nhận nhanh chóng, thu gom vỏ chai đúng lịch và đồng hành minh bạch cùng mọi đối tác.
-            </p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ====================================================================
-         SECTION 5: PRODUCT SHOWCASE & PRODUCTION CAPACITY
-         ==================================================================== -->
-    <section class="section" id="san-pham">
-      <div class="container">
-        <div class="section-header section-header--center reveal">
-          <span class="eyebrow">Danh mục sản phẩm chủ lực</span>
-          <h2 class="section-title">Thiết kế tinh hoa cho <span class="accent">Hospitality &amp; Sức khỏe</span></h2>
-          <p class="section-desc">
-            Hai dòng sản phẩm chiến lược đáp ứng trọn vẹn nhu cầu từ không gian nghỉ dưỡng 5 sao, nhà hàng Fine Dining đến chăm sóc sức khỏe chủ động mỗi ngày cho gia đình Việt.
-          </p>
-        </div>
-
-        <div style="text-align:center;" class="reveal">
-          <div class="product-tabs" role="tablist" aria-label="Danh mục dòng sản phẩm Tazawa">
-            <button type="button" class="tab-btn" role="tab" id="tab-glass" aria-selected="true" aria-controls="panel-glass" data-tab-group="products">
-              Chai Thủy Tinh Cao Cấp (500ml)
-            </button>
-            <button type="button" class="tab-btn" role="tab" id="tab-alkaline" aria-selected="false" aria-controls="panel-alkaline" data-tab-group="products">
-              Nước Ion Kiềm Nhật Bản (pH 9+)
-            </button>
-          </div>
-        </div>
-
-        <!-- Product Panel 1: Luxury Glass Bottle -->
-        <div class="product-panel is-active" id="panel-glass" role="tabpanel" aria-labelledby="tab-glass">
-          <div class="product-visual">
-            <img src="assets/images/glass-line-closeup.jpg" alt="Chai nước tinh khiết thủy tinh cao cấp Tazawa 500ml trên dây chuyền đóng chai hiện đại" loading="lazy" width="900" height="781">
-            <span class="product-visual__tag">HOSPITALITY &amp; FINE DINING • 500ML</span>
-          </div>
-
-          <div>
-            <span class="eyebrow eyebrow--red"><span class="eyebrow__dot" aria-hidden="true"></span>Nước tinh khiết cao cấp</span>
-            <h3 class="section-title" style="font-size:clamp(1.6rem, 2.5vw, 2.2rem);">
-              Tazawa Chai Thủy Tinh — Tuyên ngôn phong cách sống tinh hoa
-            </h3>
-            <p class="section-desc" style="margin-bottom:16px;">
-              Không chỉ là nước uống, <strong>Tazawa Chai Thủy Tinh Cao Cấp 500ml</strong> là điểm nhấn thẩm mỹ sang trọng trên bàn tiệc và phòng nghỉ 5 sao. Vận hành theo <strong>Vòng Quay Xanh khép kín</strong> giúp loại bỏ hoàn toàn nhựa dùng một lần và vi nhựa.
-            </p>
-
-            <div class="product-specs-grid">
-              <div class="spec-box">
-                <div class="spec-box__label">Dung tích tiêu chuẩn</div>
-                <div class="spec-box__value">500ml Thủy tinh cao cấp</div>
-              </div>
-              <div class="spec-box">
-                <div class="spec-box__label">Công suất nhà máy</div>
-                <div class="spec-box__value">12.000 chai / ngày</div>
-              </div>
-              <div class="spec-box">
-                <div class="spec-box__label">Ứng dụng tối ưu</div>
-                <div class="spec-box__value">Resort, Khách sạn, F&amp;B, Sự kiện</div>
-              </div>
-              <div class="spec-box">
-                <div class="spec-box__label">Tùy biến B2B</div>
-                <div class="spec-box__value">Hỗ trợ cá nhân hóa thương hiệu</div>
-              </div>
-            </div>
-
-            <div style="display:flex; flex-wrap:wrap; gap:12px;">
-              <a href="#lien-he" class="btn btn--primary">Nhận mẫu thử &amp; báo giá Resort</a>
-              <a href="#vong-quay-xanh" class="btn btn--outline">Xem chu trình 7 bước</a>
-            </div>
-          </div>
-        </div>
-
-        <!-- Product Panel 2: Alkaline Ionized Water -->
-        <div class="product-panel" id="panel-alkaline" role="tabpanel" aria-labelledby="tab-alkaline">
-          <div class="product-visual">
-            <img src="assets/images/alkaline-19l-500ml.jpg" alt="Bình nước Ion Kiềm Tazawa 19L và chai 500ml trong không gian gia đình hiện đại" loading="lazy" width="1000" height="931">
-            <span class="product-visual__tag">JAPANESE TECHNOLOGY • アルカリイオン</span>
-          </div>
-
-          <div>
-            <span class="eyebrow eyebrow--red"><span class="eyebrow__dot" aria-hidden="true"></span>Nước sức khỏe công nghệ Nhật Bản</span>
-            <h3 class="section-title" style="font-size:clamp(1.6rem, 2.5vw, 2.2rem);">
-              Nước Ion Kiềm Tazawa — Kiềm tự nhiên 100%, giàu vi khoáng
-            </h3>
-            <p class="section-desc" style="margin-bottom:18px;">
-              Được tạo ra từ quá trình điện phân nước tinh khiết chuẩn Nhật Bản, tách ion H<sup>+</sup> và OH<sup>-</sup>. Nước Ion Kiềm Tazawa có tính kiềm tự nhiên <strong>pH 8.0–9.5 (9+ i-on)</strong>, giàu Hydrogen hoạt tính, cụm phân tử siêu nhỏ giúp bù nước nhanh, trung hòa axit dư thừa và hỗ trợ tiêu hóa mỗi ngày.
-            </p>
-
-            <div class="mineral-row" aria-label="Thành phần vi khoáng ion tự nhiên">
-              <span class="mineral-chip mineral-chip--ph">pH 8.0 – 9.5 (9+ i-on)</span>
-              <span class="mineral-chip">Na<sup>+</sup> Natri</span>
-              <span class="mineral-chip">Ca<sup>2+</sup> Canxi</span>
-              <span class="mineral-chip">Mg<sup>2+</sup> Magie</span>
-              <span class="mineral-chip">K<sup>+</sup> Kali</span>
-            </div>
-
-            <div class="sku-list" aria-label="Quy cách đóng gói nước Ion Kiềm">
-              <div class="sku-item">
-                <strong>350ml</strong>
-                <span>Thùng 24 chai</span>
-              </div>
-              <div class="sku-item">
-                <strong>475 / 500ml</strong>
-                <span>Thùng 24 chai</span>
-              </div>
-              <div class="sku-item">
-                <strong>700ml</strong>
-                <span>Thùng 20 chai</span>
-              </div>
-              <div class="sku-item">
-                <strong>Bình 19L</strong>
-                <span>Có vòi &amp; úp máy</span>
-              </div>
-            </div>
-
-            <div style="display:flex; flex-wrap:wrap; gap:12px;">
-              <a href="#lien-he" class="btn btn--primary">Đặt giao nước Ion Kiềm</a>
-              <a href="#so-sanh" class="btn btn--outline">So sánh với nước thường</a>
-            </div>
-          </div>
-        </div>
-
-        <!-- Daily Factory Capacity Visualization (Profile Page 7) -->
-        <div class="capacity-card reveal" id="capacity-card">
-          <div>
-            <span class="eyebrow">Năng lực sản xuất thực tế</span>
-            <h3 style="font-size:1.5rem; margin-bottom:4px;">Công suất nhà máy mỗi ngày</h3>
-            <div class="capacity-total">33.200<span>+</span></div>
-            <p style="font-size:0.93rem; color:var(--ink-secondary);">
-              Năng lực hiện tại cho phép Tazawa đáp ứng ổn định nhu cầu thị trường mục tiêu tại Phú Quốc và khu vực, đồng thời sẵn sàng mở rộng sản lượng linh hoạt cho các chuỗi khách sạn và sự kiện quy mô lớn.
-            </p>
-          </div>
-
-          <div class="capacity-bars">
-            <div class="cap-row">
-              <div class="cap-row__head">
-                <span class="cap-row__name">Chai Nước Ion Kiềm 500ml</span>
-                <span class="cap-row__val">20.000 chai / ngày</span>
-              </div>
-              <div class="cap-track">
-                <div class="cap-fill cap-fill--indigo" data-width="100%"></div>
-              </div>
-            </div>
-
-            <div class="cap-row">
-              <div class="cap-row__head">
-                <span class="cap-row__name">Chai Nước Tinh Khiết Thủy Tinh Cao Cấp 500ml</span>
-                <span class="cap-row__val">12.000 chai / ngày</span>
-              </div>
-              <div class="cap-track">
-                <div class="cap-fill cap-fill--red" data-width="64%"></div>
-              </div>
-            </div>
-
-            <div class="cap-row">
-              <div class="cap-row__head">
-                <span class="cap-row__name">Bình Nước Ion Kiềm 19L (Gia đình &amp; Văn phòng)</span>
-                <span class="cap-row__val">1.200 bình / ngày</span>
-              </div>
-              <div class="cap-track">
-                <div class="cap-fill cap-fill--aqua" data-width="38%"></div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ====================================================================
          SECTION 5B: 4 ĐẶC TÍNH & 10 LỢI ÍCH CỦA NƯỚC ION KIỀM TAZAWA
          (100% Custom Vector SVG & Brand Guidelines Layout)
          ==================================================================== -->
@@ -699,12 +693,48 @@
           </p>
         </div>
 
-        <!-- KHỐI A: 4 ĐẶC TÍNH CỦA NƯỚC I-ON KIỀM TAZAWA -->
-        <div class="ion-block reveal">
-          <div class="ion-block__head">
-            <span class="ion-block__tag">Khối A • Nền tảng khoa học</span>
-            <h3>4 Đặc Tính Vượt Trội Của Nước I-on Kiềm TAZAWA</h3>
+        <!-- Horizontal Slide Carousel: 4 Đặc Tính <-> 10 Lợi Ích (Auto 30s) -->
+        <div class="section-carousel reveal" data-section-carousel data-autoplay-ms="30000" aria-roledescription="carousel" aria-label="4 Đặc Tính và 10 Lợi Ích Nước I-on Kiềm Tazawa">
+          <div class="carousel-nav">
+            <div class="carousel-tabs" role="tablist" aria-label="Chọn nội dung nước I-on Kiềm">
+              <button type="button" class="carousel-tab is-active" role="tab" aria-selected="true" data-carousel-goto="0">
+                <span class="carousel-tab__num">01</span>
+                <span>4 Đặc Tính Vượt Trội</span>
+              </button>
+              <button type="button" class="carousel-tab" role="tab" aria-selected="false" data-carousel-goto="1">
+                <span class="carousel-tab__num">02</span>
+                <span>10 Lợi Ích Vàng</span>
+              </button>
+            </div>
+
+            <div class="carousel-controls">
+              <span class="carousel-counter" data-carousel-counter aria-live="polite">1 / 2</span>
+              <button type="button" class="carousel-btn" data-carousel-prev aria-label="Chuyển sang mục trước">
+                <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="160 208 80 128 160 48"/></svg>
+              </button>
+              <button type="button" class="carousel-btn" data-carousel-next aria-label="Chuyển sang mục tiếp theo">
+                <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="96 48 176 128 96 208"/></svg>
+              </button>
+              <button type="button" class="carousel-btn carousel-btn--toggle" data-carousel-toggle aria-label="Tạm dừng tự động chuyển sau 30 giây" aria-pressed="false" title="Tự động chuyển sau 30 giây">
+                <svg class="icon-pause" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><rect x="64" y="48" width="42" height="160" rx="10"/><rect x="150" y="48" width="42" height="160" rx="10"/></svg>
+                <svg class="icon-play" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><polygon points="78 48 206 128 78 208 78 48"/></svg>
+              </button>
+            </div>
+
+            <div class="carousel-progress" aria-hidden="true">
+              <div class="carousel-progress__fill" data-carousel-progress></div>
+            </div>
           </div>
+
+          <div class="carousel-viewport" data-carousel-viewport>
+            <div class="carousel-track" data-carousel-track>
+              <!-- SLIDE 1: KHỐI A — 4 ĐẶC TÍNH -->
+              <div class="carousel-slide is-active" role="tabpanel" aria-label="4 Đặc Tính Vượt Trội Của Nước I-on Kiềm TAZAWA" data-carousel-slide>
+                <div class="ion-block">
+                  <div class="ion-block__head">
+                    <span class="ion-block__tag">Khối A • Nền tảng khoa học</span>
+                    <h3>4 Đặc Tính Vượt Trội Của Nước I-on Kiềm TAZAWA</h3>
+                  </div>
 
           <div class="ion-props-diagram">
             <!-- Left Column: Đặc tính 01 & 02 -->
@@ -893,10 +923,12 @@
               </article>
             </div>
           </div>
-        </div>
+                </div>
+              </div>
 
-        <!-- KHỐI B: 10 LỢI ÍCH CỦA NƯỚC I-ON KIỀM TAZAWA -->
-        <div class="ion-block ion-block--benefits reveal">
+              <!-- SLIDE 2: KHỐI B — 10 LỢI ÍCH -->
+              <div class="carousel-slide" role="tabpanel" aria-label="10 Lợi Ích Vàng Của Nước I-on Kiềm TAZAWA" data-carousel-slide>
+                <div class="ion-block ion-block--benefits">
           <div class="ion-benefits-header">
             <div>
               <span class="ion-block__tag ion-block__tag--red">Khối B • Chăm sóc sức khỏe toàn diện</span>
@@ -1075,247 +1107,15 @@
                 </span>
                 <span class="benefit-card__num">10</span>
               </div>
-              <h4>Hỗ trợ và làm sạch hệ tiêu hóa</h4>
-              <p>Làm dịu môi trường axit dạ dày, thanh lọc đường ruột và hỗ trợ hấp thu dưỡng chất tốt hơn.</p>
-            </article>
+                  <h4>Hỗ trợ và làm sạch hệ tiêu hóa</h4>
+                  <p>Làm dịu môi trường axit dạ dày, thanh lọc đường ruột và hỗ trợ hấp thu dưỡng chất tốt hơn.</p>
+                </article>
+              </div>
+            </div>
           </div>
         </div>
       </div>
-    </section>
-
-    <!-- ====================================================================
-         SECTION 6: INTERACTIVE COMPARISONS (Profile Pages 10 & 13 + Competitor)
-         ==================================================================== -->
-    <section class="section section--ice-solid" id="so-sanh">
-      <div class="container">
-        <div class="section-header section-header--center reveal">
-          <span class="eyebrow eyebrow--red"><span class="eyebrow__dot" aria-hidden="true"></span>Góc nhìn khoa học &amp; bền vững</span>
-          <h2 class="section-title">Sự khác biệt vượt trội của <span class="accent">TAZAWA</span></h2>
-          <p class="section-desc">
-            So sánh trực diện dựa trên các tiêu chuẩn an toàn sức khỏe, chất lượng vị giác và tác động môi trường để bạn chọn đúng nguồn nước cho doanh nghiệp và gia đình.
-          </p>
-        </div>
-
-        <div style="text-align:center;" class="reveal">
-          <div class="product-tabs" role="tablist" aria-label="Chế độ so sánh sản phẩm">
-            <button type="button" class="tab-btn" role="tab" id="tab-cmp-glass" aria-selected="true" aria-controls="panel-cmp-glass" data-tab-group="compare">
-              Thủy Tinh vs. Nhựa Dùng 1 Lần
-            </button>
-            <button type="button" class="tab-btn" role="tab" id="tab-cmp-alkaline" aria-selected="false" aria-controls="panel-cmp-alkaline" data-tab-group="compare">
-              Nước Ion Kiềm Tazawa vs. Nước Thường
-            </button>
-          </div>
-        </div>
-
-        <!-- Comparison Panel A: Glass vs Plastic (Profile Page 10) -->
-        <div class="compare-panel is-active" id="panel-cmp-glass" role="tabpanel" aria-labelledby="tab-cmp-glass">
-          <div class="compare-board">
-            <div class="compare-head">
-              <div class="compare-head__col">
-                <img src="assets/images/bottle-glass-cutout.jpg" alt="Chai thủy tinh Tazawa" class="compare-head__thumb" loading="lazy">
-                <div>
-                  <div class="compare-head__title">TAZAWA Chai Thủy Tinh</div>
-                  <div class="compare-head__sub">Chu trình Vòng Quay Xanh 500ml</div>
-                </div>
-              </div>
-              <div class="compare-head__vs"><span>VS</span></div>
-              <div class="compare-head__col compare-head__col--right">
-                <div>
-                  <div class="compare-head__title">Chai Nhựa Thông Thường</div>
-                  <div class="compare-head__sub">Nhựa dùng một lần</div>
-                </div>
-                <img src="assets/images/bottle-plastic-cutout.jpg" alt="Chai nhựa thông thường" class="compare-head__thumb" loading="lazy">
-              </div>
-            </div>
-
-            <div class="compare-rows">
-              <div class="compare-row">
-                <div class="compare-cell compare-cell--tazawa">
-                  <span class="compare-icon compare-icon--good" aria-hidden="true">
-                    <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"><polyline points="40 144 96 200 224 72"/></svg>
-                  </span>
-                  <div>
-                    <span class="compare-badge compare-badge--good">Hoàn hảo</span>
-                    <div>Giữ trọn vẹn hương vị tinh khiết ban đầu của nguồn nước, mọi thức uống đều ngon hơn khi thưởng thức từ thủy tinh.</div>
-                  </div>
-                </div>
-                <div class="compare-criterion">Bảo toàn chất lượng</div>
-                <div class="compare-cell compare-cell--other">
-                  <span class="compare-icon compare-icon--bad" aria-hidden="true">
-                    <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="26" stroke-linecap="round"><line x1="64" y1="64" x2="192" y2="192"/><line x1="192" y1="64" x2="64" y2="192"/></svg>
-                  </span>
-                  <div>
-                    <span class="compare-badge compare-badge--weak">Kém</span>
-                    <div>Dễ bị ám mùi, có thể làm biến đổi nhẹ hương vị tự nhiên của nước khi bảo quản lâu hoặc gặp nhiệt độ cao.</div>
-                  </div>
-                </div>
-              </div>
-
-              <div class="compare-row">
-                <div class="compare-cell compare-cell--tazawa">
-                  <span class="compare-icon compare-icon--good" aria-hidden="true">
-                    <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"><polyline points="40 144 96 200 224 72"/></svg>
-                  </span>
-                  <div>
-                    <span class="compare-badge compare-badge--good">Tuyệt đối</span>
-                    <div>Ngăn chặn hoàn toàn nguy cơ thôi nhiễm vi nhựa và hóa chất độc hại vào nước uống.</div>
-                  </div>
-                </div>
-                <div class="compare-criterion">An toàn sức khỏe</div>
-                <div class="compare-cell compare-cell--other">
-                  <span class="compare-icon compare-icon--bad" aria-hidden="true">
-                    <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="26" stroke-linecap="round"><line x1="64" y1="64" x2="192" y2="192"/><line x1="192" y1="64" x2="64" y2="192"/></svg>
-                  </span>
-                  <div>
-                    <span class="compare-badge compare-badge--weak">Rủi ro</span>
-                    <div>Có thể thôi nhiễm hóa chất độc hại và hạt vi nhựa (microplastics) vào nguồn nước tiêu thụ.</div>
-                  </div>
-                </div>
-              </div>
-
-              <div class="compare-row">
-                <div class="compare-cell compare-cell--tazawa">
-                  <span class="compare-icon compare-icon--good" aria-hidden="true">
-                    <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"><polyline points="40 144 96 200 224 72"/></svg>
-                  </span>
-                  <div>
-                    <span class="compare-badge compare-badge--good">Sang trọng</span>
-                    <div>Thiết kế tinh tế, thanh lịch, tôn vinh đẳng cấp cho resort, khách sạn, phòng họp và nhà hàng cao cấp.</div>
-                  </div>
-                </div>
-                <div class="compare-criterion">Đẳng cấp &amp; Phong cách</div>
-                <div class="compare-cell compare-cell--other">
-                  <span class="compare-icon compare-icon--bad" aria-hidden="true">
-                    <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="26" stroke-linecap="round"><line x1="64" y1="64" x2="192" y2="192"/><line x1="192" y1="64" x2="64" y2="192"/></svg>
-                  </span>
-                  <div>
-                    <span class="compare-badge compare-badge--weak">Cơ bản</span>
-                    <div>Tính tiện dụng phổ thông nhưng thiếu tính thẩm mỹ và không thể hiện được cam kết xanh của thương hiệu.</div>
-                  </div>
-                </div>
-              </div>
-
-              <div class="compare-row">
-                <div class="compare-cell compare-cell--tazawa">
-                  <span class="compare-icon compare-icon--good" aria-hidden="true">
-                    <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"><polyline points="40 144 96 200 224 72"/></svg>
-                  </span>
-                  <div>
-                    <span class="compare-badge compare-badge--good">Bền vững</span>
-                    <div>100% có thể tái sử dụng và tái chế vô hạn lần từ nguyên liệu tự nhiên, giảm mạnh rác thải nhựa &amp; khí thải CO<sub>2</sub>.</div>
-                  </div>
-                </div>
-                <div class="compare-criterion">Trách nhiệm môi trường</div>
-                <div class="compare-cell compare-cell--other">
-                  <span class="compare-icon compare-icon--bad" aria-hidden="true">
-                    <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="26" stroke-linecap="round"><line x1="64" y1="64" x2="192" y2="192"/><line x1="192" y1="64" x2="64" y2="192"/></svg>
-                  </span>
-                  <div>
-                    <span class="compare-badge compare-badge--weak">Hạn chế</span>
-                    <div>Tạo ra lượng rác thải nhựa khổng lồ khó phân hủy, phân rã thành vi nhựa gây ô nhiễm đất, nước và đại dương.</div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Comparison Panel B: Alkaline Ionized Water vs Regular Water (Profile Page 13) -->
-        <div class="compare-panel" id="panel-cmp-alkaline" role="tabpanel" aria-labelledby="tab-cmp-alkaline">
-          <div class="compare-board">
-            <div class="compare-head">
-              <div class="compare-head__col">
-                <img src="assets/images/alkaline-19l-500ml.jpg" alt="Nước Ion Kiềm Tazawa" class="compare-head__thumb" style="object-fit:cover;" loading="lazy">
-                <div>
-                  <div class="compare-head__title">Nước Ion Kiềm TAZAWA</div>
-                  <div class="compare-head__sub">Điện phân Nhật Bản • pH 8.0–9.5</div>
-                </div>
-              </div>
-              <div class="compare-head__vs"><span>VS</span></div>
-              <div class="compare-head__col compare-head__col--right">
-                <div>
-                  <div class="compare-head__title">Nước Uống Thông Thường</div>
-                  <div class="compare-head__sub">Nước máy / nước đóng chai phổ thông</div>
-                </div>
-                <img src="assets/images/bottle-plastic-cutout.jpg" alt="Nước đóng chai thông thường" class="compare-head__thumb" loading="lazy">
-              </div>
-            </div>
-
-            <div class="compare-rows">
-              <div class="compare-row">
-                <div class="compare-cell compare-cell--tazawa">
-                  <span class="compare-icon compare-icon--good" aria-hidden="true"><svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"><polyline points="40 144 96 200 224 72"/></svg></span>
-                  <div>Được tạo ra từ quá trình điện phân nước tinh khiết chuẩn Nhật Bản, tách thành ion H<sup>+</sup> và OH<sup>-</sup>.</div>
-                </div>
-                <div class="compare-criterion">Nguồn gốc sản xuất</div>
-                <div class="compare-cell compare-cell--other">
-                  <span class="compare-icon compare-icon--bad" aria-hidden="true"><svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="26" stroke-linecap="round"><line x1="64" y1="64" x2="192" y2="192"/><line x1="192" y1="64" x2="64" y2="192"/></svg></span>
-                  <div>Nước máy đã qua xử lý cơ bản, nước giếng hoặc nước đóng chai lọc thông thường.</div>
-                </div>
-              </div>
-
-              <div class="compare-row">
-                <div class="compare-cell compare-cell--tazawa">
-                  <span class="compare-icon compare-icon--good" aria-hidden="true"><svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"><polyline points="40 144 96 200 224 72"/></svg></span>
-                  <div><strong>pH kiềm tự nhiên (9+)</strong>: giúp trung hòa lượng axit dư thừa trong cơ thể, hỗ trợ hệ tiêu hóa khỏe mạnh.</div>
-                </div>
-                <div class="compare-criterion">Chỉ số pH</div>
-                <div class="compare-cell compare-cell--other">
-                  <span class="compare-icon compare-icon--bad" aria-hidden="true"><svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="26" stroke-linecap="round"><line x1="64" y1="64" x2="192" y2="192"/><line x1="192" y1="64" x2="64" y2="192"/></svg></span>
-                  <div>pH trung tính, không có khả năng đáng kể trong việc trung hòa axit dư thừa.</div>
-                </div>
-              </div>
-
-              <div class="compare-row">
-                <div class="compare-cell compare-cell--tazawa">
-                  <span class="compare-icon compare-icon--good" aria-hidden="true"><svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"><polyline points="40 144 96 200 224 72"/></svg></span>
-                  <div>Giàu <strong>Hydrogen (H<sub>2</sub>) hoạt tính</strong>, là chất chống oxy hóa mạnh mẽ giúp bảo vệ tế bào.</div>
-                </div>
-                <div class="compare-criterion">Chống oxy hóa (ORP)</div>
-                <div class="compare-cell compare-cell--other">
-                  <span class="compare-icon compare-icon--bad" aria-hidden="true"><svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="26" stroke-linecap="round"><line x1="64" y1="64" x2="192" y2="192"/><line x1="192" y1="64" x2="64" y2="192"/></svg></span>
-                  <div>Không có hoặc có rất ít khả năng chống oxy hóa.</div>
-                </div>
-              </div>
-
-              <div class="compare-row">
-                <div class="compare-cell compare-cell--tazawa">
-                  <span class="compare-icon compare-icon--good" aria-hidden="true"><svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"><polyline points="40 144 96 200 224 72"/></svg></span>
-                  <div>Cụm phân tử nước siêu nhỏ giúp thẩm thấu sâu, bù nước nhanh chóng và hiệu quả hơn.</div>
-                </div>
-                <div class="compare-criterion">Cấu trúc phân tử</div>
-                <div class="compare-cell compare-cell--other">
-                  <span class="compare-icon compare-icon--bad" aria-hidden="true"><svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="26" stroke-linecap="round"><line x1="64" y1="64" x2="192" y2="192"/><line x1="192" y1="64" x2="64" y2="192"/></svg></span>
-                  <div>Cụm phân tử nước lớn hơn, khó thẩm thấu nhanh vào tế bào.</div>
-                </div>
-              </div>
-
-              <div class="compare-row">
-                <div class="compare-cell compare-cell--tazawa">
-                  <span class="compare-icon compare-icon--good" aria-hidden="true"><svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"><polyline points="40 144 96 200 224 72"/></svg></span>
-                  <div>Giàu vi khoáng tự nhiên dạng ion (<strong>Canxi, Magie, Kali, Natri</strong>...) dễ dàng hấp thu vào cơ thể.</div>
-                </div>
-                <div class="compare-criterion">Hàm lượng khoáng chất</div>
-                <div class="compare-cell compare-cell--other">
-                  <span class="compare-icon compare-icon--bad" aria-hidden="true"><svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="26" stroke-linecap="round"><line x1="64" y1="64" x2="192" y2="192"/><line x1="192" y1="64" x2="64" y2="192"/></svg></span>
-                  <div>Hàm lượng khoáng phụ thuộc nguồn nước; nước khoáng thường không ở dạng ion dễ hấp thu.</div>
-                </div>
-              </div>
-
-              <div class="compare-row">
-                <div class="compare-cell compare-cell--tazawa">
-                  <span class="compare-icon compare-icon--good" aria-hidden="true"><svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"><polyline points="40 144 96 200 224 72"/></svg></span>
-                  <div>Vị ngọt dịu tự nhiên, thanh mát, êm nhẹ và rất dễ uống cho cả gia đình.</div>
-                </div>
-                <div class="compare-criterion">Hương vị</div>
-                <div class="compare-cell compare-cell--other">
-                  <span class="compare-icon compare-icon--bad" aria-hidden="true"><svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="26" stroke-linecap="round"><line x1="64" y1="64" x2="192" y2="192"/><line x1="192" y1="64" x2="64" y2="192"/></svg></span>
-                  <div>Vị trung tính, có thể có mùi hoặc vị lạ nếu chưa được xử lý đạt chuẩn.</div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
+    </div>
       </div>
     </section>
 
@@ -1332,102 +1132,128 @@
           </p>
         </div>
 
-        <div class="loop-grid reveal" id="loop-grid" role="list">
-          <button type="button" class="loop-step is-active" data-step="0" aria-pressed="true">
-            <div class="loop-step__top">
-              <span class="loop-step__num">01</span>
-              <span class="loop-step__icon" aria-hidden="true">
-                <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"><path d="M216 216V96l-64 40V96l-64 40V40H40v176h176z"/><line x1="16" y1="216" x2="240" y2="216"/></svg>
-              </span>
-            </div>
-            <div class="loop-step__title">Nước Tinh Khiết Đến Với Bạn</div>
-            <div class="loop-step__desc">Đóng chai thủy tinh tinh xảo tại nhà máy hiện đại Tazawa.</div>
-          </button>
+        <div class="loop-layout reveal">
+          <!-- Left: Circular 7-Step Interactive Diagram -->
+          <div class="loop-wheel-wrap">
+            <div class="loop-wheel" id="loop-wheel" role="list" aria-label="Biểu đồ tròn 7 bước Chu trình Vòng Quay Xanh Tazawa">
+              <!-- Dashed Cycle Ring + Clockwise Red Arrows -->
+              <svg class="loop-wheel__svg" viewBox="0 0 600 600" fill="none" aria-hidden="true">
+                <circle cx="300" cy="300" r="222" stroke="#2E3192" stroke-width="2.6" stroke-dasharray="8 8" opacity="0.72"/>
+                <polygon points="-7,-6 9,0 -7,6" fill="#ED1C24" transform="translate(396.3, 100.0) rotate(25.7)"/>
+                <polygon points="-7,-6 9,0 -7,6" fill="#ED1C24" transform="translate(516.4, 250.4) rotate(77.1)"/>
+                <polygon points="-7,-6 9,0 -7,6" fill="#ED1C24" transform="translate(473.5, 438.5) rotate(128.6)"/>
+                <polygon points="-7,-6 9,0 -7,6" fill="#ED1C24" transform="translate(300.0, 522.0) rotate(180.0)"/>
+                <polygon points="-7,-6 9,0 -7,6" fill="#ED1C24" transform="translate(126.5, 438.5) rotate(231.4)"/>
+                <polygon points="-7,-6 9,0 -7,6" fill="#ED1C24" transform="translate(83.6, 250.4) rotate(282.9)"/>
+                <polygon points="-7,-6 9,0 -7,6" fill="#ED1C24" transform="translate(203.7, 100.0) rotate(334.3)"/>
+              </svg>
 
-          <button type="button" class="loop-step" data-step="1" aria-pressed="false">
-            <div class="loop-step__top">
-              <span class="loop-step__num">02</span>
-              <span class="loop-step__icon" aria-hidden="true">
-                <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"><path d="M176 80h42.6a8 8 0 0 1 7.4 5l14 35v64h-24"/><path d="M16 184V64a8 8 0 0 1 8-8h152v128"/><circle cx="72" cy="192" r="24"/><circle cx="192" cy="192" r="24"/><line x1="96" y1="192" x2="168" y2="192"/></svg>
-              </span>
-            </div>
-            <div class="loop-step__title">Sẵn Sàng Vận Chuyển</div>
-            <div class="loop-step__desc">Tập kết gọn gàng tại các điểm phân phối trên Đảo Ngọc.</div>
-          </button>
+              <!-- Center TAZAWA Brand Hub -->
+              <div class="loop-wheel__center" aria-hidden="true">
+                <img src="assets/images/logo-tazawa.svg" alt="TAZAWA" class="loop-wheel__logo" width="136" height="39">
+                <strong>Chai thủy tinh tuần hoàn</strong>
+                <span>Khép kín · An toàn</span>
+              </div>
 
-          <button type="button" class="loop-step" data-step="2" aria-pressed="false">
-            <div class="loop-step__top">
-              <span class="loop-step__num">03</span>
-              <span class="loop-step__icon" aria-hidden="true">
-                <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"><path d="M32 216h192"/><path d="M56 216V48a8 8 0 0 1 8-8h128a8 8 0 0 1 8 8v168"/><path d="M96 84h16M144 84h16M96 124h16M144 124h16M112 216v-44h32v44"/></svg>
-              </span>
-            </div>
-            <div class="loop-step__title">Tazawa Đến Tận Nơi</div>
-            <div class="loop-step__desc">Giao trực tiếp đến resort, khách sạn, cơ sở an toàn &amp; đúng hẹn.</div>
-          </button>
+              <!-- 7 Radial Interactive Step Nodes -->
+              <button type="button" class="loop-node loop-node--1 is-active" data-step="0" aria-pressed="true">
+                <span class="loop-node__num">01</span>
+                <span class="loop-node__icon" aria-hidden="true">
+                  <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"><path d="M216 216V96l-64 40V96l-64 40V40H40v176h176z"/><line x1="16" y1="216" x2="240" y2="216"/></svg>
+                </span>
+                <span class="loop-node__title">Nước Tinh Khiết Đến Với Bạn</span>
+              </button>
 
-          <button type="button" class="loop-step" data-step="3" aria-pressed="false">
-            <div class="loop-step__top">
-              <span class="loop-step__num">04</span>
-              <span class="loop-step__icon" aria-hidden="true">
-                <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"><path d="M128 32c-28 40-64 76-64 116a64 64 0 0 0 128 0c0-40-36-76-64-116z"/></svg>
-              </span>
-            </div>
-            <div class="loop-step__title">Khoảnh Khắc Thưởng Thức</div>
-            <div class="loop-step__desc">Tận hưởng sự sảng khoái và vị tươi mát đặc trưng Tazawa.</div>
-          </button>
+              <button type="button" class="loop-node loop-node--2" data-step="1" aria-pressed="false">
+                <span class="loop-node__num">02</span>
+                <span class="loop-node__icon" aria-hidden="true">
+                  <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"><path d="M176 80h42.6a8 8 0 0 1 7.4 5l14 35v64h-24"/><path d="M16 184V64a8 8 0 0 1 8-8h152v128"/><circle cx="72" cy="192" r="24"/><circle cx="192" cy="192" r="24"/><line x1="96" y1="192" x2="168" y2="192"/></svg>
+                </span>
+                <span class="loop-node__title">Sẵn Sàng Vận Chuyển</span>
+              </button>
 
-          <button type="button" class="loop-step" data-step="4" aria-pressed="false">
-            <div class="loop-step__top">
-              <span class="loop-step__num">05</span>
-              <span class="loop-step__icon" aria-hidden="true">
-                <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"><rect x="32" y="72" width="192" height="136" rx="12"/><path d="M16 72h224M96 120h64"/></svg>
-              </span>
-            </div>
-            <div class="loop-step__title">Chai Về Nguồn</div>
-            <div class="loop-step__desc">Thu gom vỏ chai rỗng cẩn thận trong thùng chuyên dụng.</div>
-          </button>
+              <button type="button" class="loop-node loop-node--3" data-step="2" aria-pressed="false">
+                <span class="loop-node__num">03</span>
+                <span class="loop-node__icon" aria-hidden="true">
+                  <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"><path d="M32 216h192"/><path d="M56 216V48a8 8 0 0 1 8-8h128a8 8 0 0 1 8 8v168"/><path d="M96 84h16M144 84h16M96 124h16M144 124h16M112 216v-44h32v44"/></svg>
+                </span>
+                <span class="loop-node__title">Tazawa Đến Tận Nơi</span>
+              </button>
 
-          <button type="button" class="loop-step" data-step="5" aria-pressed="false">
-            <div class="loop-step__top">
-              <span class="loop-step__num">06</span>
-              <span class="loop-step__icon" aria-hidden="true">
-                <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"><polyline points="176 24 208 56 176 88"/><path d="M48 112V96a40 40 0 0 1 40-40h120"/><polyline points="80 232 48 200 80 168"/><path d="M208 144v16a40 40 0 0 1-40 40H48"/></svg>
-              </span>
-            </div>
-            <div class="loop-step__title">Tái Ngộ Nhà Máy</div>
-            <div class="loop-step__desc">Đưa toàn bộ chai thu gom về nhà máy cho vòng đời mới.</div>
-          </button>
+              <button type="button" class="loop-node loop-node--4" data-step="3" aria-pressed="false">
+                <span class="loop-node__num">04</span>
+                <span class="loop-node__icon" aria-hidden="true">
+                  <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"><path d="M128 32c-28 40-64 76-64 116a64 64 0 0 0 128 0c0-40-36-76-64-116z"/></svg>
+                </span>
+                <span class="loop-node__title">Khoảnh Khắc Thưởng Thức</span>
+              </button>
 
-          <button type="button" class="loop-step" data-step="6" aria-pressed="false">
-            <div class="loop-step__top">
-              <span class="loop-step__num">07</span>
-              <span class="loop-step__icon" aria-hidden="true">
-                <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"><path d="M128 24l80 32v64c0 56-34 94-80 112-46-18-80-56-80-112V56l80-32z"/><polyline points="88 128 116 156 168 104"/></svg>
-              </span>
-            </div>
-            <div class="loop-step__title">Sạch Tinh Tươm, An Toàn</div>
-            <div class="loop-step__desc">Vệ sinh &amp; tiệt trùng hiện đại chuẩn ISO, sẵn sàng tái phục vụ.</div>
-          </button>
-        </div>
+              <button type="button" class="loop-node loop-node--5" data-step="4" aria-pressed="false">
+                <span class="loop-node__num">05</span>
+                <span class="loop-node__icon" aria-hidden="true">
+                  <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"><rect x="32" y="72" width="192" height="136" rx="12"/><path d="M16 72h224M96 120h64"/></svg>
+                </span>
+                <span class="loop-node__title">Chai Về Nguồn</span>
+              </button>
 
-        <!-- Interactive Spotlight Detail Bar -->
-        <div class="loop-spotlight reveal" aria-live="polite">
-          <div class="loop-spotlight__main">
-            <div class="loop-spotlight__step" id="loop-step-label">Bước 01 / 07 — Chu trình Vòng Quay Xanh</div>
-            <div class="loop-spotlight__title" id="loop-step-title">Nước Tinh Khiết Đến Với Bạn</div>
-            <p class="loop-spotlight__text" id="loop-step-text">
+              <button type="button" class="loop-node loop-node--6" data-step="5" aria-pressed="false">
+                <span class="loop-node__num">06</span>
+                <span class="loop-node__icon" aria-hidden="true">
+                  <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"><polyline points="176 24 208 56 176 88"/><path d="M48 112V96a40 40 0 0 1 40-40h120"/><polyline points="80 232 48 200 80 168"/><path d="M208 144v16a40 40 0 0 1-40 40H48"/></svg>
+                </span>
+                <span class="loop-node__title">Tái Ngộ Nhà Máy</span>
+              </button>
+
+              <button type="button" class="loop-node loop-node--7" data-step="6" aria-pressed="false">
+                <span class="loop-node__num">07</span>
+                <span class="loop-node__icon" aria-hidden="true">
+                  <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"><path d="M128 24l80 32v64c0 56-34 94-80 112-46-18-80-56-80-112V56l80-32z"/><polyline points="88 128 116 156 168 104"/></svg>
+                </span>
+                <span class="loop-node__title">Sạch Tinh Tươm, An Toàn</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Right: Interactive Step Explanation Panel -->
+          <aside class="loop-detail-panel" aria-live="polite" aria-label="Giải thích chi tiết từng bước Vòng Quay Xanh">
+            <div class="loop-detail-panel__top">
+              <span class="loop-detail-panel__badge" id="loop-step-label">Bước 01 / 07 — Chu trình Vòng Quay Xanh</span>
+              <span class="loop-detail-panel__big-num" id="loop-step-num" aria-hidden="true">01</span>
+            </div>
+
+            <h3 class="loop-detail-panel__title" id="loop-step-title">Nước Tinh Khiết Đến Với Bạn</h3>
+
+            <p class="loop-detail-panel__text" id="loop-step-text">
               Tại nhà máy hiện đại của Tazawa, nguồn nước tinh khiết thượng hạng được cẩn trọng đóng gói vào những chai thủy tinh được thiết kế tinh xảo. Đây là sự khởi đầu của một trải nghiệm đẳng cấp.
             </p>
-          </div>
-          <div class="loop-controls">
-            <button type="button" class="loop-ctrl-btn" id="loop-prev" aria-label="Bước trước">
-              <svg width="20" height="20" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="160 208 80 128 160 48"/></svg>
-            </button>
-            <button type="button" class="loop-ctrl-btn" id="loop-next" aria-label="Bước tiếp theo">
-              <svg width="20" height="20" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="96 48 176 128 96 208"/></svg>
-            </button>
-          </div>
+
+            <div class="loop-detail-panel__highlight">
+              <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="40 144 96 200 224 72"/></svg>
+              <span id="loop-step-highlight">Chiết rót tự động trong môi trường phòng sạch đạt chuẩn ISO 22000:2018.</span>
+            </div>
+
+            <p class="loop-detail-panel__hint">Nhấn vào từng ô trên biểu đồ tròn bên trái hoặc dùng mũi tên để xem chi tiết từng bước.</p>
+
+            <div class="loop-detail-panel__footer">
+              <div class="loop-dots" role="group" aria-label="Chọn nhanh bước từ 1 đến 7">
+                <button type="button" class="loop-dot is-active" data-step="0" aria-label="Bước 1" aria-pressed="true"></button>
+                <button type="button" class="loop-dot" data-step="1" aria-label="Bước 2" aria-pressed="false"></button>
+                <button type="button" class="loop-dot" data-step="2" aria-label="Bước 3" aria-pressed="false"></button>
+                <button type="button" class="loop-dot" data-step="3" aria-label="Bước 4" aria-pressed="false"></button>
+                <button type="button" class="loop-dot" data-step="4" aria-label="Bước 5" aria-pressed="false"></button>
+                <button type="button" class="loop-dot" data-step="5" aria-label="Bước 6" aria-pressed="false"></button>
+                <button type="button" class="loop-dot" data-step="6" aria-label="Bước 7" aria-pressed="false"></button>
+              </div>
+              <div class="loop-controls">
+                <button type="button" class="loop-ctrl-btn" id="loop-prev" aria-label="Bước trước">
+                  <svg width="20" height="20" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="160 208 80 128 160 48"/></svg>
+                </button>
+                <button type="button" class="loop-ctrl-btn" id="loop-next" aria-label="Bước tiếp theo">
+                  <svg width="20" height="20" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="96 48 176 128 96 208"/></svg>
+                </button>
+              </div>
+            </div>
+          </aside>
         </div>
       </div>
     </section>
@@ -1445,145 +1271,188 @@
           </p>
         </div>
 
-        <!-- 3 Core Technologies (Profile Page 6) -->
-        <div class="tech-grid">
-          <article class="tech-card reveal">
-            <div class="tech-card__media">
-              <img src="assets/images/tech-ro.jpg" alt="Hệ thống lọc thẩm thấu ngược Reverse Osmosis RO công suất 2.000 L/h tại nhà máy Tazawa" loading="lazy" width="800" height="800">
-              <span class="tech-card__cap">2.000 L/h</span>
+        <!-- Horizontal Slide Carousel: Công Nghệ Lọc -> Nhà Máy -> Kiểm Định ISO (Auto 30s) -->
+        <div class="section-carousel reveal" data-section-carousel data-autoplay-ms="30000" aria-roledescription="carousel" aria-label="Công nghệ chuẩn Nhật và Kiểm định quốc tế">
+          <div class="carousel-nav">
+            <div class="carousel-tabs" role="tablist" aria-label="Chọn nội dung công nghệ và kiểm định">
+              <button type="button" class="carousel-tab is-active" role="tab" aria-selected="true" data-carousel-goto="0">
+                <span class="carousel-tab__num">01</span>
+                <span>3 Công Nghệ Lọc</span>
+              </button>
+              <button type="button" class="carousel-tab" role="tab" aria-selected="false" data-carousel-goto="1">
+                <span class="carousel-tab__num">02</span>
+                <span>Nhà Máy &amp; Dây Chuyền</span>
+              </button>
+              <button type="button" class="carousel-tab" role="tab" aria-selected="false" data-carousel-goto="2">
+                <span class="carousel-tab__num">03</span>
+                <span>Chứng Nhận ISO &amp; Tentamus</span>
+              </button>
             </div>
-            <div class="tech-card__body">
-              <h3>Reverse Osmosis — R.O</h3>
-              <p>
-                Hệ thống màng lọc thẩm thấu ngược công nghiệp loại bỏ hầu hết các chất rắn hòa tan, kim loại nặng, vi khuẩn, virus và tạp chất từ nguồn nước đầu vào.
-              </p>
-            </div>
-          </article>
 
-          <article class="tech-card reveal">
-            <div class="tech-card__media">
-              <img src="assets/images/tech-ozone.jpg" alt="Hệ thống tiệt trùng Ozone O3 công suất 50 g/h tại nhà máy Tazawa" loading="lazy" width="800" height="800">
-              <span class="tech-card__cap">50 g/h</span>
+            <div class="carousel-controls">
+              <span class="carousel-counter" data-carousel-counter aria-live="polite">1 / 3</span>
+              <button type="button" class="carousel-btn" data-carousel-prev aria-label="Chuyển sang mục trước">
+                <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="160 208 80 128 160 48"/></svg>
+              </button>
+              <button type="button" class="carousel-btn" data-carousel-next aria-label="Chuyển sang mục tiếp theo">
+                <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="96 48 176 128 96 208"/></svg>
+              </button>
+              <button type="button" class="carousel-btn carousel-btn--toggle" data-carousel-toggle aria-label="Tạm dừng tự động chuyển sau 30 giây" aria-pressed="false" title="Tự động chuyển sau 30 giây">
+                <svg class="icon-pause" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><rect x="64" y="48" width="42" height="160" rx="10"/><rect x="150" y="48" width="42" height="160" rx="10"/></svg>
+                <svg class="icon-play" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><polygon points="78 48 206 128 78 208 78 48"/></svg>
+              </button>
             </div>
-            <div class="tech-card__body">
-              <h3>Tiệt Trùng Ozone (O<sub>3</sub>)</h3>
-              <p>
-                Công nghệ khử trùng bằng Ozone giúp diệt khuẩn, diệt virus, oxy hóa hoàn toàn hợp chất hữu cơ, khử màu và mùi còn sót lại trong nước mà không tạo tồn dư hóa chất.
-              </p>
-            </div>
-          </article>
 
-          <article class="tech-card reveal">
-            <div class="tech-card__media">
-              <img src="assets/images/tech-uv.jpg" alt="Hệ thống chiếu xạ tia cực tím UV công suất 2 m3/h tại nhà máy Tazawa" loading="lazy" width="800" height="800">
-              <span class="tech-card__cap">2 m³/h</span>
-            </div>
-            <div class="tech-card__body">
-              <h3>Chiếu Xạ Tia Cực Tím (UV)</h3>
-              <p>
-                Bước bảo vệ cuối cùng trước chiết rót: tiêu diệt triệt để vi khuẩn, virus, nấm mốc và vi sinh vật, bảo toàn độ tinh khiết và hương vị thanh mát tự nhiên.
-              </p>
-            </div>
-          </article>
-        </div>
-
-        <!-- Factory Production Line Gallery (Profile Pages 2 & 4) -->
-        <div class="factory-banner reveal">
-          <div class="factory-photo">
-            <img src="assets/images/factory-line.jpg" alt="Dây chuyền chiết rót và đóng chai thủy tinh tự động khép kín tại nhà máy Tazawa Phú Quốc" loading="lazy" width="1100" height="1041">
-            <div class="factory-photo__overlay">
-              <h3>Dây chuyền chiết rót tự động khép kín</h3>
-              <p>Môi trường phòng sạch kiểm soát nghiêm ngặt từ khâu rửa – tiệt trùng vỏ chai đến chiết rót và đóng nắp.</p>
+            <div class="carousel-progress" aria-hidden="true">
+              <div class="carousel-progress__fill" data-carousel-progress></div>
             </div>
           </div>
 
-          <div class="factory-photo">
-            <img src="assets/images/factory-engineer.jpg" alt="Kỹ sư nhà máy Tazawa kiểm tra vận hành hệ thống đường ống lọc nước" loading="lazy" width="1000" height="667">
-            <div class="factory-photo__overlay">
-              <h3>Giám sát kỹ thuật 24/7</h3>
-              <p>Đội ngũ kỹ sư giám sát áp suất, độ tinh khiết và chỉ tiêu pH liên tục trên từng lô sản xuất.</p>
+          <div class="carousel-viewport" data-carousel-viewport>
+            <div class="carousel-track" data-carousel-track>
+              <!-- SLIDE 1: 3 Core Technologies -->
+              <div class="carousel-slide is-active" role="tabpanel" aria-label="3 Công nghệ lọc chuẩn Nhật Bản" data-carousel-slide>
+                <div class="tech-grid">
+                  <article class="tech-card">
+                    <div class="tech-card__media">
+                      <img src="assets/images/tech-ro.jpg" alt="Hệ thống lọc thẩm thấu ngược Reverse Osmosis RO công suất 2.000 L/h tại nhà máy Tazawa" loading="lazy" width="800" height="800">
+                      <span class="tech-card__cap">2.000 L/h</span>
+                    </div>
+                    <div class="tech-card__body">
+                      <h3>Reverse Osmosis — R.O</h3>
+                      <p>
+                        Hệ thống màng lọc thẩm thấu ngược công nghiệp loại bỏ hầu hết các chất rắn hòa tan, kim loại nặng, vi khuẩn, virus và tạp chất từ nguồn nước đầu vào.
+                      </p>
+                    </div>
+                  </article>
+
+                  <article class="tech-card">
+                    <div class="tech-card__media">
+                      <img src="assets/images/tech-ozone.jpg" alt="Hệ thống tiệt trùng Ozone O3 công suất 50 g/h tại nhà máy Tazawa" loading="lazy" width="800" height="800">
+                      <span class="tech-card__cap">50 g/h</span>
+                    </div>
+                    <div class="tech-card__body">
+                      <h3>Tiệt Trùng Ozone (O<sub>3</sub>)</h3>
+                      <p>
+                        Công nghệ khử trùng bằng Ozone giúp diệt khuẩn, diệt virus, oxy hóa hoàn toàn hợp chất hữu cơ, khử màu và mùi còn sót lại trong nước mà không tạo tồn dư hóa chất.
+                      </p>
+                    </div>
+                  </article>
+
+                  <article class="tech-card">
+                    <div class="tech-card__media">
+                      <img src="assets/images/tech-uv.jpg" alt="Hệ thống chiếu xạ tia cực tím UV công suất 2 m3/h tại nhà máy Tazawa" loading="lazy" width="800" height="800">
+                      <span class="tech-card__cap">2 m³/h</span>
+                    </div>
+                    <div class="tech-card__body">
+                      <h3>Chiếu Xạ Tia Cực Tím (UV)</h3>
+                      <p>
+                        Bước bảo vệ cuối cùng trước chiết rót: tiêu diệt triệt để vi khuẩn, virus, nấm mốc và vi sinh vật, bảo toàn độ tinh khiết và hương vị thanh mát tự nhiên.
+                      </p>
+                    </div>
+                  </article>
+                </div>
+              </div>
+
+              <!-- SLIDE 2: Factory Production Line Gallery -->
+              <div class="carousel-slide" role="tabpanel" aria-label="Nhà máy và Dây chuyền sản xuất" data-carousel-slide>
+                <div class="factory-banner" style="margin-block:0;">
+                  <div class="factory-photo">
+                    <img src="assets/images/factory-line.jpg" alt="Dây chuyền chiết rót và đóng chai thủy tinh tự động khép kín tại nhà máy Tazawa Phú Quốc" loading="lazy" width="1100" height="1041">
+                    <div class="factory-photo__overlay">
+                      <h3>Dây chuyền chiết rót tự động khép kín</h3>
+                      <p>Môi trường phòng sạch kiểm soát nghiêm ngặt từ khâu rửa – tiệt trùng vỏ chai đến chiết rót và đóng nắp.</p>
+                    </div>
+                  </div>
+
+                  <div class="factory-photo">
+                    <img src="assets/images/factory-engineer.jpg" alt="Kỹ sư nhà máy Tazawa kiểm tra vận hành hệ thống đường ống lọc nước" loading="lazy" width="1000" height="667">
+                    <div class="factory-photo__overlay">
+                      <h3>Giám sát kỹ thuật 24/7</h3>
+                      <p>Đội ngũ kỹ sư giám sát áp suất, độ tinh khiết và chỉ tiêu pH liên tục trên từng lô sản xuất.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- SLIDE 3: Certifications & Tentamus Lab Reports -->
+              <div class="carousel-slide" role="tabpanel" aria-label="Chứng nhận ISO 22000:2018 và Kiểm định Tentamus Labs" data-carousel-slide>
+                <div class="certs-grid">
+                  <article class="cert-card">
+                    <button type="button" class="cert-card__preview" data-lightbox-src="assets/images/cert-iso-22000.jpg" data-lightbox-title="Giấy Chứng Nhận Hệ Thống Quản Lý An Toàn Thực Phẩm ISO 22000:2018 — Tazawa Việt Nam" aria-label="Phóng to Chứng nhận ISO 22000:2018">
+                      <img src="assets/images/cert-iso-22000.jpg" alt="Giấy chứng nhận ISO 22000:2018 của Công ty Cổ phần Tazawa Việt Nam" loading="lazy">
+                      <span class="cert-card__zoom">
+                        <svg width="14" height="14" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="round" aria-hidden="true"><circle cx="116" cy="116" r="84"/><line x1="175" y1="175" x2="224" y2="224"/></svg>
+                        Xem bản gốc
+                      </span>
+                    </button>
+                    <div>
+                      <h4 class="cert-card__title">Chứng nhận ISO 22000:2018</h4>
+                      <p class="cert-card__meta">Tổ chức AQS Global • Công nhận quốc tế IAF &amp; BoA (VICAS 038)</p>
+                    </div>
+                    <ul class="cert-checks">
+                      <li>
+                        <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="40 144 96 200 224 72"/></svg>
+                        Số chứng nhận: <strong>1042024006</strong> (hiệu lực đến 11/11/2027)
+                      </li>
+                      <li>
+                        <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="40 144 96 200 224 72"/></svg>
+                        Phạm vi: Nước ion kiềm, nước tinh khiết, nước khoáng thiên nhiên
+                      </li>
+                    </ul>
+                  </article>
+
+                  <article class="cert-card">
+                    <button type="button" class="cert-card__preview" data-lightbox-src="assets/images/cert-tentamus-1.jpg" data-lightbox-title="Báo Cáo Kết Quả Thử Nghiệm Tentamus Labs (Trang 1/4) — Số 2509013567-1(SN1)" aria-label="Phóng to Báo cáo Tentamus Trang 1">
+                      <img src="assets/images/cert-tentamus-1.jpg" alt="Báo cáo kết quả thử nghiệm nước Tazawa của phòng kiểm nghiệm Tentamus Labs" loading="lazy">
+                      <span class="cert-card__zoom">
+                        <svg width="14" height="14" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="round" aria-hidden="true"><circle cx="116" cy="116" r="84"/><line x1="175" y1="175" x2="224" y2="224"/></svg>
+                        Xem bản gốc
+                      </span>
+                    </button>
+                    <div>
+                      <h4 class="cert-card__title">Kiểm định Tentamus Labs (ILAC-MRA)</h4>
+                      <p class="cert-card__meta">Phòng thí nghiệm VILAS 686 • Báo cáo số 2509013567-1(SN1)</p>
+                    </div>
+                    <ul class="cert-checks">
+                      <li>
+                        <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="40 144 96 200 224 72"/></svg>
+                        Đạt chuẩn <strong>QCVN 6-1:2010/BYT</strong> toàn bộ <strong>26/26 chỉ tiêu</strong>
+                      </li>
+                      <li>
+                        <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="40 144 96 200 224 72"/></svg>
+                        Phương pháp công nhận ISO/IEC 17025:2017 (ngày 13/09/2025)
+                      </li>
+                    </ul>
+                  </article>
+
+                  <article class="cert-card">
+                    <button type="button" class="cert-card__preview" data-lightbox-src="assets/images/cert-tentamus-2.jpg" data-lightbox-title="Chi Tiết Chỉ Tiêu Hóa Lý & Vi Sinh Tentamus Labs — 26/26 Chỉ Tiêu Đạt Chuẩn" aria-label="Phóng to Bảng chi tiết chỉ tiêu Tentamus">
+                      <img src="assets/images/cert-tentamus-2.jpg" alt="Bảng chi tiết kết quả phân tích hóa lý và vi sinh nước uống đóng chai Tazawa" loading="lazy">
+                      <span class="cert-card__zoom">
+                        <svg width="14" height="14" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="round" aria-hidden="true"><circle cx="116" cy="116" r="84"/><line x1="175" y1="175" x2="224" y2="224"/></svg>
+                        Xem bảng chỉ tiêu
+                      </span>
+                    </button>
+                    <div>
+                      <h4 class="cert-card__title">An toàn tuyệt đối Hóa lý &amp; Vi sinh</h4>
+                      <p class="cert-card__meta">Kết quả kiểm nghiệm mẫu nước đóng chai Tazawa</p>
+                    </div>
+                    <ul class="cert-checks">
+                      <li>
+                        <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="40 144 96 200 224 72"/></svg>
+                        <strong>Không phát hiện</strong>: Chì (Pb), Asen (As), Thủy ngân (Hg), Cadimi (Cd), Đồng (Cu)
+                      </li>
+                      <li>
+                        <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="40 144 96 200 224 72"/></svg>
+                        <strong>Vi sinh sạch</strong>: E.coli, Coliforms, Pseudomonas &lt; 1 CFU/250mL
+                      </li>
+                    </ul>
+                  </article>
+                </div>
+              </div>
             </div>
           </div>
-        </div>
-
-        <!-- Certifications & Tentamus Lab Reports (Profile Pages 15–17) -->
-        <div class="section-header reveal" style="margin-bottom:28px;">
-          <span class="eyebrow eyebrow--red"><span class="eyebrow__dot" aria-hidden="true"></span>Minh bạch pháp lý &amp; chất lượng</span>
-          <h3 class="section-title" style="font-size:clamp(1.5rem, 2.4vw, 2.1rem);">Chứng nhận ISO 22000:2018 &amp; Kiểm định Tentamus Labs</h3>
-        </div>
-
-        <div class="certs-grid">
-          <article class="cert-card reveal">
-            <button type="button" class="cert-card__preview" data-lightbox-src="assets/images/cert-iso-22000.jpg" data-lightbox-title="Giấy Chứng Nhận Hệ Thống Quản Lý An Toàn Thực Phẩm ISO 22000:2018 — Tazawa Việt Nam" aria-label="Phóng to Chứng nhận ISO 22000:2018">
-              <img src="assets/images/cert-iso-22000.jpg" alt="Giấy chứng nhận ISO 22000:2018 của Công ty Cổ phần Tazawa Việt Nam" loading="lazy">
-              <span class="cert-card__zoom">
-                <svg width="14" height="14" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="round" aria-hidden="true"><circle cx="116" cy="116" r="84"/><line x1="175" y1="175" x2="224" y2="224"/></svg>
-                Xem bản gốc
-              </span>
-            </button>
-            <div>
-              <h4 class="cert-card__title">Chứng nhận ISO 22000:2018</h4>
-              <p class="cert-card__meta">Tổ chức AQS Global • Công nhận quốc tế IAF &amp; BoA (VICAS 038)</p>
-            </div>
-            <ul class="cert-checks">
-              <li>
-                <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="40 144 96 200 224 72"/></svg>
-                Số chứng nhận: <strong>1042024006</strong> (hiệu lực đến 11/11/2027)
-              </li>
-              <li>
-                <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="40 144 96 200 224 72"/></svg>
-                Phạm vi: Nước ion kiềm, nước tinh khiết, nước khoáng thiên nhiên
-              </li>
-            </ul>
-          </article>
-
-          <article class="cert-card reveal">
-            <button type="button" class="cert-card__preview" data-lightbox-src="assets/images/cert-tentamus-1.jpg" data-lightbox-title="Báo Cáo Kết Quả Thử Nghiệm Tentamus Labs (Trang 1/4) — Số 2509013567-1(SN1)" aria-label="Phóng to Báo cáo Tentamus Trang 1">
-              <img src="assets/images/cert-tentamus-1.jpg" alt="Báo cáo kết quả thử nghiệm nước Tazawa của phòng kiểm nghiệm Tentamus Labs" loading="lazy">
-              <span class="cert-card__zoom">
-                <svg width="14" height="14" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="round" aria-hidden="true"><circle cx="116" cy="116" r="84"/><line x1="175" y1="175" x2="224" y2="224"/></svg>
-                Xem bản gốc
-              </span>
-            </button>
-            <div>
-              <h4 class="cert-card__title">Kiểm định Tentamus Labs (ILAC-MRA)</h4>
-              <p class="cert-card__meta">Phòng thí nghiệm VILAS 686 • Báo cáo số 2509013567-1(SN1)</p>
-            </div>
-            <ul class="cert-checks">
-              <li>
-                <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="40 144 96 200 224 72"/></svg>
-                Đạt chuẩn <strong>QCVN 6-1:2010/BYT</strong> toàn bộ <strong>26/26 chỉ tiêu</strong>
-              </li>
-              <li>
-                <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="40 144 96 200 224 72"/></svg>
-                Phương pháp công nhận ISO/IEC 17025:2017 (ngày 13/09/2025)
-              </li>
-            </ul>
-          </article>
-
-          <article class="cert-card reveal">
-            <button type="button" class="cert-card__preview" data-lightbox-src="assets/images/cert-tentamus-2.jpg" data-lightbox-title="Chi Tiết Chỉ Tiêu Hóa Lý & Vi Sinh Tentamus Labs — 26/26 Chỉ Tiêu Đạt Chuẩn" aria-label="Phóng to Bảng chi tiết chỉ tiêu Tentamus">
-              <img src="assets/images/cert-tentamus-2.jpg" alt="Bảng chi tiết kết quả phân tích hóa lý và vi sinh nước uống đóng chai Tazawa" loading="lazy">
-              <span class="cert-card__zoom">
-                <svg width="14" height="14" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="round" aria-hidden="true"><circle cx="116" cy="116" r="84"/><line x1="175" y1="175" x2="224" y2="224"/></svg>
-                Xem bảng chỉ tiêu
-              </span>
-            </button>
-            <div>
-              <h4 class="cert-card__title">An toàn tuyệt đối Hóa lý &amp; Vi sinh</h4>
-              <p class="cert-card__meta">Kết quả kiểm nghiệm mẫu nước đóng chai Tazawa</p>
-            </div>
-            <ul class="cert-checks">
-              <li>
-                <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="40 144 96 200 224 72"/></svg>
-                <strong>Không phát hiện</strong>: Chì (Pb), Asen (As), Thủy ngân (Hg), Cadimi (Cd), Đồng (Cu)
-              </li>
-              <li>
-                <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="40 144 96 200 224 72"/></svg>
-                <strong>Vi sinh sạch</strong>: E.coli, Coliforms, Pseudomonas &lt; 1 CFU/250mL
-              </li>
-            </ul>
-          </article>
         </div>
       </div>
     </section>
@@ -1791,122 +1660,11 @@
     </section>
 
     <!-- ====================================================================
-         SECTION 9C: CINEMATIC VIDEO OUTRO SHOWCASE (Before Contact & Footer)
-         ==================================================================== -->
-    <section class="section section--indigo outro-section" id="video-outro" aria-labelledby="outro-title">
-      <div class="container">
-        <div class="outro-grid">
-          <div class="outro-copy reveal">
-            <span class="eyebrow eyebrow--inverse">
-              <span class="eyebrow__dot" aria-hidden="true"></span>
-              Tazawa Commercial Film • Đảo Ngọc Phú Quốc
-            </span>
-            <h2 class="section-title" id="outro-title">
-              Trải nghiệm <span class="accent-aqua">Vị Tinh Khiết</span> — Đồng hành kiến tạo tương lai xanh
-            </h2>
-            <p class="section-desc">
-              Mỗi chai nước thủy tinh Tazawa trao tay là một cam kết về sức khỏe, thẩm mỹ 5 sao và hành động thiết thực giảm thiểu rác thải nhựa cho Đảo Ngọc Phú Quốc và Việt Nam.
-            </p>
-
-            <div class="outro-highlights">
-              <div class="outro-stat">
-                <strong>0%</strong>
-                <span>Nhựa dùng một lần với Vòng Quay Xanh</span>
-              </div>
-              <div class="outro-stat">
-                <strong>100%</strong>
-                <span>Công nghệ lọc &amp; điện giải Nhật Bản</span>
-              </div>
-            </div>
-
-            <div class="outro-actions">
-              <a href="#lien-he" class="btn btn--red">
-                Hợp tác cùng Tazawa ngay
-                <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <line x1="40" y1="128" x2="216" y2="128"/>
-                  <polyline points="144 56 216 128 144 200"/>
-                </svg>
-              </a>
-              <a href="tel:19003316" class="btn btn--ghost-inverse">
-                Hotline: 1900 3316
-              </a>
-            </div>
-          </div>
-
-          <div class="outro-player reveal" id="outro-player">
-            <div class="outro-player__stage">
-              <video
-                class="outro-player__video"
-                id="outro-video"
-                muted
-                loop
-                playsinline
-                preload="metadata"
-                poster="assets/images/hero-glass-bottle.jpg"
-              >
-                <source src="assets/videos/tazawa-outro.mp4" type="video/mp4">
-              </video>
-
-              <!-- Center Play/Pause Overlay Trigger -->
-              <button
-                type="button"
-                class="outro-center-btn"
-                id="outro-center-toggle"
-                aria-label="Phát hoặc tạm dừng video Outro Tazawa"
-                aria-pressed="false"
-              >
-                <svg class="icon-play" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true">
-                  <polygon points="84 52 204 128 84 204 84 52"/>
-                </svg>
-                <svg class="icon-pause" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true">
-                  <rect x="68" y="52" width="42" height="152" rx="10"/>
-                  <rect x="146" y="52" width="42" height="152" rx="10"/>
-                </svg>
-              </button>
-
-              <!-- Sleek Bottom Controls -->
-              <div class="outro-controls" role="group" aria-label="Điều khiển video Outro">
-                <button type="button" class="outro-ctrl-btn" id="outro-play-btn" aria-label="Tạm dừng video Outro" aria-pressed="false">
-                  <svg class="icon-pause" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true">
-                    <rect x="68" y="52" width="42" height="152" rx="10"/>
-                    <rect x="146" y="52" width="42" height="152" rx="10"/>
-                  </svg>
-                  <svg class="icon-play" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true">
-                    <polygon points="84 52 204 128 84 204 84 52"/>
-                  </svg>
-                  <span id="outro-play-label">Phát</span>
-                </button>
-
-                <div class="outro-progress" aria-hidden="true">
-                  <div class="outro-progress__fill" id="outro-progress-fill"></div>
-                </div>
-
-                <button type="button" class="outro-ctrl-btn" id="outro-mute-btn" aria-label="Bật âm thanh video Outro" aria-pressed="true">
-                  <svg class="icon-muted" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <path d="M80 168H32a8 8 0 0 1-8-8V96a8 8 0 0 1 8-8h48l72-56v192l-72-56z"/>
-                    <line x1="240" y1="104" x2="192" y2="152"/>
-                    <line x1="240" y1="152" x2="192" y2="104"/>
-                  </svg>
-                  <svg class="icon-unmuted" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <path d="M80 168H32a8 8 0 0 1-8-8V96a8 8 0 0 1 8-8h48l72-56v192l-72-56z"/>
-                    <path d="M190.6 93.4a48 48 0 0 1 0 69.2"/>
-                    <path d="M218.9 65.1a88 88 0 0 1 0 125.8"/>
-                  </svg>
-                  <span id="outro-mute-label">Bật tiếng</span>
-                </button>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ====================================================================
-         SECTION 10: B2B CONSULTATION & CONTACT
+         SECTION 10: B2B CALL TO ACTION & CONTACT
          ==================================================================== -->
     <section class="section section--ice-solid" id="lien-he">
       <div class="container">
-        <div class="contact-grid">
+        <div class="contact-grid contact-grid--cta">
           <div class="contact-info-card reveal">
             <span class="eyebrow eyebrow--inverse">Kết nối cùng Tazawa</span>
             <h2>Bắt đầu hành trình nước sạch &amp; xanh cho cơ sở của bạn</h2>
@@ -1914,14 +1672,26 @@
               Liên hệ đội ngũ tư vấn B2B &amp; Phân phối của Tazawa Việt Nam để nhận mẫu dùng thử chai thủy tinh 500ml, giải pháp cá nhân hóa logo doanh nghiệp hoặc chính sách giao nước Ion Kiềm định kỳ.
             </p>
 
+            <div class="contact-cta-actions">
+              <a href="tel:19003316" class="btn btn--red">
+                <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M222.37 158.46l-47.11-21.11-.13-.06a16 16 0 0 0-15.17 1.4l-.34.23-24.22 16.43c-15.15-7.43-27.71-19.99-35.14-35.14l16.43-24.22.23-.34a16 16 0 0 0 1.4-15.17l-.06-.13L97.54 33.63a16 16 0 0 0-16.62-9.52A56.26 56.26 0 0 0 32 80c0 79.4 64.6 144 144 144a56.26 56.26 0 0 0 55.89-48.92 16 16 0 0 0-9.52-16.62z"/></svg>
+                Gọi Hotline 1900 3316
+              </a>
+              <a href="https://zalo.me/0979013494" target="_blank" rel="noopener noreferrer" class="btn btn--ghost-inverse">
+                Zalo: 0979 013 494
+              </a>
+            </div>
+
             <div class="contact-list">
               <div class="contact-item">
                 <span class="contact-item__icon" aria-hidden="true">
                   <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"><path d="M222.37 158.46l-47.11-21.11-.13-.06a16 16 0 0 0-15.17 1.4l-.34.23-24.22 16.43c-15.15-7.43-27.71-19.99-35.14-35.14l16.43-24.22.23-.34a16 16 0 0 0 1.4-15.17l-.06-.13L97.54 33.63a16 16 0 0 0-16.62-9.52A56.26 56.26 0 0 0 32 80c0 79.4 64.6 144 144 144a56.26 56.26 0 0 0 55.89-48.92 16 16 0 0 0-9.52-16.62z"/></svg>
                 </span>
                 <div>
-                  <div class="contact-item__label">Hotline Toàn Quốc</div>
-                  <a href="tel:19003316" class="contact-item__val">1900 3316</a>
+                  <div class="contact-item__label">Hotline &amp; Zalo Tư Vấn</div>
+                  <div class="contact-item__val">
+                    <a href="tel:19003316">1900 3316</a> • <a href="https://zalo.me/0904908926" target="_blank" rel="noopener noreferrer">0904 908 926</a>
+                  </div>
                 </div>
               </div>
 
@@ -1932,16 +1702,6 @@
                 <div>
                   <div class="contact-item__label">Email Liên Hệ</div>
                   <a href="mailto:info@tazawavina.com" class="contact-item__val">info@tazawavina.com</a>
-                </div>
-              </div>
-
-              <div class="contact-item">
-                <span class="contact-item__icon" aria-hidden="true">
-                  <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"><circle cx="128" cy="128" r="96"/><line x1="36" y1="96" x2="220" y2="96"/><line x1="36" y1="160" x2="220" y2="160"/><ellipse cx="128" cy="128" rx="44" ry="96"/></svg>
-                </span>
-                <div>
-                  <div class="contact-item__label">Website Chính Thức</div>
-                  <div class="contact-item__val">www.Tazawa.com</div>
                 </div>
               </div>
 
@@ -1963,74 +1723,20 @@
             </div>
           </div>
 
-          <div class="contact-form-card reveal">
-            <h3>Đăng ký tư vấn &amp; Nhận báo giá</h3>
-            <p>Điền thông tin bên dưới, chuyên viên Tazawa sẽ phản hồi trong vòng 2 giờ làm việc.</p>
-
-            <div class="form-error-summary" id="form-error-summary" role="alert" tabindex="-1">
-              <strong>Vui lòng kiểm tra lại các thông tin sau:</strong>
-              <ul id="form-error-list"></ul>
-            </div>
-
-            <form id="tazawa-contact-form" novalidate>
-              <div class="form-grid">
-                <div class="form-field">
-                  <label for="fullName">Họ và tên <span class="req" aria-hidden="true">*</span></label>
-                  <input type="text" id="fullName" name="fullName" class="form-control" autocomplete="name" placeholder="Nguyễn Văn A" required aria-describedby="err-fullName">
-                  <span class="field-error" id="err-fullName" aria-live="polite"></span>
-                </div>
-
-                <div class="form-field">
-                  <label for="phone">Số điện thoại <span class="req" aria-hidden="true">*</span></label>
-                  <input type="tel" id="phone" name="phone" class="form-control" autocomplete="tel" placeholder="09xx xxx xxx" required aria-describedby="err-phone">
-                  <span class="field-error" id="err-phone" aria-live="polite"></span>
-                </div>
-
-                <div class="form-field">
-                  <label for="email">Email</label>
-                  <input type="email" id="email" name="email" class="form-control" autocomplete="email" placeholder="name@company.com" aria-describedby="err-email">
-                  <span class="field-error" id="err-email" aria-live="polite"></span>
-                </div>
-
-                <div class="form-field">
-                  <label for="company">Đơn vị / Khách sạn / Nhà hàng</label>
-                  <input type="text" id="company" name="company" class="form-control" autocomplete="organization" placeholder="Tên Resort, Công ty hoặc Gia đình">
-                </div>
-
-                <div class="form-field form-field--full">
-                  <label for="interest">Giải pháp quan tâm <span class="req" aria-hidden="true">*</span></label>
-                  <select id="interest" name="interest" class="form-control" required aria-describedby="err-interest">
-                    <option value="">— Chọn sản phẩm / dịch vụ —</option>
-                    <option value="glass-b2b">Chai Thủy Tinh Cao Cấp 500ml (Vòng Quay Xanh cho Resort/F&amp;B)</option>
-                    <option value="custom-brand">Cá nhân hóa nhãn / logo doanh nghiệp trên chai thủy tinh</option>
-                    <option value="alkaline-bottles">Nước Ion Kiềm đóng chai (350ml / 475ml / 700ml)</option>
-                    <option value="alkaline-19l">Bình Nước Ion Kiềm 19L cho Văn phòng &amp; Gia đình</option>
-                    <option value="distributor">Đăng ký Đại lý phân phối / Thiết bị lọc nước</option>
-                  </select>
-                  <span class="field-error" id="err-interest" aria-live="polite"></span>
-                </div>
-
-                <div class="form-field form-field--full">
-                  <label for="message">Nhu cầu chi tiết (sản lượng dự kiến, địa điểm giao hàng...)</label>
-                  <textarea id="message" name="message" class="form-control" placeholder="Ví dụ: Khách sạn 80 phòng tại Phú Quốc cần báo giá chai thủy tinh 500ml giao định kỳ hàng tuần..."></textarea>
-                </div>
-
-                <div class="form-field form-field--full">
-                  <button type="submit" class="btn btn--primary" style="width:100%;">
-                    Gửi yêu cầu tư vấn ngay
-                    <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                      <line x1="40" y1="128" x2="216" y2="128"/>
-                      <polyline points="144 56 216 128 144 200"/>
-                    </svg>
-                  </button>
-                </div>
+          <div class="contact-visual-card reveal">
+            <img
+              src="assets/images/hero-glass-bottle.jpg"
+              alt="Chai nước tinh khiết thủy tinh cao cấp Tazawa 500ml trên mặt nước biển Đảo Ngọc Phú Quốc"
+              width="1302"
+              height="950"
+              loading="lazy"
+            >
+            <div class="contact-visual-card__badge">
+              <span class="contact-visual-card__dot" aria-hidden="true"></span>
+              <div>
+                <strong>TAZAWA Chai Thủy Tinh 500ml</strong>
+                <span>Vị tinh khiết từ Đảo Ngọc • 0% Vi nhựa</span>
               </div>
-            </form>
-
-            <div class="form-success" id="form-success" role="status" aria-live="polite">
-              <h4>Cảm ơn bạn đã liên hệ TAZAWA!</h4>
-              <p>Yêu cầu tư vấn của bạn đã được ghi nhận. Đội ngũ Tazawa Việt Nam sẽ liên hệ lại sớm nhất qua số điện thoại bạn cung cấp, hoặc gọi ngay Hotline <strong>1900 3316</strong> để được hỗ trợ trực tiếp.</p>
-              <button type="button" class="btn btn--outline btn--sm" id="form-reset-btn" style="margin-top:16px;">Gửi thêm yêu cầu khác</button>
             </div>
           </div>
         </div>
@@ -2039,47 +1745,26 @@
   </main>
 
   <!-- ======================================================================
-       OFFICIAL BRAND FOOTER (White + Red Logo on Deep Brand Indigo)
+       OFFICIAL BRAND FOOTER (Simplified: Brand + Contact & Official Channels)
        ====================================================================== -->
   <footer class="site-footer">
     <div class="container">
-      <div class="footer-grid">
+      <div class="footer-grid footer-grid--simple">
         <div>
           <a href="#top" class="footer-logo" aria-label="TAZAWA Water">
             <img src="assets/images/logo-tazawa-white.svg" alt="TAZAWA" width="150" height="43">
           </a>
           <div class="footer-slogan">Vị tinh khiết từ Đảo Ngọc • King of Water's</div>
-          <p style="font-size:0.88rem; max-width:34ch;">
+          <p style="font-size:0.88rem; max-width:42ch;">
             Công ty Cổ Phần Tazawa Việt Nam — Tiên phong ứng dụng công nghệ lọc &amp; điện giải Nhật Bản mang đến giải pháp nước uống tinh khiết, bền vững chuẩn ISO 22000:2018.
           </p>
-        </div>
-
-        <div class="footer-col">
-          <h4>Về Tazawa</h4>
-          <ul class="footer-links">
-            <li><a href="#cau-chuyen">Câu chuyện Hồ Tazawa</a></li>
-            <li><a href="#su-menh">Tầm nhìn &amp; Sứ mệnh</a></li>
-            <li><a href="#tai-sao">Tại sao chọn Tazawa</a></li>
-            <li><a href="#cong-nghe">Công nghệ &amp; Nhà máy</a></li>
-            <li><a href="#doi-tac">Đối tác &amp; Tài trợ</a></li>
-          </ul>
-        </div>
-
-        <div class="footer-col">
-          <h4>Sản phẩm</h4>
-          <ul class="footer-links">
-            <li><a href="#san-pham">Chai Thủy Tinh Cao Cấp 500ml</a></li>
-            <li><a href="#san-pham">Nước Ion Kiềm 350ml / 475ml / 700ml</a></li>
-            <li><a href="#ion-kiem">4 Đặc tính &amp; 10 Lợi ích Ion Kiềm</a></li>
-            <li><a href="#vong-quay-xanh">Chu trình Vòng Quay Xanh</a></li>
-            <li><a href="#so-sanh">So sánh Khoa học</a></li>
-          </ul>
         </div>
 
         <div class="footer-col">
           <h4>Liên hệ &amp; Kênh chính thức</h4>
           <ul class="footer-links">
             <li><a href="tel:19003316">Hotline: <strong>1900 3316</strong></a></li>
+            <li><a href="https://zalo.me/0979013494" target="_blank" rel="noopener noreferrer">Zalo: <strong>0979 013 494</strong></a> &bull; <a href="https://zalo.me/0904908926" target="_blank" rel="noopener noreferrer"><strong>0904 908 926</strong></a></li>
             <li><a href="mailto:info@tazawavina.com">Email: info@tazawavina.com</a></li>
             <li><a href="https://www.facebook.com/100117532511812?ref=embed_page" target="_blank" rel="noopener noreferrer">Facebook Fanpage Tazawa</a></li>
             <li><a href="https://www.youtube.com/watch?v=SZGxeDjT7HY&amp;t=1s" target="_blank" rel="noopener noreferrer">YouTube Giới thiệu Tazawa</a></li>
