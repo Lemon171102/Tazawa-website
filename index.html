@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Noto+Sans+JP:wght@500;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css?v=20261224">
+  <link rel="stylesheet" href="css/styles.css?v=20261224-2">
 </head>
 <body>
   <a href="#main-content" class="skip-link">Bỏ qua đến nội dung chính</a>
@@ -68,10 +68,10 @@
       <nav class="mobile-nav-list" aria-label="Điều hướng di động">
         <a href="#san-pham" data-close-drawer>Danh mục sản phẩm</a>
         <a href="#cau-chuyen" data-close-drawer>Câu chuyện thương hiệu</a>
-        <a href="#su-menh" data-close-drawer>Tầm nhìn &amp; Sứ mệnh</a>
         <a href="#ion-kiem" data-close-drawer>4 Đặc tính &amp; 10 Lợi ích Ion Kiềm</a>
         <a href="#vong-quay-xanh" data-close-drawer>Chu trình Vòng Quay Xanh</a>
         <a href="#cong-nghe" data-close-drawer>Công nghệ &amp; Chứng nhận ISO</a>
+        <a href="#su-menh" data-close-drawer>Tầm nhìn &amp; Sứ mệnh</a>
         <a href="#doi-tac" data-close-drawer>Đối tác &amp; Tài trợ</a>
         <a href="#truyen-thong" data-close-drawer>Video &amp; Fanpage Tazawa</a>
         <a href="#lien-he" data-close-drawer>Liên hệ hợp tác</a>
@@ -130,61 +130,89 @@
 
       <div class="video-hero__body">
         <div class="container">
-          <div class="video-hero__content" id="hero-video-content">
-            <div class="video-hero__pill">
-              <span class="video-hero__pill-dot" aria-hidden="true"></span>
-              <span>TAZAWA WATER • CÔNG NGHỆ NHẬT BẢN <span class="jp-tag">日本技術</span></span>
-            </div>
-
-            <h1 class="video-hero__title">
-              <span class="vh-line">Vị Tinh Khiết <span class="vh-accent">Từ Đảo Ngọc</span></span>
-              <span class="vh-line vh-line--sub">Chuẩn Mực Nước Uống Bền Vững</span>
-            </h1>
-
-            <p class="video-hero__desc">
-              Chai thủy tinh cao cấp vận hành theo <strong>Vòng Quay Xanh khép kín</strong> cùng dòng <strong>Nước Ion Kiềm điện phân Nhật Bản (pH 8.0–9.5)</strong> — nâng tầm đẳng cấp Hospitality 5 sao và bảo vệ sức khỏe trọn vẹn mỗi ngày.
-            </p>
-
-            <div class="video-hero__actions">
-              <a href="#san-pham" class="btn btn--red">
-                Khám phá sản phẩm
-                <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <line x1="128" y1="40" x2="128" y2="216"/>
-                  <polyline points="56 144 128 216 200 144"/>
-                </svg>
-              </a>
-              <a href="#truyen-thong" class="btn btn--ghost-inverse">
-                <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <circle cx="128" cy="128" r="96"/>
-                  <polygon points="108 88 172 128 108 168 108 88" fill="currentColor" stroke="none"/>
-                </svg>
-                Xem phim giới thiệu
-              </a>
-            </div>
-
-            <div class="video-hero__meta-row">
-              <div class="video-hero__badges" aria-label="Tiêu chuẩn nổi bật">
-                <span class="vh-badge">
-                  <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M128 24l80 32v64c0 56-34 94-80 112-46-18-80-56-80-112V56l80-32z"/><polyline points="88 128 116 156 168 104"/></svg>
-                  ISO 22000:2018
-                </span>
-                <span class="vh-badge">
-                  <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M128 28c-32 44-72 84-72 124a72 72 0 0 0 144 0c0-40-40-80-72-124z"/></svg>
-                  Ion Kiềm pH 8.0–9.5
-                </span>
-                <span class="vh-badge">
-                  <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="176 24 208 56 176 88"/><path d="M48 112V96a40 40 0 0 1 40-40h120"/><polyline points="80 232 48 200 80 168"/><path d="M208 144v16a40 40 0 0 1-40 40H48"/></svg>
-                  0% Vi Nhựa • Vòng Quay Xanh
-                </span>
+          <div class="video-hero__grid">
+            <div class="video-hero__content" id="hero-video-content">
+              <div class="video-hero__pill">
+                <span class="video-hero__pill-dot" aria-hidden="true"></span>
+                <span>TAZAWA WATER • CÔNG NGHỆ NHẬT BẢN <span class="jp-tag">日本技術</span></span>
               </div>
 
-              <a href="#san-pham" class="video-hero__scroll" aria-label="Cuộn xuống để khám phá sản phẩm Tazawa">
-                <span class="video-hero__scroll-mouse" aria-hidden="true">
-                  <span class="video-hero__scroll-wheel"></span>
-                </span>
-                <span>Cuộn xuống xem sản phẩm</span>
-              </a>
+              <h1 class="video-hero__title">
+                <span class="vh-line">Vị Tinh Khiết <span class="vh-accent">Từ Đảo Ngọc</span></span>
+                <span class="vh-line vh-line--sub">Chuẩn Mực Nước Uống Bền Vững</span>
+              </h1>
+
+              <p class="video-hero__desc">
+                Chai thủy tinh cao cấp vận hành theo <strong>Vòng Quay Xanh khép kín</strong> cùng dòng <strong>Nước Ion Kiềm điện phân Nhật Bản (pH 8.0–9.5)</strong> — nâng tầm đẳng cấp Hospitality 5 sao và bảo vệ sức khỏe trọn vẹn mỗi ngày.
+              </p>
+
+              <div class="video-hero__actions">
+                <a href="#san-pham" class="btn btn--red">
+                  Khám phá sản phẩm
+                  <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="128" y1="40" x2="128" y2="216"/>
+                    <polyline points="56 144 128 216 200 144"/>
+                  </svg>
+                </a>
+                <a href="#lien-he" class="btn btn--ghost-inverse">
+                  Hợp tác Resort &amp; B2B
+                </a>
+              </div>
             </div>
+
+            <!-- Right: Official YouTube Introduction Video -->
+            <div class="video-hero__yt" aria-label="Video giới thiệu Tazawa Việt Nam trên YouTube">
+              <div class="video-hero__yt-head">
+                <span class="video-hero__yt-brand">
+                  <svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true">
+                    <path d="M234.49 77.67a28 28 0 0 0-19.7-19.83C197.39 53.17 128 53.17 128 53.17s-69.39 0-86.79 4.67a28 28 0 0 0-19.7 19.83C16.84 95.21 16.84 128 16.84 128s0 32.79 4.67 50.33a28 28 0 0 0 19.7 19.83c17.4 4.67 86.79 4.67 86.79 4.67s69.39 0 86.79-4.67a28 28 0 0 0 19.7-19.83c4.67-17.54 4.67-50.33 4.67-50.33s0-32.79-4.67-50.33zM105.78 160V96l56.44 32-56.44 32z"/>
+                  </svg>
+                  <span>Giới thiệu về Tazawa Việt Nam</span>
+                </span>
+                <a
+                  href="https://www.youtube.com/watch?v=SZGxeDjT7HY&amp;t=1s"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="video-hero__yt-link"
+                >
+                  YouTube HD
+                </a>
+              </div>
+              <div class="video-hero__yt-frame">
+                <iframe
+                  src="https://www.youtube.com/embed/SZGxeDjT7HY?start=1&amp;rel=0"
+                  title="Giới thiệu về Tazawa Việt Nam trên YouTube"
+                  loading="lazy"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin"
+                  allowfullscreen
+                ></iframe>
+              </div>
+            </div>
+          </div>
+
+          <div class="video-hero__meta-row">
+            <div class="video-hero__badges" aria-label="Tiêu chuẩn nổi bật">
+              <span class="vh-badge">
+                <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M128 24l80 32v64c0 56-34 94-80 112-46-18-80-56-80-112V56l80-32z"/><polyline points="88 128 116 156 168 104"/></svg>
+                ISO 22000:2018
+              </span>
+              <span class="vh-badge">
+                <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M128 28c-32 44-72 84-72 124a72 72 0 0 0 144 0c0-40-40-80-72-124z"/></svg>
+                Ion Kiềm pH 8.0–9.5
+              </span>
+              <span class="vh-badge">
+                <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="176 24 208 56 176 88"/><path d="M48 112V96a40 40 0 0 1 40-40h120"/><polyline points="80 232 48 200 80 168"/><path d="M208 144v16a40 40 0 0 1-40 40H48"/></svg>
+                0% Vi Nhựa • Vòng Quay Xanh
+              </span>
+            </div>
+
+            <a href="#san-pham" class="video-hero__scroll" aria-label="Cuộn xuống để khám phá sản phẩm Tazawa">
+              <span class="video-hero__scroll-mouse" aria-hidden="true">
+                <span class="video-hero__scroll-wheel"></span>
+              </span>
+              <span>Cuộn xuống xem sản phẩm</span>
+            </a>
           </div>
         </div>
       </div>
@@ -577,97 +605,6 @@
                 <div class="story-fact__title">Chuẩn lọc siêu tinh khiết</div>
                 <div class="story-fact__desc">Ứng dụng công nghệ lọc R.O, Ozone, UV &amp; điện phân chuẩn Nhật Bản.</div>
               </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ====================================================================
-         SECTION 3: MISSION, VISION, COMMITMENT ("HƠN CHỈ LÀ NƯỚC")
-         ==================================================================== -->
-    <section class="section section--indigo" id="su-menh">
-      <div class="container">
-        <div class="mission-banner reveal">
-          <div class="section-header" style="margin-bottom:0;">
-            <span class="eyebrow eyebrow--inverse">Hơn chỉ là nước • Giá trị thương hiệu</span>
-            <h2 class="section-title">
-              Sứ mệnh nâng tầm sức khỏe &amp; <span class="accent-aqua">kiến tạo hành tinh xanh</span>
-            </h2>
-            <p class="section-desc">
-              Công ty Cổ phần Tazawa Việt Nam hiểu rằng nước là cội nguồn của sự sống. Chúng tôi tiên phong ứng dụng công nghệ lọc chuẩn Nhật vào quy trình sản xuất thân thiện môi trường, đồng hành cùng sức khỏe và sự phát triển bền vững tại Phú Quốc.
-            </p>
-          </div>
-          <a href="#lien-he" class="btn btn--white">
-            Cùng chung tay với Tazawa
-            <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <line x1="40" y1="128" x2="216" y2="128"/>
-              <polyline points="144 56 216 128 144 200"/>
-            </svg>
-          </a>
-        </div>
-
-        <div class="pillars-grid">
-          <article class="pillar-card reveal">
-            <div class="pillar-card__icon pillar-card__icon--aqua" aria-hidden="true">
-              <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="18" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M128 56C48 56 16 128 16 128s32 72 112 72 112-72 112-72-32-72-112-72z"/>
-                <circle cx="128" cy="128" r="32"/>
-              </svg>
-            </div>
-            <h3>Tầm Nhìn</h3>
-            <p>
-              Trở thành thương hiệu nước uống tinh khiết hàng đầu, là biểu tượng cho sự an toàn, chất lượng vượt trội và công nghệ xử lý nước tiên tiến tại Việt Nam.
-            </p>
-          </article>
-
-          <article class="pillar-card reveal">
-            <div class="pillar-card__icon pillar-card__icon--red" aria-hidden="true">
-              <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="18" stroke-linecap="round" stroke-linejoin="round">
-                <polygon points="72 40 184 40 240 104 128 224 16 104 72 40"/>
-                <line x1="16" y1="104" x2="240" y2="104"/>
-                <polyline points="128 224 88 104 128 40 168 104 128 224"/>
-              </svg>
-            </div>
-            <h3>Sứ Mệnh</h3>
-            <p>
-              Cung cấp nguồn nước uống tinh khiết tối ưu, bảo vệ và nâng cao sức khỏe người tiêu dùng. Sản xuất thân thiện, tiết kiệm tài nguyên và lan tỏa ý thức bảo vệ nguồn nước sạch.
-            </p>
-          </article>
-
-          <article class="pillar-card reveal">
-            <div class="pillar-card__icon" aria-hidden="true">
-              <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="18" stroke-linecap="round" stroke-linejoin="round">
-                <circle cx="128" cy="128" r="88"/>
-                <circle cx="128" cy="128" r="44"/>
-                <circle cx="128" cy="128" r="10" fill="currentColor"/>
-              </svg>
-            </div>
-            <h3>Cam Kết</h3>
-            <p>
-              Sản xuất theo tiêu chuẩn nghiêm ngặt của Nhật Bản. Mỗi giọt nước mang lại vị ngon tự nhiên và sự an tâm tuyệt đối — hoàn toàn không chứa chất bảo quản, an toàn cho mọi lứa tuổi.
-            </p>
-          </article>
-        </div>
-
-        <!-- Corporate Overview & Business Scopes (Profile Page 4) -->
-        <div class="business-scope reveal">
-          <div class="business-scope__meta">
-            <strong>Công ty Cổ Phần Tazawa Việt Nam</strong>
-            <div>MST: 1702236618 • Trụ sở &amp; Nhà máy tại Ấp Suối Lớn, Đặc khu Phú Quốc, Tỉnh An Giang</div>
-          </div>
-          <div class="scope-pills">
-            <div class="scope-pill">
-              <span>Lĩnh vực 01</span>
-              Sản xuất nước uống đóng chai thủy tinh, nước Ion kiềm &amp; nước tinh khiết.
-            </div>
-            <div class="scope-pill">
-              <span>Lĩnh vực 02</span>
-              Kinh doanh máy lọc nước, thiết bị điện giải &amp; sản phẩm bảo vệ sức khỏe.
-            </div>
-            <div class="scope-pill">
-              <span>Lĩnh vực 03</span>
-              Xuất nhập khẩu máy móc, dây chuyền và vật tư chuyên ngành nước.
             </div>
           </div>
         </div>
@@ -1458,6 +1395,97 @@
     </section>
 
     <!-- ====================================================================
+         SECTION 8B: MISSION, VISION, COMMITMENT ("HƠN CHỈ LÀ NƯỚC")
+         ==================================================================== -->
+    <section class="section section--indigo" id="su-menh">
+      <div class="container">
+        <div class="mission-banner reveal">
+          <div class="section-header" style="margin-bottom:0;">
+            <span class="eyebrow eyebrow--inverse">Hơn chỉ là nước • Giá trị thương hiệu</span>
+            <h2 class="section-title">
+              Sứ mệnh nâng tầm sức khỏe &amp; <span class="accent-aqua">kiến tạo hành tinh xanh</span>
+            </h2>
+            <p class="section-desc">
+              Công ty Cổ phần Tazawa Việt Nam hiểu rằng nước là cội nguồn của sự sống. Chúng tôi tiên phong ứng dụng công nghệ lọc chuẩn Nhật vào quy trình sản xuất thân thiện môi trường, đồng hành cùng sức khỏe và sự phát triển bền vững tại Phú Quốc.
+            </p>
+          </div>
+          <a href="#lien-he" class="btn btn--white">
+            Cùng chung tay với Tazawa
+            <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="40" y1="128" x2="216" y2="128"/>
+              <polyline points="144 56 216 128 144 200"/>
+            </svg>
+          </a>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card reveal">
+            <div class="pillar-card__icon pillar-card__icon--aqua" aria-hidden="true">
+              <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="18" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M128 56C48 56 16 128 16 128s32 72 112 72 112-72 112-72-32-72-112-72z"/>
+                <circle cx="128" cy="128" r="32"/>
+              </svg>
+            </div>
+            <h3>Tầm Nhìn</h3>
+            <p>
+              Trở thành thương hiệu nước uống tinh khiết hàng đầu, là biểu tượng cho sự an toàn, chất lượng vượt trội và công nghệ xử lý nước tiên tiến tại Việt Nam.
+            </p>
+          </article>
+
+          <article class="pillar-card reveal">
+            <div class="pillar-card__icon pillar-card__icon--red" aria-hidden="true">
+              <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="18" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="72 40 184 40 240 104 128 224 16 104 72 40"/>
+                <line x1="16" y1="104" x2="240" y2="104"/>
+                <polyline points="128 224 88 104 128 40 168 104 128 224"/>
+              </svg>
+            </div>
+            <h3>Sứ Mệnh</h3>
+            <p>
+              Cung cấp nguồn nước uống tinh khiết tối ưu, bảo vệ và nâng cao sức khỏe người tiêu dùng. Sản xuất thân thiện, tiết kiệm tài nguyên và lan tỏa ý thức bảo vệ nguồn nước sạch.
+            </p>
+          </article>
+
+          <article class="pillar-card reveal">
+            <div class="pillar-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="18" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="128" cy="128" r="88"/>
+                <circle cx="128" cy="128" r="44"/>
+                <circle cx="128" cy="128" r="10" fill="currentColor"/>
+              </svg>
+            </div>
+            <h3>Cam Kết</h3>
+            <p>
+              Sản xuất theo tiêu chuẩn nghiêm ngặt của Nhật Bản. Mỗi giọt nước mang lại vị ngon tự nhiên và sự an tâm tuyệt đối — hoàn toàn không chứa chất bảo quản, an toàn cho mọi lứa tuổi.
+            </p>
+          </article>
+        </div>
+
+        <!-- Corporate Overview & Business Scopes (Profile Page 4) -->
+        <div class="business-scope reveal">
+          <div class="business-scope__meta">
+            <strong>Công ty Cổ Phần Tazawa Việt Nam</strong>
+            <div>MST: 1702236618 • Trụ sở &amp; Nhà máy tại Ấp Suối Lớn, Đặc khu Phú Quốc, Tỉnh An Giang</div>
+          </div>
+          <div class="scope-pills">
+            <div class="scope-pill">
+              <span>Lĩnh vực 01</span>
+              Sản xuất nước uống đóng chai thủy tinh, nước Ion kiềm &amp; nước tinh khiết.
+            </div>
+            <div class="scope-pill">
+              <span>Lĩnh vực 02</span>
+              Kinh doanh máy lọc nước, thiết bị điện giải &amp; sản phẩm bảo vệ sức khỏe.
+            </div>
+            <div class="scope-pill">
+              <span>Lĩnh vực 03</span>
+              Xuất nhập khẩu máy móc, dây chuyền và vật tư chuyên ngành nước.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
          SECTION 9: SPONSORSHIPS & PARTNERS (Profile Pages 18–20 + Competitor)
          ==================================================================== -->
     <section class="section" id="doi-tac">
@@ -1755,7 +1783,7 @@
             <img src="assets/images/logo-tazawa-white.svg" alt="TAZAWA" width="150" height="43">
           </a>
           <div class="footer-slogan">Vị tinh khiết từ Đảo Ngọc • King of Water's</div>
-          <p style="font-size:0.88rem; max-width:42ch;">
+          <p style="font-size:0.88rem; max-width:68ch;">
             Công ty Cổ Phần Tazawa Việt Nam — Tiên phong ứng dụng công nghệ lọc &amp; điện giải Nhật Bản mang đến giải pháp nước uống tinh khiết, bền vững chuẩn ISO 22000:2018.
           </p>
         </div>
@@ -1796,6 +1824,6 @@
     </div>
   </div>
 
-  <script src="js/main.js?v=20261224" defer></script>
+  <script src="js/main.js?v=20261224-2" defer></script>
 </body>
 </html>
