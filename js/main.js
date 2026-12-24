@@ -384,9 +384,8 @@
   if (yearEl) yearEl.textContent = String(new Date().getFullYear());
 
   /* ------------------------------------------------------------------------
-     8. Fullscreen Video Hero Controls (Reveal After First Play + Reduced Motion)
+     8. Cinematic Video Hero Controls (0.5s Delay + Auto Unmuted Playback)
      ------------------------------------------------------------------------ */
-  const heroSection = document.getElementById('top');
   const heroVideo = document.getElementById('hero-bg-video');
   const heroPlayBtn = document.getElementById('hero-video-play');
   const heroPlayLabel = document.getElementById('hero-play-label');
@@ -395,19 +394,14 @@
 
   if (heroVideo) {
     let heroUserPaused = prefersReducedMotion;
-    let heroContentRevealed = false;
-
-    function revealHeroContent() {
-      if (heroContentRevealed) return;
-      heroContentRevealed = true;
-      heroSection?.classList.add('is-content-visible');
-    }
+    let heroUserMuted = false;
+    let heroDelayElapsed = false;
 
     function syncHeroPlayUI() {
       const paused = heroVideo.paused;
       heroPlayBtn?.classList.toggle('is-paused', paused);
       heroPlayBtn?.setAttribute('aria-pressed', String(paused));
-      heroPlayBtn?.setAttribute('aria-label', paused ? 'Phát video nền' : 'Tạm dừng video nền');
+      heroPlayBtn?.setAttribute('aria-label', paused ? 'Phát video' : 'Tạm dừng video');
       if (heroPlayLabel) heroPlayLabel.textContent = paused ? 'Phát video' : 'Tạm dừng';
     }
 
@@ -415,45 +409,81 @@
       const unmuted = !heroVideo.muted;
       heroMuteBtn?.classList.toggle('is-unmuted', unmuted);
       heroMuteBtn?.setAttribute('aria-pressed', String(heroVideo.muted));
-      heroMuteBtn?.setAttribute('aria-label', unmuted ? 'Tắt âm thanh video nền' : 'Bật âm thanh video nền');
+      heroMuteBtn?.setAttribute('aria-label', unmuted ? 'Tắt âm thanh video' : 'Bật âm thanh video');
       if (heroMuteLabel) heroMuteLabel.textContent = unmuted ? 'Tắt tiếng' : 'Bật tiếng';
     }
 
-    // Reveal text overlay after the video finishes playing once, then loop seamlessly
-    heroVideo.addEventListener('ended', () => {
-      revealHeroContent();
-      heroVideo.loop = true;
-      heroVideo.currentTime = 0;
-      if (!heroUserPaused && !prefersReducedMotion) {
-        const p = heroVideo.play();
-        if (p && typeof p.catch === 'function') p.catch(() => syncHeroPlayUI());
+    function bindFirstGestureUnmute() {
+      function unlockAudio(e) {
+        if (heroMuteBtn && heroMuteBtn.contains(e.target)) return;
+        if (!heroUserMuted) {
+          heroVideo.muted = false;
+          heroVideo.volume = 1;
+          if (!heroUserPaused && heroVideo.paused) {
+            const p = heroVideo.play();
+            if (p && typeof p.catch === 'function') p.catch(() => {});
+          }
+          syncHeroMuteUI();
+        }
+        window.removeEventListener('pointerdown', unlockAudio);
+        window.removeEventListener('keydown', unlockAudio);
       }
-    });
+      window.addEventListener('pointerdown', unlockAudio, { once: true });
+      window.addEventListener('keydown', unlockAudio, { once: true });
+    }
 
-    // Safe fallback if video fails to load
-    heroVideo.addEventListener('error', revealHeroContent);
-
-    if (prefersReducedMotion) {
-      heroVideo.pause();
-      revealHeroContent();
-    } else {
-      const p = heroVideo.play();
-      if (p && typeof p.catch === 'function') {
-        p.catch(() => {
-          revealHeroContent();
-          syncHeroPlayUI();
-        });
+    function startHeroPlayback() {
+      if (heroUserPaused || prefersReducedMotion) return;
+      heroVideo.muted = heroUserMuted;
+      heroVideo.volume = 1;
+      const playAttempt = heroVideo.play();
+      if (playAttempt && typeof playAttempt.then === 'function') {
+        playAttempt
+          .then(() => {
+            syncHeroPlayUI();
+            syncHeroMuteUI();
+          })
+          .catch(() => {
+            // Browser blocked unmuted autoplay before interaction: start muted at 0.5s & auto-unmute on first gesture
+            if (!heroVideo.muted) {
+              heroVideo.muted = true;
+              const mutedAttempt = heroVideo.play();
+              if (mutedAttempt && typeof mutedAttempt.catch === 'function') {
+                mutedAttempt.catch(() => syncHeroPlayUI());
+              }
+              bindFirstGestureUnmute();
+            }
+            syncHeroPlayUI();
+            syncHeroMuteUI();
+          });
       }
     }
+
+    // Default sound ON, start playing after 0.5s delay
+    heroVideo.muted = false;
+    heroVideo.volume = 1;
     syncHeroPlayUI();
     syncHeroMuteUI();
 
+    if (prefersReducedMotion) {
+      heroVideo.pause();
+      syncHeroPlayUI();
+    } else {
+      window.setTimeout(() => {
+        heroDelayElapsed = true;
+        startHeroPlayback();
+      }, 500);
+    }
+
     heroVideo.addEventListener('play', syncHeroPlayUI);
     heroVideo.addEventListener('pause', syncHeroPlayUI);
+    heroVideo.addEventListener('volumechange', syncHeroMuteUI);
 
     heroPlayBtn?.addEventListener('click', () => {
+      heroDelayElapsed = true;
       if (heroVideo.paused) {
         heroUserPaused = false;
+        heroVideo.muted = heroUserMuted;
         const p = heroVideo.play();
         if (p && typeof p.catch === 'function') p.catch(() => {});
       } else {
@@ -461,14 +491,20 @@
         heroVideo.pause();
       }
       syncHeroPlayUI();
+      syncHeroMuteUI();
     });
 
     heroMuteBtn?.addEventListener('click', () => {
-      heroVideo.muted = !heroVideo.muted;
-      if (!heroVideo.muted && heroVideo.paused) {
-        heroUserPaused = false;
-        const p = heroVideo.play();
-        if (p && typeof p.catch === 'function') p.catch(() => {});
+      heroUserMuted = !heroVideo.muted;
+      heroVideo.muted = heroUserMuted;
+      if (!heroVideo.muted) {
+        heroVideo.volume = 1;
+        if (heroVideo.paused) {
+          heroDelayElapsed = true;
+          heroUserPaused = false;
+          const p = heroVideo.play();
+          if (p && typeof p.catch === 'function') p.catch(() => {});
+        }
       }
       syncHeroMuteUI();
     });
@@ -479,9 +515,8 @@
           entries.forEach((entry) => {
             if (!entry.isIntersecting && !heroVideo.paused) {
               heroVideo.pause();
-            } else if (entry.isIntersecting && !heroUserPaused && !prefersReducedMotion) {
-              const p = heroVideo.play();
-              if (p && typeof p.catch === 'function') p.catch(() => {});
+            } else if (heroDelayElapsed && entry.isIntersecting && !heroUserPaused && !prefersReducedMotion) {
+              startHeroPlayback();
             }
           });
         },

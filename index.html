@@ -87,110 +87,106 @@
 
   <main id="main-content">
     <!-- ====================================================================
-         SECTION 0: FULLSCREEN CINEMATIC VIDEO HERO
+         SECTION 0: CINEMATIC VIDEO HERO (Unobstructed Video + Text Below)
          ==================================================================== -->
     <section class="video-hero" id="top" aria-label="Video giới thiệu thương hiệu TAZAWA Water">
-      <div class="video-hero__media" aria-hidden="true">
+      <div class="video-hero__stage">
         <video
           class="video-hero__video"
           id="hero-bg-video"
-          autoplay
-          muted
+          loop
           playsinline
           preload="auto"
           poster="assets/images/hero-glass-bottle.jpg"
         >
           <source src="assets/videos/tazawa-hero.mp4" type="video/mp4">
         </video>
-        <div class="video-hero__scrim"></div>
-        <div class="video-hero__glow"></div>
-      </div>
 
-      <div class="container video-hero__inner">
-        <div class="video-hero__content" id="hero-video-content">
-          <div class="video-hero__pill">
-            <span class="video-hero__pill-dot" aria-hidden="true"></span>
-            <span>TAZAWA WATER • CÔNG NGHỆ NHẬT BẢN <span class="jp-tag">日本技術</span></span>
-          </div>
+        <div class="video-hero__controls" role="group" aria-label="Điều khiển video Hero">
+          <button type="button" class="video-ctrl-btn" id="hero-video-play" aria-label="Tạm dừng video" aria-pressed="false">
+            <svg class="icon-pause" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="round" aria-hidden="true">
+              <rect x="64" y="48" width="44" height="160" rx="10" fill="currentColor" stroke="none"/>
+              <rect x="148" y="48" width="44" height="160" rx="10" fill="currentColor" stroke="none"/>
+            </svg>
+            <svg class="icon-play" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polygon points="76 48 204 128 76 208 76 48" fill="currentColor" stroke="none"/>
+            </svg>
+            <span class="video-ctrl-btn__label" id="hero-play-label">Tạm dừng</span>
+          </button>
 
-          <h1 class="video-hero__title">
-            <span class="vh-line">Vị Tinh Khiết <span class="vh-accent">Từ Đảo Ngọc</span></span>
-            <span class="vh-line vh-line--sub">Chuẩn Mực Nước Uống Bền Vững</span>
-          </h1>
-
-          <p class="video-hero__desc">
-            Chai thủy tinh cao cấp vận hành theo <strong>Vòng Quay Xanh khép kín</strong> cùng dòng <strong>Nước Ion Kiềm điện phân Nhật Bản (pH 8.0–9.5)</strong> — nâng tầm đẳng cấp Hospitality 5 sao và bảo vệ sức khỏe trọn vẹn mỗi ngày.
-          </p>
-
-          <div class="video-hero__actions">
-            <a href="#tong-quan" class="btn btn--red">
-              Khám phá Tazawa
-              <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <line x1="128" y1="40" x2="128" y2="216"/>
-                <polyline points="56 144 128 216 200 144"/>
-              </svg>
-            </a>
-            <a href="#truyen-thong" class="btn btn--ghost-inverse">
-              <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <circle cx="128" cy="128" r="96"/>
-                <polygon points="108 88 172 128 108 168 108 88" fill="currentColor" stroke="none"/>
-              </svg>
-              Xem phim giới thiệu
-            </a>
-          </div>
-
-          <div class="video-hero__badges" aria-label="Tiêu chuẩn nổi bật">
-            <span class="vh-badge">
-              <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M128 24l80 32v64c0 56-34 94-80 112-46-18-80-56-80-112V56l80-32z"/><polyline points="88 128 116 156 168 104"/></svg>
-              ISO 22000:2018
-            </span>
-            <span class="vh-badge">
-              <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M128 28c-32 44-72 84-72 124a72 72 0 0 0 144 0c0-40-40-80-72-124z"/></svg>
-              Ion Kiềm pH 8.0–9.5
-            </span>
-            <span class="vh-badge">
-              <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="176 24 208 56 176 88"/><path d="M48 112V96a40 40 0 0 1 40-40h120"/><polyline points="80 232 48 200 80 168"/><path d="M208 144v16a40 40 0 0 1-40 40H48"/></svg>
-              0% Vi Nhựa • Vòng Quay Xanh
-            </span>
-          </div>
+          <button type="button" class="video-ctrl-btn is-unmuted" id="hero-video-mute" aria-label="Tắt âm thanh video" aria-pressed="false">
+            <svg class="icon-muted" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M80 168H32a8 8 0 0 1-8-8V96a8 8 0 0 1 8-8h48l72-56v192l-72-56z"/>
+              <line x1="240" y1="104" x2="192" y2="152"/>
+              <line x1="240" y1="152" x2="192" y2="104"/>
+            </svg>
+            <svg class="icon-unmuted" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M80 168H32a8 8 0 0 1-8-8V96a8 8 0 0 1 8-8h48l72-56v192l-72-56z"/>
+              <path d="M190.6 93.4a48 48 0 0 1 0 69.2"/>
+              <path d="M218.9 65.1a88 88 0 0 1 0 125.8"/>
+            </svg>
+            <span class="video-ctrl-btn__label" id="hero-mute-label">Tắt tiếng</span>
+          </button>
         </div>
       </div>
 
-      <!-- Video Controls & Scroll Cue -->
-      <div class="video-hero__bar">
-        <div class="container video-hero__bar-inner">
-          <a href="#tong-quan" class="video-hero__scroll" aria-label="Cuộn xuống để khám phá nội dung chính">
-            <span class="video-hero__scroll-mouse" aria-hidden="true">
-              <span class="video-hero__scroll-wheel"></span>
-            </span>
-            <span>Cuộn xuống khám phá</span>
-          </a>
+      <div class="video-hero__body">
+        <div class="container">
+          <div class="video-hero__content" id="hero-video-content">
+            <div class="video-hero__pill">
+              <span class="video-hero__pill-dot" aria-hidden="true"></span>
+              <span>TAZAWA WATER • CÔNG NGHỆ NHẬT BẢN <span class="jp-tag">日本技術</span></span>
+            </div>
 
-          <div class="video-hero__controls" role="group" aria-label="Điều khiển video nền">
-            <button type="button" class="video-ctrl-btn" id="hero-video-play" aria-label="Tạm dừng video nền" aria-pressed="false">
-              <svg class="icon-pause" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="round" aria-hidden="true">
-                <rect x="64" y="48" width="44" height="160" rx="10" fill="currentColor" stroke="none"/>
-                <rect x="148" y="48" width="44" height="160" rx="10" fill="currentColor" stroke="none"/>
-              </svg>
-              <svg class="icon-play" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <polygon points="76 48 204 128 76 208 76 48" fill="currentColor" stroke="none"/>
-              </svg>
-              <span class="video-ctrl-btn__label" id="hero-play-label">Tạm dừng</span>
-            </button>
+            <h1 class="video-hero__title">
+              <span class="vh-line">Vị Tinh Khiết <span class="vh-accent">Từ Đảo Ngọc</span></span>
+              <span class="vh-line vh-line--sub">Chuẩn Mực Nước Uống Bền Vững</span>
+            </h1>
 
-            <button type="button" class="video-ctrl-btn" id="hero-video-mute" aria-label="Bật âm thanh video nền" aria-pressed="true">
-              <svg class="icon-muted" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M80 168H32a8 8 0 0 1-8-8V96a8 8 0 0 1 8-8h48l72-56v192l-72-56z"/>
-                <line x1="240" y1="104" x2="192" y2="152"/>
-                <line x1="240" y1="152" x2="192" y2="104"/>
-              </svg>
-              <svg class="icon-unmuted" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M80 168H32a8 8 0 0 1-8-8V96a8 8 0 0 1 8-8h48l72-56v192l-72-56z"/>
-                <path d="M190.6 93.4a48 48 0 0 1 0 69.2"/>
-                <path d="M218.9 65.1a88 88 0 0 1 0 125.8"/>
-              </svg>
-              <span class="video-ctrl-btn__label" id="hero-mute-label">Bật tiếng</span>
-            </button>
+            <p class="video-hero__desc">
+              Chai thủy tinh cao cấp vận hành theo <strong>Vòng Quay Xanh khép kín</strong> cùng dòng <strong>Nước Ion Kiềm điện phân Nhật Bản (pH 8.0–9.5)</strong> — nâng tầm đẳng cấp Hospitality 5 sao và bảo vệ sức khỏe trọn vẹn mỗi ngày.
+            </p>
+
+            <div class="video-hero__actions">
+              <a href="#tong-quan" class="btn btn--red">
+                Khám phá Tazawa
+                <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="128" y1="40" x2="128" y2="216"/>
+                  <polyline points="56 144 128 216 200 144"/>
+                </svg>
+              </a>
+              <a href="#truyen-thong" class="btn btn--ghost-inverse">
+                <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="128" cy="128" r="96"/>
+                  <polygon points="108 88 172 128 108 168 108 88" fill="currentColor" stroke="none"/>
+                </svg>
+                Xem phim giới thiệu
+              </a>
+            </div>
+
+            <div class="video-hero__meta-row">
+              <div class="video-hero__badges" aria-label="Tiêu chuẩn nổi bật">
+                <span class="vh-badge">
+                  <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M128 24l80 32v64c0 56-34 94-80 112-46-18-80-56-80-112V56l80-32z"/><polyline points="88 128 116 156 168 104"/></svg>
+                  ISO 22000:2018
+                </span>
+                <span class="vh-badge">
+                  <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M128 28c-32 44-72 84-72 124a72 72 0 0 0 144 0c0-40-40-80-72-124z"/></svg>
+                  Ion Kiềm pH 8.0–9.5
+                </span>
+                <span class="vh-badge">
+                  <svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="176 24 208 56 176 88"/><path d="M48 112V96a40 40 0 0 1 40-40h120"/><polyline points="80 232 48 200 80 168"/><path d="M208 144v16a40 40 0 0 1-40 40H48"/></svg>
+                  0% Vi Nhựa • Vòng Quay Xanh
+                </span>
+              </div>
+
+              <a href="#tong-quan" class="video-hero__scroll" aria-label="Cuộn xuống để khám phá nội dung chính">
+                <span class="video-hero__scroll-mouse" aria-hidden="true">
+                  <span class="video-hero__scroll-wheel"></span>
+                </span>
+                <span>Cuộn xuống khám phá</span>
+              </a>
+            </div>
           </div>
         </div>
       </div>
