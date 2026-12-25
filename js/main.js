@@ -4,7 +4,23 @@
 (function () {
   'use strict';
 
+  const isEn = (document.documentElement.lang || '').toLowerCase().startsWith('en');
   const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* Language switcher: preserve current #section hash and remember preference */
+  document.querySelectorAll('[data-lang-link]').forEach((link) => {
+    link.addEventListener('click', () => {
+      const targetLang = link.dataset.langLink;
+      try {
+        if (targetLang) localStorage.setItem('tazawa_lang', targetLang);
+      } catch (_) {}
+      const hash = window.location.hash;
+      const baseHref = (link.getAttribute('href') || '').split('#')[0];
+      if (hash && baseHref) {
+        link.setAttribute('href', baseHref + hash);
+      }
+    });
+  });
 
   /* ------------------------------------------------------------------------
      1. Sticky Header Elevation & Active Nav Scroll-Spy
@@ -142,50 +158,95 @@
   /* ------------------------------------------------------------------------
      4. Interactive 7-Step Circular Green Loop ("Chu trình Vòng Quay Xanh")
      ------------------------------------------------------------------------ */
-  const loopStepsData = [
-    {
-      num: '01',
-      title: 'Nước Tinh Khiết Đến Với Bạn',
-      text: 'Tại nhà máy hiện đại của Tazawa, nguồn nước tinh khiết thượng hạng được cẩn trọng đóng gói vào những chai thủy tinh được thiết kế tinh xảo. Đây là sự khởi đầu của một trải nghiệm đẳng cấp.',
-      highlight: 'Chiết rót tự động trong môi trường phòng sạch đạt chuẩn ISO 22000:2018.'
-    },
-    {
-      num: '02',
-      title: 'Sẵn Sàng Vận Chuyển',
-      text: 'Các chai Tazawa được vận chuyển và tập kết khoa học tại các điểm phân phối trên Đảo Ngọc, sẵn sàng cho hành trình mang vị ngon tinh khiết đến khách hàng.',
-      highlight: 'Bảo quản mát, sắp xếp chuyên dụng hạn chế tối đa va chạm trong khâu vận chuyển.'
-    },
-    {
-      num: '03',
-      title: 'Tazawa Đến Tận Nơi',
-      text: 'Những chai nước chất lượng đạt chuẩn ISO 22000:2018 được đội ngũ Tazawa giao trực tiếp đến resort, khách sạn, nhà hàng và cơ sở của bạn một cách an toàn và tiện lợi.',
-      highlight: 'Giao nhận đúng lịch định kỳ giúp bộ phận F&B và Housekeeping chủ động tồn kho.'
-    },
-    {
-      num: '04',
-      title: 'Khoảnh Khắc Thưởng Thức',
-      text: 'Khách lưu trú và thực khách được tận hưởng sự sảng khoái, vị tươi mát tinh khiết đặc trưng của Tazawa trong không gian sang trọng, hoàn toàn không nhựa dùng một lần.',
-      highlight: 'Nâng tầm thẩm mỹ bàn tiệc 5 sao và lan tỏa thông điệp du lịch xanh bền vững.'
-    },
-    {
-      num: '05',
-      title: 'Chai Về Nguồn',
-      text: 'Sau khi sử dụng, những chai thủy tinh Tazawa rỗng được đội ngũ của chúng tôi thu gom cẩn thận trong các thùng chuyên dụng từ các điểm bán hàng hoặc cơ sở của bạn.',
-      highlight: 'Thu gom tận nơi miễn phí đồng bộ cùng lịch giao hàng — gọn nhẹ cho đối tác.'
-    },
-    {
-      num: '06',
-      title: 'Tái Ngộ Nhà Máy',
-      text: 'Tất cả chai thủy tinh đã thu gom được đưa trở về nhà máy đóng chai Tazawa tại Ấp Suối Lớn, Phú Quốc, chuẩn bị bước vào quy trình tái tạo cho một "cuộc sống" mới.',
-      highlight: 'Phân loại và kiểm định độ nguyên vẹn của từng vỏ chai trước khi đưa vào dây chuyền.'
-    },
-    {
-      num: '07',
-      title: 'Sạch Tinh Tươm, An Toàn Tuyệt Đối',
-      text: 'Mỗi chai trải qua quy trình rửa, vệ sinh và tiệt trùng hiện đại chuẩn quốc tế, đảm bảo sạch sẽ hoàn hảo và an toàn tuyệt đối để tiếp tục khép kín chu trình xanh — giảm thiểu rác thải nhựa & CO2.',
-      highlight: 'Tiệt trùng đa tầng kết hợp kiểm tra quang học đảm bảo an toàn tuyệt đối cho vòng đời mới.'
-    }
-  ];
+  const loopStepsData = isEn
+    ? [
+        {
+          num: '01',
+          title: 'Pure Bottling at Source',
+          text: 'At Tazawa’s modern Phu Quoc facility, ultra-pure water is carefully filled into finely crafted glass bottles — marking the beginning of a refined, plastic-free hydration experience.',
+          highlight: 'Automated bottling inside an ISO 22000:2018 certified cleanroom environment.'
+        },
+        {
+          num: '02',
+          title: 'Ready for Dispatch',
+          text: 'Finished Tazawa glass bottles are systematically staged at our distribution hubs across Pearl Island, ready to deliver crisp purity right on schedule.',
+          highlight: 'Cool-stored in specialized crates to prevent impact during transit.'
+        },
+        {
+          num: '03',
+          title: 'Direct Doorstep Delivery',
+          text: 'ISO 22000:2018 certified water is delivered directly by Tazawa’s logistics team to resorts, 5-star hotels, fine-dining restaurants, and partner venues safely and punctually.',
+          highlight: 'Reliable scheduled deliveries keep F&B and Housekeeping inventory effortless.'
+        },
+        {
+          num: '04',
+          title: 'Moments of Refreshment',
+          text: 'Guests and diners enjoy Tazawa’s crisp, pure signature taste in an elevated 5-star setting — completely free from single-use plastic bottles.',
+          highlight: 'Elevates table aesthetics while sharing a meaningful green tourism story.'
+        },
+        {
+          num: '05',
+          title: 'Bottle Collection',
+          text: 'After enjoyment, empty Tazawa glass bottles are carefully collected in dedicated crates by our team straight from your property or dining outlets.',
+          highlight: 'Complimentary on-site pickup synced with your delivery schedule.'
+        },
+        {
+          num: '06',
+          title: 'Return to Plant',
+          text: 'All collected glass bottles return to Tazawa’s bottling facility in Suoi Lon, Phu Quoc, ready to enter our circular renewal process for a fresh lifecycle.',
+          highlight: 'Each bottle is sorted and inspected for structural integrity before washing.'
+        },
+        {
+          num: '07',
+          title: 'Sterilized & Ready Again',
+          text: 'Every bottle undergoes multi-stage international-standard washing and sterilization, ensuring spotless safety to close the Green Loop — drastically reducing plastic waste and CO2.',
+          highlight: 'Multi-stage thermal sterilization and optical inspection guarantee total safety.'
+        }
+      ]
+    : [
+        {
+          num: '01',
+          title: 'Nước Tinh Khiết Đến Với Bạn',
+          text: 'Tại nhà máy hiện đại của Tazawa, nguồn nước tinh khiết thượng hạng được cẩn trọng đóng gói vào những chai thủy tinh được thiết kế tinh xảo. Đây là sự khởi đầu của một trải nghiệm đẳng cấp.',
+          highlight: 'Chiết rót tự động trong môi trường phòng sạch đạt chuẩn ISO 22000:2018.'
+        },
+        {
+          num: '02',
+          title: 'Sẵn Sàng Vận Chuyển',
+          text: 'Các chai Tazawa được vận chuyển và tập kết khoa học tại các điểm phân phối trên Đảo Ngọc, sẵn sàng cho hành trình mang vị ngon tinh khiết đến khách hàng.',
+          highlight: 'Bảo quản mát, sắp xếp chuyên dụng hạn chế tối đa va chạm trong khâu vận chuyển.'
+        },
+        {
+          num: '03',
+          title: 'Tazawa Đến Tận Nơi',
+          text: 'Những chai nước chất lượng đạt chuẩn ISO 22000:2018 được đội ngũ Tazawa giao trực tiếp đến resort, khách sạn, nhà hàng và cơ sở của bạn một cách an toàn và tiện lợi.',
+          highlight: 'Giao nhận đúng lịch định kỳ giúp bộ phận F&B và Housekeeping chủ động tồn kho.'
+        },
+        {
+          num: '04',
+          title: 'Khoảnh Khắc Thưởng Thức',
+          text: 'Khách lưu trú và thực khách được tận hưởng sự sảng khoái, vị tươi mát tinh khiết đặc trưng của Tazawa trong không gian sang trọng, hoàn toàn không nhựa dùng một lần.',
+          highlight: 'Nâng tầm thẩm mỹ bàn tiệc 5 sao và lan tỏa thông điệp du lịch xanh bền vững.'
+        },
+        {
+          num: '05',
+          title: 'Chai Về Nguồn',
+          text: 'Sau khi sử dụng, những chai thủy tinh Tazawa rỗng được đội ngũ của chúng tôi thu gom cẩn thận trong các thùng chuyên dụng từ các điểm bán hàng hoặc cơ sở của bạn.',
+          highlight: 'Thu gom tận nơi miễn phí đồng bộ cùng lịch giao hàng — gọn nhẹ cho đối tác.'
+        },
+        {
+          num: '06',
+          title: 'Tái Ngộ Nhà Máy',
+          text: 'Tất cả chai thủy tinh đã thu gom được đưa trở về nhà máy đóng chai Tazawa tại Ấp Suối Lớn, Phú Quốc, chuẩn bị bước vào quy trình tái tạo cho một "cuộc sống" mới.',
+          highlight: 'Phân loại và kiểm định độ nguyên vẹn của từng vỏ chai trước khi đưa vào dây chuyền.'
+        },
+        {
+          num: '07',
+          title: 'Sạch Tinh Tươm, An Toàn Tuyệt Đối',
+          text: 'Mỗi chai trải qua quy trình rửa, vệ sinh và tiệt trùng hiện đại chuẩn quốc tế, đảm bảo sạch sẽ hoàn hảo và an toàn tuyệt đối để tiếp tục khép kín chu trình xanh — giảm thiểu rác thải nhựa & CO2.',
+          highlight: 'Tiệt trùng đa tầng kết hợp kiểm tra quang học đảm bảo an toàn tuyệt đối cho vòng đời mới.'
+        }
+      ];
 
   const loopButtons = Array.from(document.querySelectorAll('#loop-wheel .loop-node'));
   const loopDots = Array.from(document.querySelectorAll('.loop-dots .loop-dot'));
@@ -211,7 +272,11 @@
       dot.classList.toggle('is-active', isActive);
       dot.setAttribute('aria-pressed', String(isActive));
     });
-    if (loopLabel) loopLabel.textContent = `Bước ${item.num} / 07 — Chu trình Vòng Quay Xanh`;
+    if (loopLabel) {
+      loopLabel.textContent = isEn
+        ? `Step ${item.num} / 07 — Green Loop Cycle`
+        : `Bước ${item.num} / 07 — Chu trình Vòng Quay Xanh`;
+    }
     if (loopNumEl) loopNumEl.textContent = item.num;
     if (loopTitle) loopTitle.textContent = item.title;
     if (loopText) loopText.textContent = item.text;
@@ -305,7 +370,11 @@
 
   document.querySelectorAll('[data-lightbox-src]').forEach((btn) => {
     btn.addEventListener('click', () => {
-      openLightbox(btn.dataset.lightboxSrc, btn.dataset.lightboxTitle || 'Tài liệu kiểm định', btn);
+      openLightbox(
+        btn.dataset.lightboxSrc,
+        btn.dataset.lightboxTitle || (isEn ? 'Quality Certification' : 'Tài liệu kiểm định'),
+        btn
+      );
     });
   });
 
@@ -455,16 +524,32 @@
       const paused = heroVideo.paused;
       heroPlayBtn?.classList.toggle('is-paused', paused);
       heroPlayBtn?.setAttribute('aria-pressed', String(paused));
-      heroPlayBtn?.setAttribute('aria-label', paused ? 'Phát video' : 'Tạm dừng video');
-      if (heroPlayLabel) heroPlayLabel.textContent = paused ? 'Phát video' : 'Tạm dừng';
+      heroPlayBtn?.setAttribute(
+        'aria-label',
+        isEn ? (paused ? 'Play video' : 'Pause video') : (paused ? 'Phát video' : 'Tạm dừng video')
+      );
+      if (heroPlayLabel) {
+        heroPlayLabel.textContent = isEn
+          ? (paused ? 'Play' : 'Pause')
+          : (paused ? 'Phát video' : 'Tạm dừng');
+      }
     }
 
     function syncHeroMuteUI() {
       const unmuted = !heroVideo.muted;
       heroMuteBtn?.classList.toggle('is-unmuted', unmuted);
       heroMuteBtn?.setAttribute('aria-pressed', String(heroVideo.muted));
-      heroMuteBtn?.setAttribute('aria-label', unmuted ? 'Tắt âm thanh video' : 'Bật âm thanh video');
-      if (heroMuteLabel) heroMuteLabel.textContent = unmuted ? 'Tắt tiếng' : 'Bật tiếng';
+      heroMuteBtn?.setAttribute(
+        'aria-label',
+        isEn
+          ? (unmuted ? 'Mute video audio' : 'Unmute video audio')
+          : (unmuted ? 'Tắt âm thanh video' : 'Bật âm thanh video')
+      );
+      if (heroMuteLabel) {
+        heroMuteLabel.textContent = isEn
+          ? (unmuted ? 'Mute' : 'Unmute')
+          : (unmuted ? 'Tắt tiếng' : 'Bật tiếng');
+      }
     }
 
     function bindFirstGestureUnmute() {
@@ -678,7 +763,9 @@
       toggleBtn.setAttribute('aria-pressed', String(userPaused));
       toggleBtn.setAttribute(
         'aria-label',
-        userPaused ? 'Bật tự động chuyển sau 30 giây' : 'Tạm dừng tự động chuyển sau 30 giây'
+        isEn
+          ? (userPaused ? 'Resume 30-second auto-advance' : 'Pause 30-second auto-advance')
+          : (userPaused ? 'Bật tự động chuyển sau 30 giây' : 'Tạm dừng tự động chuyển sau 30 giây')
       );
     }
 
